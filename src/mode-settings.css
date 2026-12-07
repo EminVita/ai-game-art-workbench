@@ -1,0 +1,50 @@
+/* The native Electron menu sits above this 38px row. Keep the scene tree and project shelf docked. */
+body.wb-mode-layout { --wb-bar-height:38px; --mb-width:0px !important; --lay-top:var(--wb-bar-height) !important; }
+body.wb-mode-layout:not(.lay-right-shown) { --lay-right-area:0px !important; --lay-right-inset:0px !important; }
+body.wb-mode-layout:not(.lay-right-shown) #tweakpaneUiContainer,
+body.wb-mode-layout:not(.lay-right-shown) .lay-handle-right,
+body.wb-mode-layout .lay-pane-split { display:none !important; }
+body.wb-mode-layout.lay-right-shown #tweakpaneUiContainer { right:0 !important; }
+body.wb-mode-layout.lay-frame .mb-root,
+body.wb-mode-layout:not(.lay-frame) .mode-buttons-container {
+    position:fixed !important; inset:0 0 auto !important; width:calc(100% - var(--wb-library-width, 0px) - var(--wb-mcp-width, 0px)) !important; height:var(--wb-bar-height) !important;
+    box-sizing:border-box; display:flex !important; flex-flow:row nowrap !important; align-items:center !important;
+    gap:3px; padding:0 8px !important; scrollbar-width:auto; overflow-x:auto !important; overflow-y:hidden !important;
+    border:0; border-bottom:1px solid var(--mb-line,#51545b); border-radius:0 !important;
+    background:var(--tp-base-background-color,#27292c); box-shadow:none; clip-path:none !important;
+}
+body.wb-mode-layout .mb-root > .mb-btn { width:auto; min-width:max-content; gap:5px; padding:0 7px; }
+body.wb-mode-layout .mb-root > .mb-btn svg { width:16px; height:16px; }
+body.wb-mode-layout .mb-root .mb-label { display:inline; }
+body.wb-mode-layout .mb-root > .mb-toggle { display:none; }
+body.wb-mode-layout .mb-root > :is(.lay-mode-actions,.lay-area-entries) {
+    flex:none; flex-flow:row nowrap; align-items:center; margin:0; padding:0;
+}
+body.wb-mode-layout .mb-root > .lay-area-entries { border-top:0; border-left:1px solid var(--mb-line); padding-left:6px; }
+body.wb-mode-layout .mb-root .lay-mode-btn { width:max-content; gap:5px; padding:0 7px; }
+body.wb-mode-layout :is(.mb-root,.mode-buttons-container)::-webkit-scrollbar { height:4px; }
+body.wb-mode-layout :is(.mb-root,.mode-buttons-container)::-webkit-scrollbar-thumb { background:#69717c; border-radius:2px; }
+body.wb-mode-layout .mb-root .mb-btn[role=tab]:not([aria-expanded=true]) { background:transparent; }
+body.wb-mode-layout .mb-root .mb-btn[aria-expanded=true] { background:color-mix(in srgb,var(--mb-color) 20%,transparent); }
+body.wb-mode-layout.lay-stack.lay-frame #canvas-container, body.wb-mode-layout:not(.lay-frame) #canvas-container {
+    top:var(--wb-bar-height) !important; height:calc(100% - var(--wb-bar-height) - var(--lay-bottom,0px) - var(--lay-bottom-area,0px)) !important;
+}
+#wb-mode-settings { position:fixed; inset:48px 12px auto auto; margin:0; padding:0; width:min(338px,calc(100vw - 16px));
+    max-height:calc(100dvh - 49px); box-sizing:border-box; border:1px solid #656b75; border-radius:7px;
+    background:var(--tp-base-background-color,#292c31); color:var(--tp-container-foreground-color,#e8edf3);
+    box-shadow:0 7px 30px #0006; z-index:1500; overflow:hidden; }
+#wb-mode-settings[open] { display:flex; flex-direction:column; }
+#wb-mode-settings > header { display:flex; align-items:center; justify-content:space-between; padding:5px 7px 5px 12px;
+    font:500 13px/1.4 system-ui; border-bottom:1px solid #7775; cursor:move; touch-action:none;user-select:none; }
+#wb-mode-settings > header button { background:transparent; color:inherit; width:28px; height:25px; font:20px/1 system-ui; border:0; border-radius:4px; cursor:pointer; }
+#wb-mode-settings > header button:hover {background:#78839140}
+#wb-mode-settings .wb-mode-content { overflow:auto; overscroll-behavior:contain; min-height:0; scrollbar-width:thin; }
+#wb-mode-settings .tp-rotv { width:100%; box-shadow:none; }
+body.wb-has-library { --wb-library-width:74px; }
+#wb-library-button { position:fixed; top:0; right:var(--wb-mcp-width, 0px); height:var(--wb-bar-height); width:var(--wb-library-width); z-index:1510; border:0; border-left:1px solid #646872; background:#30343b; color:#e6e8ec; font:600 13px system-ui; cursor:pointer; }
+#wb-library-button:hover,#wb-library-button:focus-visible { background:#424d59; }
+#wb-inspector-clips { flex:none; padding:8px 10px; background:#2b3036; color:#e9ebef; font:12px/1.5 system-ui; border-bottom:1px solid #53575e; }
+#wb-inspector-clips[hidden],#wb-inspector-clips button[hidden] { display:none; }
+#wb-inspector-clips .wb-clip-list { display:flex; flex-wrap:wrap; gap:4px; margin:4px 0; max-height:9em; overflow:auto; }
+#wb-inspector-clips button { font:inherit; color:inherit; background:#363b42; border:1px solid #646a73; border-radius:4px; padding:2px 8px; cursor:pointer; }
+#wb-inspector-clips button[aria-pressed=true] { background:#345571; border-color:#8ab8db; }

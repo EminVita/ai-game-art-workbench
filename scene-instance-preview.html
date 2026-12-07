@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>场景树 · 实例选取预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e6eaf0;background:#191c22;font:15px system-ui,sans-serif}header,main,footer{padding:14px 20px}header{background:#222731;font-weight:650}main{display:grid;grid-template-columns:minmax(140px,210px) minmax(180px,1fr) minmax(140px,210px);min-height:65vh;gap:8px}section,aside{padding:16px;background:#222731;border-radius:6px}h2{font-size:15px;margin:0 0 16px}button{color:inherit;border:0;background:#303641;padding:8px;border-radius:4px;cursor:pointer;text-align:left}.parent{display:flex;gap:3px}.parent button:first-child{flex:1}.child{display:block;margin:5px 0 0 12px;width:calc(100% - 12px)}button[aria-pressed=true]{background:#bde499;color:#182616}.view{display:flex;align-items:center;justify-content:space-evenly;background:#2a303a}.lamp{position:relative;display:grid;justify-items:center;background:transparent;padding:10px}.lamp[aria-pressed=true]{outline:2px solid #bde499;background:transparent}.shade{width:75px;height:32px;background:#edb767;clip-path:polygon(23% 0,77% 0,100% 100%,0 100%)}.pole{background:#91a2b2;width:10px;height:110px}.base{width:42px;height:11px;background:#70818e;border-radius:45%}footer,small{color:#b0bbc9}[hidden]{display:none!important}
+</style>
+<header>街角 · 场景搭建</header><main><aside><h2>场景树</h2><div class="parent"><button data-object="街道照明">街道照明</button><button id="fold" aria-label="收起场景子对象" aria-expanded="true">▾</button></div><div id="children"><button class="child" data-object="东侧路灯">东侧路灯</button><button class="child" data-object="西侧路灯">西侧路灯</button></div></aside>
+<section class="view" aria-label="场景视口"><button class="lamp" data-object="东侧路灯" aria-label="东侧路灯"><span class="shade"></span><span class="pole"></span><span class="base"></span></button><button class="lamp" data-object="西侧路灯" aria-label="西侧路灯"><span class="shade"></span><span class="pole"></span><span class="base"></span></button></section>
+<aside><h2>属性</h2><p id="name" aria-live="polite"></p><small id="kind"></small></aside></main><footer>点击灯罩、灯杆或底座选择整盏路灯。点击场景空白处清除选择。</footer>
+<script>
+const objects=document.querySelectorAll('[data-object]');
+function select(name){
+  for(const object of objects)object.setAttribute('aria-pressed',String(object.dataset.object===name));
+  document.querySelector('#name').textContent=name||'未选择对象';
+  document.querySelector('#kind').textContent=name==='街道照明'?'场景父节点':name?'模型实例 · 路灯':'';
+}
+for(const object of objects)object.onclick=()=>select(object.dataset.object);
+document.querySelector('.view').onclick=event=>{if(!event.target.closest('[data-object]'))select('')};
+const fold=document.querySelector('#fold'),rows=document.querySelector('#children');
+fold.onclick=()=>{rows.hidden=!rows.hidden;fold.textContent=rows.hidden?'▸':'▾';fold.setAttribute('aria-expanded',String(!rows.hidden));fold.setAttribute('aria-label',rows.hidden?'展开场景子对象':'收起场景子对象')};
+select('东侧路灯');
+</script></html>

@@ -1,0 +1,281 @@
+{
+  "schemaVersion": 1,
+  "kind": "rigging.glb-rig-v1",
+  "provenance": {
+    "provider": "character",
+    "version": "0.1.0"
+  },
+  "path": "D:\\Works\\WorkBench\\Test\\杏花\\Models\\Xinghua.glb",
+  "nodeCount": 171,
+  "skinCount": 0,
+  "clipCount": 2,
+  "primarySkinIndex": null,
+  "skins": [],
+  "joints": [],
+  "inverseBindSource": null,
+  "inverseBindMatrices": [],
+  "skinnedMeshNodes": [],
+  "clips": [
+    {
+      "animationIndex": 0,
+      "name": "Cry",
+      "duration": 1.600000023841858,
+      "channelCount": 11,
+      "interpolations": [
+        "LINEAR"
+      ],
+      "channels": [
+        {
+          "channelIndex": 0,
+          "samplerIndex": 0,
+          "targetNodeIndex": 37,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 1,
+          "samplerIndex": 1,
+          "targetNodeIndex": 38,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 2,
+          "samplerIndex": 2,
+          "targetNodeIndex": 39,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 3,
+          "samplerIndex": 3,
+          "targetNodeIndex": 41,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 4,
+          "samplerIndex": 4,
+          "targetNodeIndex": 42,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 5,
+          "samplerIndex": 5,
+          "targetNodeIndex": 43,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 6,
+          "samplerIndex": 6,
+          "targetNodeIndex": 45,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 7,
+          "samplerIndex": 7,
+          "targetNodeIndex": 48,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 8,
+          "samplerIndex": 8,
+          "targetNodeIndex": 50,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 9,
+          "samplerIndex": 9,
+          "targetNodeIndex": 51,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 10,
+          "samplerIndex": 10,
+          "targetNodeIndex": 52,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        }
+      ]
+    },
+    {
+      "animationIndex": 1,
+      "name": "Angry",
+      "duration": 1.2000000476837158,
+      "channelCount": 11,
+      "interpolations": [
+        "LINEAR"
+      ],
+      "channels": [
+        {
+          "channelIndex": 0,
+          "samplerIndex": 0,
+          "targetNodeIndex": 37,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 1,
+          "samplerIndex": 1,
+          "targetNodeIndex": 38,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 2,
+          "samplerIndex": 2,
+          "targetNodeIndex": 39,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 3,
+          "samplerIndex": 3,
+          "targetNodeIndex": 41,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 4,
+          "samplerIndex": 4,
+          "targetNodeIndex": 42,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 5,
+          "samplerIndex": 5,
+          "targetNodeIndex": 43,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 6,
+          "samplerIndex": 6,
+          "targetNodeIndex": 45,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 7,
+          "samplerIndex": 7,
+          "targetNodeIndex": 48,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 8,
+          "samplerIndex": 8,
+          "targetNodeIndex": 50,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 9,
+          "samplerIndex": 9,
+          "targetNodeIndex": 51,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 10,
+          "samplerIndex": 10,
+          "targetNodeIndex": 52,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        }
+      ]
+    }
+  ],
+  "deformVsTechnical": {
+    "status": "unevaluated",
+    "reason": "GLB carries no skin, so 'is this node in skin.joints' has no answer here",
+    "basis": null,
+    "targetedNodeCount": 11,
+    "channelsWithoutTargetNode": 0,
+    "deformNodes": [],
+    "technicalNodes": [],
+    "channelsTargetingJoints": null,
+    "channelsTargetingTechnicalNodes": null
+  },
+  "unsupportedInterpolationClips": [],
+  "structuralFailure": "GLB carries no skin, so it has no rig to reference; a procedurally authored skeleton cannot be validated against this file",
+  "warnings": [],
+  "note": "Joint order is skin.joints order (§R0.3). Animation channels address GLB node indices and JOINTS_0 addresses this joint array; neither index space is valid against a procedurally authored skeleton without an explicit correspondence.",
+  "ok": false,
+  "errors": [
+    "GLB carries no skin, so it has no rig to reference; a procedurally authored skeleton cannot be validated against this file"
+  ]
+}

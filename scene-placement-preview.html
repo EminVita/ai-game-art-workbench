@@ -1,0 +1,70 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>街角 · 资产与场景预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191d24;color:#e4e9ed;font:14px/1.5 system-ui,"Microsoft YaHei",sans-serif}header,aside{padding:18px;background:#20252d}header{border-bottom:1px solid #39414d}main{display:grid;grid-template-columns:205px minmax(220px,1fr) 190px;height:calc(100vh - 60px)}h2{font-size:16px;margin:0 0 15px}article{padding:12px 0;border-top:1px solid #39414d}button,input{font:inherit;background:#343c47;color:inherit;border:1px solid #4b5563;border-radius:5px;padding:5px 9px}button{cursor:pointer;margin:4px 2px 4px 0}button[aria-pressed=true],button.place{background:#c4e5a4;color:#182317}#view{position:relative;min-height:220px;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}#tools{position:absolute;left:12px;top:12px;background:#1e242dd9;padding:6px 10px;border-radius:6px}#rows button{display:block;width:100%;text-align:left}aside{overflow:auto}small{color:#abb6c5}input{width:85px;margin:3px}label{display:block}#status{position:absolute;bottom:8px;left:14px} @media(max-width:690px){main{grid-template-columns:130px minmax(140px,1fr) 120px}aside{padding:8px}}
+</style><header><b>游戏美术工作台</b>　/　街角</header><main><aside><h2>资产库</h2><div id="assets"></div></aside><section id="view"><canvas></canvas><div id="tools"><b id="mode">场景搭建</b> <button hidden id="back">返回场景</button></div><small id="status">拖动旋转视角，滚轮缩放</small></section><aside><h2>场景实例</h2><div id="rows"></div><section id="properties" hidden><h3>位置</h3><div id="coords"></div></section></aside></main>
+<script src="./node_modules/threepipe/dist/index.js"></script><script>
+const T=threepipe, el=id=>document.getElementById(id), canvas=document.querySelector('canvas');
+const renderer=new T.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+const scene=new T.Scene();scene.background=new T.Color(0x2b323b);
+scene.add(new T.HemisphereLight(0xfff2dd,0x758494,2.4));
+const sun=new T.DirectionalLight(0xffffff,3);sun.position.set(3,7,4);scene.add(sun);
+scene.add(new T.GridHelper(32,32,0x677383,0x414b58));
+const camera=new T.PerspectiveCamera(40,1,.1,250);camera.position.set(8,6,9);
+const orbit=new T.OrbitControls(camera,canvas);orbit.target.set(0,1,0);orbit.update();
+const layout=new T.Group();scene.add(layout);
+function mesh(geometry,color,y){
+ const part=new T.Mesh(geometry,new T.MeshStandardMaterial({color}));part.position.y=y;return part;
+}
+function model(kind){
+ const group=new T.Group();
+ if(kind==='路灯'){
+   group.add(mesh(new T.CylinderGeometry(.45,.6,.17,20),0x667783,.085),mesh(new T.CylinderGeometry(.07,.09,2.3,16),0x849299,1.25),mesh(new T.CylinderGeometry(.2,.6,.44,20),0xf4bb62,2.55));
+ }else{
+   group.add(mesh(new T.BoxGeometry(1.35,1.1,1.15),0xaa6943,.55));
+   for(const x of [-.44,.44]){const band=mesh(new T.BoxGeometry(.12,1.13,1.17),0x565d66,.55);band.position.x=x;group.add(band)}
+ }
+ return group;
+}
+const sources=new Map(['路灯','木箱'].map(kind=>[kind,model(kind)]));
+let chosen=null,inspecting=null,savedView=null;
+const counts=new Map();
+function select(item){
+ chosen=item;
+ for(const button of el('rows').querySelectorAll('button'))button.setAttribute('aria-pressed',String(button.dataset.id===item?.uuid));
+ el('properties').hidden=!item||!!inspecting;
+ for(const input of el('coords').querySelectorAll('input'))input.value=item?.position[input.name]??0;
+}
+function leave(){
+ if(!inspecting)return;
+ scene.remove(inspecting);inspecting=null;layout.visible=true;camera.position.copy(savedView.eye);orbit.target.copy(savedView.target);orbit.update();
+ el('mode').textContent='场景搭建';el('back').hidden=true;select(chosen);
+}
+function preview(kind){
+ leave();savedView={eye:camera.position.clone(),target:orbit.target.clone()};layout.visible=false;
+ inspecting=sources.get(kind);scene.add(inspecting);camera.position.set(4,3,4);orbit.target.set(0,1,0);orbit.update();
+ el('mode').textContent='模型预览 · '+kind;el('back').hidden=false;select(chosen);
+}
+function place(kind){
+ leave();const n=(counts.get(kind)||0)+1;counts.set(kind,n);
+ const item=sources.get(kind).clone(),index=layout.children.length;item.name=kind+' '+n;item.position.set((index%4-1)*2,0,Math.floor(index/4)*2);layout.add(item);
+ const row=document.createElement('button');row.dataset.id=item.uuid;row.textContent=item.name;row.onclick=()=>{leave();select(item)};el('rows').append(row);select(item);
+}
+for(const kind of sources.keys()){
+ const card=document.createElement('article'),title=document.createElement('b');title.textContent=kind;card.append(title,document.createElement('br'));
+ for(const [label,fn] of [['预览',preview],['放入场景',place]]){const b=document.createElement('button');b.textContent=label;if(fn===place)b.className='place';b.onclick=()=>fn(kind);card.append(b)}el('assets').append(card);
+}
+for(const axis of ['x','y','z']){
+ const label=document.createElement('label'),input=document.createElement('input');input.type='number';input.step='.25';input.name=axis;label.append(axis.toUpperCase()+' ',input);el('coords').append(label);
+ input.oninput=()=>{if(chosen&&Number.isFinite(input.valueAsNumber))chosen.position[axis]=input.valueAsNumber};
+}
+el('back').onclick=leave;
+const ray=new T.Raycaster();let down;
+canvas.addEventListener('pointerdown',e=>down=[e.clientX,e.clientY]);
+canvas.addEventListener('pointerup',e=>{
+ if(inspecting||!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>4)return;
+ const box=canvas.getBoundingClientRect();ray.setFromCamera(new T.Vector2(2*(e.clientX-box.left)/box.width-1,1-2*(e.clientY-box.top)/box.height),camera);
+ let obj=ray.intersectObjects(layout.children,true)[0]?.object;while(obj&&obj.parent!==layout)obj=obj.parent;select(obj);
+});
+new ResizeObserver(()=>{const w=canvas.clientWidth,h=canvas.clientHeight;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}).observe(el('view'));
+renderer.setAnimationLoop(()=>renderer.render(scene,camera));
+</script></html>

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工作台 · 面板尺寸预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;min-width:660px;display:grid;grid-template-rows:54px minmax(0,1fr) 30px;background:#191d24;color:#dde4eb;font:14px system-ui,"Microsoft YaHei",sans-serif}
+header,footer,.bar{display:flex;gap:8px;align-items:center;padding:0 16px;background:#20242d}header strong{margin-right:18px}button,input{font:inherit;color:inherit;background:#2a303b;border:1px solid #404857;border-radius:5px;padding:6px 10px}button{cursor:pointer}.active{background:#c2ed98;color:#192619}#chatToggle{margin-left:auto}main,.side{display:grid;min-height:0;min-width:0}.pane{min-height:0;min-width:0;display:flex;flex-direction:column;background:#1c2028}h2{font-size:14px;margin:0;padding:14px 12px 8px}.scroll{min-height:0;overflow:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#555f6c #20242b;padding:0 8px 10px}.row{display:flex;align-items:center;height:30px;padding-right:3px;border-radius:4px}.row.chosen{background:#374939}.row button{border:0;background:transparent}.name{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}.arrow{width:28px;flex:none}.split{background:#292e37;touch-action:none;cursor:col-resize}.horizontal{cursor:row-resize}.split:hover,.split:focus-visible,.split.drag{background:#95b976;outline:0}
+.viewport{display:grid;grid-template-rows:40px minmax(0,1fr);min-width:0;min-height:0}.bar{font-size:13px}.stage{background:radial-gradient(ellipse at center,#303947,#242b36 74%);display:grid;place-items:center;overflow:hidden}.stage canvas{max-width:80%;max-height:80%;object-fit:contain}.asset{width:100%;text-align:left}.properties label{display:block;margin:10px 0 4px;color:#acb7c6}input{width:100%;min-width:0}.xyz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.xyz input{padding:5px}footer{font-size:12px;color:#a8b4c3}[hidden]{display:none!important}body.dragging{user-select:none}
+</style>
+<header><strong>游戏美术工作台</strong><button id="model">模型制作</button><button id="scene" class="active">场景搭建</button><button id="chatToggle" aria-expanded="false">AI 对话</button></header>
+<main id="layout">
+<aside class="side" id="left"><section class="pane"><h2 id="treeTitle">场景树</h2><div id="tree" class="scroll"></div></section><div id="assetsGrip" class="split horizontal" title="调整场景树与资产库高度"></div><section id="assets" class="pane"><h2>资产库</h2><div class="scroll">街道路灯</div></section></aside>
+<div id="leftGrip" class="split" title="调整左栏宽度"></div>
+<section class="viewport"><div class="bar" id="viewTitle">街角 · 场景</div><div class="stage"><canvas id="lamp" width="400" height="370" aria-label="路灯样例视图"></canvas></div></section>
+<div id="rightGrip" class="split" title="调整属性栏宽度"></div>
+<aside class="side" id="right"><section class="pane"><h2>属性</h2><div class="scroll properties"><label for="selection">名称</label><input id="selection" readonly><div id="transforms"></div></div></section><div id="chatGrip" class="split horizontal" title="调整对话高度" hidden></div><section class="pane" id="chat" hidden><h2>AI 对话</h2><div class="scroll"><input placeholder="输入消息" aria-label="消息"></div></section></aside>
+</main><footer>拖动面板之间的分隔线调整尺寸</footer>
+<script>
+const $=id=>document.getElementById(id), clamp=(v,min,max)=>Math.max(min,Math.min(max,v));
+let scene=true,chat=false,left=224,right=244,treeRatio=.63,propRatio=.58;
+function layout(){
+ const w=$('layout').clientWidth,h=$('layout').clientHeight;
+ left=clamp(left,150,w-right-212);right=clamp(right,164,w-left-212);
+ $('layout').style.gridTemplateColumns=left+'px 6px minmax(0,1fr) 6px '+right+'px';
+ const rows=r=>clamp(Math.round(h*r),80,h-86)+'px 6px minmax(0,1fr)';
+ $('left').style.gridTemplateRows=scene?rows(treeRatio):'minmax(0,1fr)';
+ $('right').style.gridTemplateRows=chat?rows(propRatio):'minmax(0,1fr)';
+}
+for(const id of ['leftGrip','rightGrip','assetsGrip','chatGrip']){
+ const g=$(id);g.onpointerdown=e=>{
+ if(e.button!==0)return;g.setPointerCapture(e.pointerId);g.classList.add('drag');document.body.classList.add('dragging');
+ const startX=e.clientX,startY=e.clientY,startLeft=left,startRight=right,h=$('layout').clientHeight;
+ const top=g.previousElementSibling.getBoundingClientRect().height;
+ g.onpointermove=e=>{
+ const dx=e.clientX-startX,dy=e.clientY-startY;
+ if(id==='leftGrip')left=startLeft+dx;
+ if(id==='rightGrip')right=clamp(startRight-dx,164,$('layout').clientWidth-left-212);
+ if(id==='assetsGrip')treeRatio=clamp(top+dy,80,h-86)/h;
+ if(id==='chatGrip')propRatio=clamp(top+dy,80,h-86)/h;
+ layout()};
+ g.onlostpointercapture=()=>{g.onpointermove=null;g.classList.remove('drag');document.body.classList.remove('dragging')};
+ };
+}
+const bolts=Array.from({length:32},(_,i)=>['固定螺栓 · '+(i+1)]);
+const hierarchy=[['街道路灯',[['灯座'],['灯杆',[['上段支架',[['灯头组件',[['防护罩安装组件 · 外圈固定螺栓组',bolts],['灯罩'],['灯泡']]]]]]]]]];
+const states=[{closed:new Set(),selected:'街道路灯'},{closed:new Set(),selected:'街道路灯'}];
+function drawTree(){
+ const state=states[Number(scene)],root=$('tree');root.replaceChildren();
+ function add(nodes,depth){for(const [name,children] of nodes){
+ const row=document.createElement('div');row.className='row'+(state.selected===name?' chosen':'');row.style.paddingLeft=Math.min(depth*10,64)+'px';
+ const b=document.createElement('button');b.className='name';b.title=name;b.textContent=name;b.onclick=()=>{state.selected=name;drawTree()};row.append(b);
+ if(children){const arrow=document.createElement('button');arrow.className='arrow';arrow.textContent=state.closed.has(name)?'▸':'▾';arrow.setAttribute('aria-label','展开或收起 '+name);arrow.onclick=()=>{if(state.closed.has(name))state.closed.delete(name);else state.closed.add(name);drawTree()};row.append(arrow)}
+ root.append(row);if(children&&!state.closed.has(name))add(children,depth+1);
+ }}
+ add(hierarchy,0);$('selection').value=state.selected;
+}
+function page(s){scene=s;$('assets').hidden=$('assetsGrip').hidden=!s;$('model').classList.toggle('active',!s);$('scene').classList.toggle('active',s);$('treeTitle').textContent=s?'场景树':'模型部件';$('viewTitle').textContent=s?'街角 · 场景':'街道路灯 · 模型';drawTree();layout()}
+$('model').onclick=()=>page(false);$('scene').onclick=()=>page(true);
+$('chatToggle').onclick=()=>{chat=!chat;$('chat').hidden=$('chatGrip').hidden=!chat;$('chatToggle').setAttribute('aria-expanded',String(chat));layout()};
+for(const title of ['位置（m）','旋转（°）','缩放']){
+ const label=document.createElement('label');label.textContent=title;const group=document.createElement('div');group.className='xyz';
+ for(const axis of 'XYZ'){const item=document.createElement('div');item.textContent=axis;const field=document.createElement('input');field.readOnly=true;field.value=title==='缩放'?1:0;item.append(field);group.append(item)}
+ $('transforms').append(label,group);
+}
+const ctx=$('lamp').getContext('2d');
+function path(points,color,fill){ctx.beginPath();points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));if(fill){ctx.closePath();ctx.fillStyle=color;ctx.fill()}else{ctx.strokeStyle=color;ctx.stroke()}}
+for(let i=-4;i<=4;i++){path([[200+i*19-76,292+i*8+32],[200+i*19+76,292+i*8-32]],'#485361');path([[200+i*19-76,292-i*8-32],[200+i*19+76,292-i*8+32]],'#485361')}
+path([[173,292],[199,281],[227,292],[201,305]],'#707d83',true);path([[173,292],[201,305],[201,312],[173,299]],'#485461',true);path([[201,305],[227,292],[227,299],[201,312]],'#35414d',true);
+path([[194,292],[194,90],[202,86],[202,295]],'#90a0ac',true);path([[202,295],[202,86],[208,90],[208,292]],'#505f6b',true);
+path([[194,91],[194,79],[241,55],[246,62]],'#91a1ac',true);path([[228,74],[245,56],[265,67],[276,85],[252,95]],'#667785',true);path([[228,74],[252,85],[276,85],[252,95]],'#ffdc99',true);
+window.addEventListener('resize',layout);page(true);
+</script></html>

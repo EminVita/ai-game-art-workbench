@@ -1,0 +1,44 @@
+﻿{
+  "asset": "Models/BellkeeperTreehouse.glb",
+  "bytes": 3394536,
+  "editableParts": 18,
+  "meshes": 41,
+  "triangles": 31044,
+  "materials": [
+    "Furrowed_oak",
+    "Exposed_heartwood",
+    "Last_ochre_leaves",
+    "Weathered_endgrain",
+    "Smoke_darkened_oak",
+    "Forged_iron",
+    "Patinated_bronze",
+    "Blue_grey_slate",
+    "Amber_glass"
+  ],
+  "sizeMetres": [
+    8.027396958027225,
+    8.853495863606156,
+    7.513278489112854
+  ],
+  "axisOrder": "XYZ",
+  "stairs": 19,
+  "landingHeightMetres": 3.5999999046325684,
+  "deckHeightMetres": 3.599999904632567,
+  "landingEdgeDeltaMetres": 0.01769042491912831,
+  "doorPivot": [
+    -0.45,
+    3.6,
+    1.14
+  ],
+  "bellPivot": [
+    0,
+    6.99,
+    1.32
+  ],
+  "siblingTransformChecks": 18,
+  "corridorSections": 39,
+  "corridorWidthMetres": 0.7,
+  "corridorHeightMetres": 2,
+  "windowSamples": 1456,
+  "enclosureSamples": 7200
+}

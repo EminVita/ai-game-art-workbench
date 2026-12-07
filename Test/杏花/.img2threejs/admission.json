@@ -1,0 +1,14 @@
+{
+  "admitted": true,
+  "reasons": [],
+  "provenance": {
+    "viewpoint": "reference",
+    "sourcePath": "D:\\Works\\WorkBench\\Test\\杏花\\.img2threejs\\reference.png",
+    "width": 750,
+    "height": 1000,
+    "foregroundCoverage": 0.3001,
+    "largestComponentFraction": 0.9977,
+    "pHash": 13743484862993934856,
+    "duplicateOfHash": null
+  }
+}

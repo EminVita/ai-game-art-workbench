@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "kind": "mesh-parity-report",
+  "status": "pass",
+  "ok": true,
+  "reason": null,
+  "frozenAttributes": [
+    "position",
+    "normal",
+    "uv",
+    "index"
+  ],
+  "meshesFrozen": 135,
+  "meshesCompared": 135,
+  "failureCount": 0,
+  "failures": [],
+  "addedLegalCount": 4,
+  "addedLegal": [
+    "Calf_L.skinIndex",
+    "Calf_L.skinWeight",
+    "Calf_R.skinIndex",
+    "Calf_R.skinWeight"
+  ],
+  "summary": "mesh parity: PASS   (schema 1, frozen: position, normal, uv, index)\n  meshes frozen 135   compared 135   failures 0   added (legal) 4\n  added (legal): Calf_L.skinIndex, Calf_L.skinWeight, Calf_R.skinIndex, Calf_R.skinWeight"
+}

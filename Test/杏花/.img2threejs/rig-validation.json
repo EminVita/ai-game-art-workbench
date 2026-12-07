@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "errors": [],
+  "warnings": [
+    "joints with no active vertex influence: Figure, Qipao, Head, Arm_L, Arm_R, Shoe_L, Shoe_R"
+  ],
+  "summary": {
+    "jointCount": 11,
+    "rootJointCount": 1,
+    "admittedZeroLengthBoneCount": 0,
+    "vertexCount": 896,
+    "maxInfluences": 4,
+    "activeVertexCountByJoint": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      256,
+      256,
+      0,
+      256,
+      256,
+      0
+    ]
+  },
+  "evidenceBoundary": "structural payload only; runtime deformation and screenshot gates are separate"
+}

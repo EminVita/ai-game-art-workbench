@@ -1,0 +1,6914 @@
+{
+  "targetName": "Xinghua",
+  "targetId": "xinghua",
+  "schemaVersion": "2.1",
+  "terminologyProfile": {
+    "domain": "real-time procedural Three.js asset",
+    "geometryTerms": [
+      "silhouette",
+      "topology",
+      "primitive",
+      "bevel",
+      "chamfer",
+      "taper",
+      "bend",
+      "boolean cut",
+      "edge loop",
+      "surface normal",
+      "displacement"
+    ],
+    "materialTerms": [
+      "albedo",
+      "baseColor",
+      "roughness",
+      "metalness",
+      "normal map",
+      "bump map",
+      "ambient occlusion",
+      "cavity dirt",
+      "edge wear",
+      "clearcoat"
+    ],
+    "lightingTerms": [
+      "key light",
+      "fill light",
+      "rim light",
+      "HDRI/environment reflection",
+      "contact shadow"
+    ],
+    "descriptionRule": "Use measurable 3D graphics terms. Avoid vague words unless they are paired with concrete geometry/material/shader parameters."
+  },
+  "sourceImage": ".img2threejs/reference.png",
+  "referenceCamera": {
+    "solved": false,
+    "fovDegrees": 40.0,
+    "aspect": 0.75,
+    "orientation": {
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "roll": 0.0
+    },
+    "positionHint": [
+      0.0,
+      0.0,
+      3.0
+    ],
+    "note": "For likeness work, solve the reference camera (forge/stage1_intake/solve_camera_pose.py) so the review render aligns with the photo and the reference can be projected. Confirm by overlay review."
+  },
+  "suitability": "conditional",
+  "scores": {
+    "object_isolation": 0,
+    "silhouette_readability": 0,
+    "depth_inference": 0,
+    "primitive_decomposition": 0,
+    "material_procedurality": 0,
+    "occlusion_risk": 0,
+    "interaction_fit": 0
+  },
+  "preSpecAssessment": {
+    "objectClass": {
+      "primaryType": "painted chibi collectible",
+      "primaryDomain": "character",
+      "formLanguage": [
+        "round cheek volume",
+        "swept locks"
+      ],
+      "structureKind": [
+        "rigid multipart miniature"
+      ],
+      "motionPotential": [
+        "manual component transforms"
+      ],
+      "materialFamilies": [
+        "painted resin",
+        "gilt ornaments"
+      ],
+      "notes": "Fill from direct visual inspection before writing the final spec. Do not use fixed domain profiles. Set primaryDomain to object, character, or hybrid."
+    },
+    "complexity": {
+      "tier": "complex",
+      "scores": {
+        "silhouetteComplexity": 0,
+        "componentCount": 0,
+        "hierarchyDepth": 0,
+        "repetitionDensity": 0,
+        "materialLayerCount": 0,
+        "localDetailDensity": 0,
+        "occlusionRisk": 0,
+        "actionReadinessNeed": 0
+      },
+      "estimatedCounts": {
+        "macroComponents": 1,
+        "mesoComponents": 0,
+        "microFeatureGroups": 0,
+        "materialLayers": 1,
+        "repetitionSystems": 0
+      },
+      "reasoning": [
+        "Assess 'Xinghua' from the image before finalizing componentTree/materials."
+      ]
+    },
+    "specDepthDecision": {
+      "requiredDepth": "complex",
+      "minimumComponentLevels": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "needsRepetitionSystems": true,
+      "needsMaterialLocalOverrides": true,
+      "needsMultipleReviewViews": true,
+      "needsActionReadyHierarchy": true,
+      "rationale": "Choose simple/moderate/complex/ultra-complex from observed structure, not from a hardcoded domain."
+    },
+    "unknownsToResolveBeforeImplementation": [],
+    "detailInventory": {
+      "scanMethod": "component-zones",
+      "targetMinDetails": 10,
+      "note": "Enumerate every identity-defining small detail before authoring the spec. Each detail must map to a component.localFeatures entry or material.localOverrides entry, never prose only. Use forge/stage1_intake/build_detail_inventory.py to scan zones.",
+      "details": [
+        {
+          "id": "Root-detail",
+          "kind": "contour",
+          "description": "figure and plinth",
+          "mapsTo": {
+            "ref": "Root-detail"
+          }
+        },
+        {
+          "id": "Plinth-detail",
+          "kind": "contour",
+          "description": "rounded stepped jade-glaze foot",
+          "mapsTo": {
+            "ref": "Plinth-detail"
+          }
+        },
+        {
+          "id": "Figure-detail",
+          "kind": "contour",
+          "description": "upright pose",
+          "mapsTo": {
+            "ref": "Figure-detail"
+          }
+        },
+        {
+          "id": "Head-detail",
+          "kind": "contour",
+          "description": "wide lower cheeks and low chin",
+          "mapsTo": {
+            "ref": "Head-detail"
+          }
+        },
+        {
+          "id": "Hair-detail",
+          "kind": "contour",
+          "description": "scalloped swept hairline",
+          "mapsTo": {
+            "ref": "Hair-detail"
+          }
+        },
+        {
+          "id": "Fringe-detail",
+          "kind": "contour",
+          "description": "swept tapered fringe",
+          "mapsTo": {
+            "ref": "Fringe-detail"
+          }
+        },
+        {
+          "id": "Bun_L-detail",
+          "kind": "contour",
+          "description": "wound double bun left",
+          "mapsTo": {
+            "ref": "Bun_L-detail"
+          }
+        },
+        {
+          "id": "Bun_R-detail",
+          "kind": "contour",
+          "description": "wound double bun right",
+          "mapsTo": {
+            "ref": "Bun_R-detail"
+          }
+        },
+        {
+          "id": "Hairpin-detail",
+          "kind": "contour",
+          "description": "five petal hairpin and hanging jade drops",
+          "mapsTo": {
+            "ref": "Hairpin-detail"
+          }
+        },
+        {
+          "id": "Face-detail",
+          "kind": "contour",
+          "description": "curved face paint",
+          "mapsTo": {
+            "ref": "Face-detail"
+          }
+        },
+        {
+          "id": "Eye_L-detail",
+          "kind": "contour",
+          "description": "two-tone oval left",
+          "mapsTo": {
+            "ref": "Eye_L-detail"
+          }
+        },
+        {
+          "id": "Eye_R-detail",
+          "kind": "contour",
+          "description": "two-tone oval right",
+          "mapsTo": {
+            "ref": "Eye_R-detail"
+          }
+        },
+        {
+          "id": "Smile-detail",
+          "kind": "contour",
+          "description": "open curved coral smile",
+          "mapsTo": {
+            "ref": "Smile-detail"
+          }
+        },
+        {
+          "id": "Qipao-detail",
+          "kind": "contour",
+          "description": "fitted shoulders and flared skirt",
+          "mapsTo": {
+            "ref": "Qipao-detail"
+          }
+        },
+        {
+          "id": "Collar-detail",
+          "kind": "contour",
+          "description": "raised mandarin collar",
+          "mapsTo": {
+            "ref": "Collar-detail"
+          }
+        },
+        {
+          "id": "Placket-detail",
+          "kind": "contour",
+          "description": "bound diagonal opening",
+          "mapsTo": {
+            "ref": "Placket-detail"
+          }
+        },
+        {
+          "id": "Fastenings-detail",
+          "kind": "contour",
+          "description": "three knotted loop buttons",
+          "mapsTo": {
+            "ref": "Fastenings-detail"
+          }
+        },
+        {
+          "id": "Embroidery-detail",
+          "kind": "contour",
+          "description": "branch of five-petal apricot flowers",
+          "mapsTo": {
+            "ref": "Embroidery-detail"
+          }
+        },
+        {
+          "id": "Arm_L-detail",
+          "kind": "contour",
+          "description": "compact rounded fist aligned below wrist L",
+          "mapsTo": {
+            "ref": "Arm_L-detail"
+          }
+        },
+        {
+          "id": "Leg_L-detail",
+          "kind": "contour",
+          "description": "tapered lower leg L",
+          "mapsTo": {
+            "ref": "Leg_L-detail"
+          }
+        },
+        {
+          "id": "Shoe_L-detail",
+          "kind": "contour",
+          "description": "red vamp and cream sole L",
+          "mapsTo": {
+            "ref": "Shoe_L-detail"
+          }
+        },
+        {
+          "id": "Sleeve_L-detail",
+          "kind": "contour",
+          "description": "short sleeve with piping L",
+          "mapsTo": {
+            "ref": "Sleeve_L-detail"
+          }
+        },
+        {
+          "id": "Arm_R-detail",
+          "kind": "contour",
+          "description": "compact rounded fist aligned below wrist R",
+          "mapsTo": {
+            "ref": "Arm_R-detail"
+          }
+        },
+        {
+          "id": "Leg_R-detail",
+          "kind": "contour",
+          "description": "tapered lower leg R",
+          "mapsTo": {
+            "ref": "Leg_R-detail"
+          }
+        },
+        {
+          "id": "Shoe_R-detail",
+          "kind": "contour",
+          "description": "red vamp and cream sole R",
+          "mapsTo": {
+            "ref": "Shoe_R-detail"
+          }
+        },
+        {
+          "id": "Sleeve_R-detail",
+          "kind": "contour",
+          "description": "short sleeve with piping R",
+          "mapsTo": {
+            "ref": "Sleeve_R-detail"
+          }
+        }
+      ]
+    },
+    "anatomy": {
+      "applies": true,
+      "styleHeads": 2.16,
+      "proportions": {
+        "headUnit": 0.414,
+        "torso": 1.49,
+        "legs": 0.67,
+        "shoulderWidth": 0.43,
+        "hipWidth": 0.46
+      },
+      "pose": {
+        "type": "front-facing upright, arms 28 degrees from vertical",
+        "jointAngles": {
+          "shoulderAbduction": 28
+        }
+      },
+      "faceLandmarks": {
+        "eyeLine": 0.74,
+        "eyeSpacing": 0.32,
+        "noseBase": 0.85,
+        "mouthLine": 0.94,
+        "hairline": 0.45
+      },
+      "features": [],
+      "confidence": 0.88,
+      "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+    },
+    "sourceImage": ".img2threejs/reference.png",
+    "pipelineRouting": {
+      "version": 1,
+      "track": "character-v1.5",
+      "source": "explicit",
+      "status": "resolved",
+      "classification": {
+        "kind": "character",
+        "confidence": 1.0,
+        "evidenceRefs": [
+          "pipeline-routing:explicit:character-v1.5"
+        ],
+        "provider": "pipeline-routing-cli",
+        "version": "1"
+      },
+      "conflicts": []
+    }
+  },
+  "qualityContract": {
+    "qualityBar": "complex",
+    "definitionOfDone": [
+      "The rendered model matches the reference silhouette, primary proportions, visible component hierarchy, material response, and most recognizable local features for the selected fidelity tier."
+    ],
+    "minimumSpecDepth": {
+      "macroComponents": 3,
+      "mesoComponents": 8,
+      "microFeatureGroups": 5,
+      "materialLayers": 3,
+      "repetitionSystems": 1,
+      "reviewViewpoints": 4
+    },
+    "featureGroups": [
+      {
+        "id": "overall-silhouette",
+        "name": "Overall silhouette and proportions",
+        "required": true,
+        "qualityCriteria": [
+          "Bounding shape, dominant curves, negative spaces, and scale relationships are explicitly described."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model reads as a generic placeholder instead of the reference object",
+          "major proportions are guessed without evidence"
+        ]
+      },
+      {
+        "id": "primary-structure",
+        "name": "Primary structure and hierarchy",
+        "required": true,
+        "qualityCriteria": [
+          "Major parts, joints, seams, contact points, and parent-child relationships are named before code generation."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "large visible parts are merged into one mesh",
+          "component hierarchy is too shallow for the observed complexity"
+        ]
+      },
+      {
+        "id": "attachment-joint-correctness",
+        "name": "Attachment and joint correctness",
+        "required": true,
+        "qualityCriteria": [
+          "Every visible child appendage, branch, limb, handle, connector, tube, cable, horn, wing, leg, or hinged part has an attachment contract with parent socket, localStart/localEnd, contact type, embed/overlap, and gap tolerance."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "child part root floats away from the parent",
+          "branch/limb/tube is centered in space instead of pivoting from its root",
+          "parent-child transform mixes world and local coordinates"
+        ]
+      },
+      {
+        "id": "surface-material-response",
+        "name": "Surface material response",
+        "required": true,
+        "qualityCriteria": [
+          "Albedo zones, roughness, normal/bump/displacement intent, cavity dirt, edge wear, and local overrides are specified where visible.",
+          "Important materials define independent albedo, roughness, height/normal, and AO responses instead of reusing one texture for unrelated PBR channels.",
+          "Surface response is decomposed into macro, meso, and micro frequency bands with scale and amplitude tied to object scale."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "surface looks like flat plastic",
+          "local material variation is missing or not tied to image evidence"
+        ]
+      },
+      {
+        "id": "reference-lookdev",
+        "name": "Reference color, material, and lighting response",
+        "required": true,
+        "qualityCriteria": [
+          "Material-pass names the reference-derived albedo palette, roughness variation, tactile normal/bump/displacement response, and local masks.",
+          "When a source image is available, run reference PBR extraction and require confidence >= 0.7 before treating maps as implementation-ready.",
+          "Lighting-pass names key/fill/rim or environment light, exposure, tone mapping, background, and contact shadow behavior.",
+          "Neutral, grazing-angle, and reference-matched renders prove that surface relief survives relighting and is not painted into albedo."
+        ],
+        "evidenceRefs": [
+          "full-object"
+        ],
+        "failureModes": [
+          "model has acceptable shape but reads as flat shaded or plastic",
+          "colors are a generic average instead of reference-observed local color zones",
+          "lighting is evenly ambient and cannot reproduce the source value range"
+        ]
+      }
+    ],
+    "visualDeltaChecks": [
+      "silhouette and negative-space delta",
+      "component hierarchy depth delta",
+      "repetition density and distribution delta",
+      "material albedo/roughness/normal response delta",
+      "local feature placement and scale delta"
+    ],
+    "antiShallowSpecRules": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ],
+    "mustNotDo": [
+      "Do not proceed to code if qualityContract.qualityBar is unassessed.",
+      "Do not proceed to code if the spec only contains a root component for a moderate or complex object.",
+      "Do not proceed to code if required featureGroups are not represented by componentTree, materials, or repetitionSystems.",
+      "Do not proceed to code if visible local features are described only in prose and not attached to components/materials/evidenceRefs.",
+      "Do not proceed past structural-pass if attached child parts lack attachment.parentSocket, localStart, localEnd, embedDepth/overlap, and gapTolerance.",
+      "Do not pass material look-dev when albedo is reused as roughness, height, normal, or AO.",
+      "Do not pass material look-dev without macro, meso, and micro surface frequency bands for close-up materials.",
+      "Do not pass reference-fidelity material look-dev from a source image without usable referencePbr maps or an explicit documented limitation.",
+      "Do not patch a spec with extracted PBR maps when extraction confidence is below the target threshold unless the user explicitly accepts lower fidelity.",
+      "Do not place adjacent separate-geometry parts below 0.02 world-unit seam overlap (source: grimoire/build/geometry_patterns.md).",
+      "Do not satisfy raised or recessed relief, fasteners, or grip structure with a map alone when the feature affects form; use geometry or displacement (source: grimoire/build/geometry_patterns.md).",
+      "Adjacent components must overlap by at least 0.02 world units at shared seams (source: grimoire/build/geometry_patterns.md).",
+      "Raised or recessed relief and fasteners must be geometry, instanced micro-parts, or displacement; a map alone is an approximation (source: grimoire/build/geometry_patterns.md)."
+    ]
+  },
+  "qualityTargets": {
+    "targetFidelity": 0.7,
+    "mustMatch": [
+      "macro silhouette and proportions",
+      "primary material albedo/roughness response",
+      "reference-derived PBR material response at or above 0.7 confidence when source pixels are usable",
+      "most recognizable local features"
+    ],
+    "niceToHave": [
+      "micro scratches, stains, chips, and dirt masks",
+      "secondary lighting match"
+    ],
+    "fpsTarget": 60,
+    "reviewViewpoints": [
+      "front",
+      "three-quarter",
+      "side",
+      "thickness-axis",
+      "long-axis"
+    ]
+  },
+  "selfCorrectLoop": {
+    "enabled": true,
+    "visualAcceptance": {
+      "reviewer": "ai-vision",
+      "threshold": 0.7,
+      "comparisonArtifactRequired": true,
+      "layerScoresRequired": true,
+      "codePixelDiffIsAcceptanceAuthority": false,
+      "scoringRule": "AI vision must inspect a side-by-side reference/render sheet and score the current pass from 0 to 1. Pixel-diff code may assist diagnostics but cannot approve a pass.",
+      "requiredLayerScores": [
+        "silhouetteProportion",
+        "componentStructure",
+        "formDetail",
+        "materialSurface",
+        "lightingCamera"
+      ],
+      "featureReviewPolicy": {
+        "enabled": true,
+        "reviewUnit": "semantic-subsystem",
+        "maxCriticalFeaturesPerPass": 5,
+        "maxImportantFeaturesPerPass": 3,
+        "criticalDefaultThreshold": 0.8,
+        "importantAverageThreshold": 0.65,
+        "adaptiveEscalation": true,
+        "singleImagePairOnly": true,
+        "selectionRule": "Choose only the most visually salient, identity-defining, user-prioritized, or high-risk semantic systems. Group repeated parts instead of reviewing every mesh. AI vision scores every selected feature from the same full reference/render pair."
+      }
+    },
+    "reviewAfterPasses": [
+      "blockout",
+      "structural-pass",
+      "form-refinement",
+      "material-pass",
+      "surface-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "allowedActions": [
+      "continue",
+      "refine-spec",
+      "refine-code",
+      "request-input",
+      "stop"
+    ],
+    "specRefineTriggers": [
+      "missing component",
+      "wrong primitive family",
+      "wrong proportions",
+      "material layer under-specified",
+      "local feature not traceable to viewEvidence",
+      "reference ambiguity discovered during implementation"
+    ],
+    "codeRefineTriggers": [
+      "spec is adequate but generated geometry/material does not match",
+      "browser render differs from reference",
+      "performance budget exceeded",
+      "lighting hides geometry or material response"
+    ],
+    "stopCriteria": [
+      "target fidelity reached or user accepts current approximation",
+      "remaining gaps require new reference images or manual art"
+    ],
+    "screenshotPolicy": {
+      "requiredForPasses": [
+        "blockout",
+        "structural-pass",
+        "form-refinement",
+        "material-pass",
+        "surface-pass",
+        "lighting-pass",
+        "interaction-pass"
+      ],
+      "preferredCapture": "in-app-browser-screenshot",
+      "fallbackCapture": "user-supplied-screenshot-path",
+      "minimumEvidence": "Each visual pass needs a reference image, rendered screenshot, side-by-side comparison sheet, AI vision score, layer scores, and critique before choosing continue.",
+      "reviewPairRule": "Compare the same camera/viewpoint whenever possible; do not judge a front reference against a random render angle.",
+      "acceptanceAuthority": "AI vision review of the comparison sheet. Code-generated pixel similarity is not sufficient evidence."
+    }
+  },
+  "featureReviewTargets": [
+    {
+      "id": "anatomy-proportion",
+      "name": "Head-unit proportions and pose",
+      "tier": "critical",
+      "passIds": [
+        "blockout",
+        "proportion-lock"
+      ],
+      "minimumScore": 0.78,
+      "mustPass": true,
+      "componentRefs": [
+        "Figure",
+        "Head",
+        "Qipao"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "face-landmark-placement",
+      "name": "Painted oval eyes and curved open mouth on the cheek surface",
+      "tier": "critical",
+      "passIds": [
+        "feature-placement"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "Figure",
+        "Head",
+        "Qipao"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "pose-silhouette",
+      "name": "Pose and full-body silhouette",
+      "tier": "critical",
+      "passIds": [
+        "blockout",
+        "proportion-lock"
+      ],
+      "minimumScore": 0.75,
+      "mustPass": true,
+      "componentRefs": [
+        "Figure",
+        "Head",
+        "Qipao"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    },
+    {
+      "id": "outfit-and-palette",
+      "name": "Outfit + accessories + palette",
+      "tier": "important",
+      "passIds": [
+        "material-pass"
+      ],
+      "minimumScore": 0.7,
+      "mustPass": false,
+      "componentRefs": [
+        "Figure",
+        "Head",
+        "Qipao"
+      ],
+      "evidenceRefs": [
+        "full-object"
+      ]
+    }
+  ],
+  "sculptPipeline": {
+    "passGateMode": "locked-sequential",
+    "passOrder": [
+      "blockout",
+      "structural-pass",
+      "proportion-lock",
+      "feature-placement",
+      "material-pass",
+      "lighting-pass",
+      "interaction-pass",
+      "optimization-pass"
+    ],
+    "currentPass": "blockout",
+    "completedPasses": [],
+    "lastCompletedPass": "",
+    "blockedReason": "blockout requires a browser screenshot and self-correction review before structural-pass unlocks",
+    "nextRequiredEvidence": [
+      "blockout browser render screenshot from your agent's browser/screenshot tool",
+      "side-by-side reference/render comparison sheet",
+      "AI vision score >= 0.7 with layer scores and mismatch critique",
+      "critical semantic feature scores from the same image pair meeting their individual thresholds",
+      "reviewHistory entry for blockout with action=continue"
+    ]
+  },
+  "lookDevTargets": {
+    "qualityPriority": "reference-fidelity",
+    "materialPass": {
+      "albedoPaletteRequired": true,
+      "roughnessVariationRequired": true,
+      "normalOrBumpRequired": true,
+      "localOverridesRequired": true,
+      "minimumTextureResolution": 1024,
+      "preferredTextureResolution": 2048,
+      "independentMapChannels": [
+        "albedo",
+        "roughness",
+        "height",
+        "normal",
+        "ambient-occlusion"
+      ],
+      "requiredSurfaceFrequencyBands": [
+        "macro",
+        "meso",
+        "micro"
+      ],
+      "geometryReliefRequiredWhenSilhouetteAffected": true,
+      "referencePbrExtraction": {
+        "requiredWhenSourceImagePresent": true,
+        "targetThreshold": 0.7,
+        "stopOnLowConfidence": true,
+        "script": "forge/stage1_intake/extract_pbr_evidence.py",
+        "acceptedLimitation": "single-image extraction is reference-derived inference, not exact photogrammetry"
+      },
+      "mustAvoid": [
+        "single flat albedo per material",
+        "uniform roughness",
+        "albedo texture reused as roughness/height/normal/AO",
+        "single-frequency random noise",
+        "plastic-looking smooth bark, stone, cloth, foliage, or aged material",
+        "local color/detail described only in prose without material masks",
+        "claiming exact PBR recovery when confidence is below the target threshold"
+      ]
+    },
+    "lightingPass": {
+      "requiredTerms": [
+        "key light",
+        "fill light",
+        "rim or environment light",
+        "exposure",
+        "tone mapping",
+        "background",
+        "contact shadow"
+      ],
+      "mustAvoid": [
+        "ambient-only lighting",
+        "flat value range",
+        "missing contact shadow",
+        "reference lighting copied without separating material readability"
+      ]
+    },
+    "screenshotReview": [
+      "Compare albedo palette and local color zones.",
+      "Compare roughness/normal/bump response under light.",
+      "Compare cavity dirt, edge wear, stains, moss, scratches, or other local masks.",
+      "Compare key/fill/rim structure, exposure, tone mapping, background, and contact shadows.",
+      "Capture a neutral-light render to verify material readability without reference lighting.",
+      "Capture a grazing-light close-up to expose flat normals, uniform roughness, tiling, and plastic highlights.",
+      "Capture a reference-matched render from the same camera framing as the source."
+    ]
+  },
+  "actionReadiness": {
+    "contract": "Every macro/meso component should be generated as a stable named Object3D pivot node with a mesh child, action metadata, optional sockets, collider proxy, and destruction metadata.",
+    "defaultRigType": "action-ready-static-rig",
+    "rootMotionNode": "root",
+    "requiredComponentFields": [
+      "id",
+      "parent",
+      "transform",
+      "attachment for child appendages, connectors, limbs, tubes, handles, legs, horns, wings, branches, or cables",
+      "actionProfile.animationRole",
+      "actionProfile.pivot",
+      "actionProfile.collider",
+      "actionProfile.destruction"
+    ],
+    "transformChannels": [
+      "translate",
+      "rotate",
+      "scale",
+      "bend",
+      "twist",
+      "detach",
+      "visibility",
+      "material-state"
+    ],
+    "authoringRules": [
+      "Do not collapse independently movable parts into one mesh.",
+      "Put transforms on component pivot groups, not only on raw meshes.",
+      "For attached child parts, put the pivot at the semantic root/socket and build visible geometry from localStart to localEnd.",
+      "Represent hinge, socket, detachable, and breakable intent even when no animation is implemented yet.",
+      "Use simplified collider proxies for runtime physics instead of visual mesh colliders by default."
+    ],
+    "destructionPolicy": {
+      "defaultBreakable": false,
+      "fractureGroupNaming": "Use stable semantic names such as body-shell, left-hinge, glass-panel, branch-segment.",
+      "debrisStrategy": "Prefer detachable component groups and a small number of procedural fragments over random mesh explosion."
+    }
+  },
+  "assumptions": [
+    "Original restyling of the reference proportions. Rear hairline, double buns, qipao construction, embroidery, depth and shoe backs are inferred.",
+    "Static multipart miniature. Absolute size is a design choice.",
+    "The rounded occiput and crown are inferred from a single frontal image. Head sections store [height, transverse radius, depth radius, z centre]."
+  ],
+  "coordinateFrame": {
+    "front": "+Z",
+    "up": "+Y",
+    "scaleReference": "one authoring unit = 0.2 mm; sole plane y=0"
+  },
+  "silhouette": {
+    "boundingShape": "wide round head with twin buns over a short tapered dress",
+    "symmetry": "bilateral stance, asymmetric fringe and floral trims",
+    "aspectRatios": [
+      0.49
+    ],
+    "dominantCurves": [
+      "chin arc",
+      "twin coiled buns",
+      "rounded fists below tapered wrists"
+    ],
+    "negativeSpaces": [
+      "between forearms and waist",
+      "between ankles"
+    ],
+    "landmarks": [
+      "eyes y589",
+      "chin y482",
+      "crown y895"
+    ]
+  },
+  "viewEvidence": [
+    {
+      "id": "full-object",
+      "view": "primary",
+      "imageRegion": {
+        "x": 0.0,
+        "y": 0.0,
+        "width": 1.0,
+        "height": 1.0,
+        "units": "normalized"
+      },
+      "observations": [
+        "Frontal single-view reference; silhouette includes spiked hair and separate shorts. Target replaces both with round buns and a continuous dress."
+      ],
+      "confidence": 0.5
+    }
+  ],
+  "componentTree": [
+    {
+      "id": "Root",
+      "name": "Root",
+      "level": "macro",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "figure and plinth",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": null,
+      "attachment": null,
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Root-detail",
+          "description": "figure and plinth"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Plinth",
+      "name": "Plinth",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "rounded stepped jade-glaze foot",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Root",
+      "attachment": {
+        "parentId": "Root",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "celadon"
+        }
+      },
+      "material": "celadon",
+      "materialLayers": [
+        "celadon"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Plinth-detail",
+          "description": "rounded stepped jade-glaze foot"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(187, 211, 199, 1)",
+        "secondaryAlbedo": "rgba(187, 211, 199, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Figure",
+      "name": "Figure",
+      "level": "macro",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "upright pose",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Root",
+      "attachment": {
+        "parentId": "Root",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "cloth"
+        }
+      },
+      "material": "cloth",
+      "materialLayers": [
+        "cloth"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Figure-detail",
+          "description": "upright pose"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(223, 100, 46, 1)",
+        "secondaryAlbedo": "rgba(223, 100, 46, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Head",
+      "name": "Head",
+      "level": "macro",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "wide lower cheeks and low chin",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Head-detail",
+          "description": "wide lower cheeks and low chin"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Hair",
+      "name": "Hair",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "scalloped swept hairline",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Head",
+      "attachment": {
+        "parentId": "Head",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "hair"
+        }
+      },
+      "material": "hair",
+      "materialLayers": [
+        "hair"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Hair-detail",
+          "description": "scalloped swept hairline"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(85, 48, 34, 1)",
+        "secondaryAlbedo": "rgba(85, 48, 34, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Fringe",
+      "name": "Fringe",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "swept tapered fringe",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Hair",
+      "attachment": {
+        "parentId": "Hair",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "lock"
+        }
+      },
+      "material": "lock",
+      "materialLayers": [
+        "lock"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Fringe-detail",
+          "description": "swept tapered fringe"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(104, 59, 41, 1)",
+        "secondaryAlbedo": "rgba(104, 59, 41, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Bun_L",
+      "name": "Bun_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "wound double bun left",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Hair",
+      "attachment": {
+        "parentId": "Hair",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "hair"
+        }
+      },
+      "material": "hair",
+      "materialLayers": [
+        "hair"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Bun_L-detail",
+          "description": "wound double bun left"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(85, 48, 34, 1)",
+        "secondaryAlbedo": "rgba(85, 48, 34, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Bun_R",
+      "name": "Bun_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "wound double bun right",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Hair",
+      "attachment": {
+        "parentId": "Hair",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "hair"
+        }
+      },
+      "material": "hair",
+      "materialLayers": [
+        "hair"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Bun_R-detail",
+          "description": "wound double bun right"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(85, 48, 34, 1)",
+        "secondaryAlbedo": "rgba(85, 48, 34, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Hairpin",
+      "name": "Hairpin",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "five petal hairpin and hanging jade drops",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Hair",
+      "attachment": {
+        "parentId": "Hair",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "gold"
+        }
+      },
+      "material": "gold",
+      "materialLayers": [
+        "gold"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Hairpin-detail",
+          "description": "five petal hairpin and hanging jade drops"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(233, 185, 100, 1)",
+        "secondaryAlbedo": "rgba(233, 185, 100, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Face",
+      "name": "Face",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "curved face paint",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Head",
+      "attachment": {
+        "parentId": "Head",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Face-detail",
+          "description": "curved face paint"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Eye_L",
+      "name": "Eye_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "two-tone oval left",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Face",
+      "attachment": {
+        "parentId": "Face",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "eye"
+        }
+      },
+      "material": "eye",
+      "materialLayers": [
+        "eye"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Eye_L-detail",
+          "description": "two-tone oval left"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(79, 40, 36, 1)",
+        "secondaryAlbedo": "rgba(79, 40, 36, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Eye_R",
+      "name": "Eye_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "two-tone oval right",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Face",
+      "attachment": {
+        "parentId": "Face",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "eye"
+        }
+      },
+      "material": "eye",
+      "materialLayers": [
+        "eye"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Eye_R-detail",
+          "description": "two-tone oval right"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(79, 40, 36, 1)",
+        "secondaryAlbedo": "rgba(79, 40, 36, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Smile",
+      "name": "Smile",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "open curved coral smile",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Face",
+      "attachment": {
+        "parentId": "Face",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "rose"
+        }
+      },
+      "material": "rose",
+      "materialLayers": [
+        "rose"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Smile-detail",
+          "description": "open curved coral smile"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(203, 82, 87, 1)",
+        "secondaryAlbedo": "rgba(203, 82, 87, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Qipao",
+      "name": "Qipao",
+      "level": "macro",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "fitted shoulders and flared skirt",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Figure",
+      "attachment": {
+        "parentId": "Figure",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "cloth"
+        }
+      },
+      "material": "cloth",
+      "materialLayers": [
+        "cloth"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Qipao-detail",
+          "description": "fitted shoulders and flared skirt"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(223, 100, 46, 1)",
+        "secondaryAlbedo": "rgba(223, 100, 46, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Collar",
+      "name": "Collar",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "raised mandarin collar",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "trim"
+        }
+      },
+      "material": "trim",
+      "materialLayers": [
+        "trim"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Collar-detail",
+          "description": "raised mandarin collar"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(25, 62, 69, 1)",
+        "secondaryAlbedo": "rgba(25, 62, 69, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Placket",
+      "name": "Placket",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "bound diagonal opening",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "gold"
+        }
+      },
+      "material": "gold",
+      "materialLayers": [
+        "gold"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Placket-detail",
+          "description": "bound diagonal opening"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(233, 185, 100, 1)",
+        "secondaryAlbedo": "rgba(233, 185, 100, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Fastenings",
+      "name": "Fastenings",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "three knotted loop buttons",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "gold"
+        }
+      },
+      "material": "gold",
+      "materialLayers": [
+        "gold"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Fastenings-detail",
+          "description": "three knotted loop buttons"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(233, 185, 100, 1)",
+        "secondaryAlbedo": "rgba(233, 185, 100, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Embroidery",
+      "name": "Embroidery",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "branch of five-petal apricot flowers",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "petal"
+        }
+      },
+      "material": "petal",
+      "materialLayers": [
+        "petal"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Embroidery-detail",
+          "description": "branch of five-petal apricot flowers"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 220, 178, 1)",
+        "secondaryAlbedo": "rgba(255, 220, 178, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Arm_L",
+      "name": "Arm_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "compact rounded fist aligned below wrist L",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Arm_L-detail",
+          "description": "compact rounded fist aligned below wrist L"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Leg_L",
+      "name": "Leg_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "tapered lower leg L",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Figure",
+      "attachment": {
+        "parentId": "Figure",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Leg_L-detail",
+          "description": "tapered lower leg L"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Shoe_L",
+      "name": "Shoe_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "red vamp and cream sole L",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Knee_L",
+      "attachment": {
+        "parentId": "Knee_L",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "ivory"
+        }
+      },
+      "material": "ivory",
+      "materialLayers": [
+        "ivory"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Shoe_L-detail",
+          "description": "red vamp and cream sole L"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(248, 235, 218, 1)",
+        "secondaryAlbedo": "rgba(248, 235, 218, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Sleeve_L",
+      "name": "Sleeve_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "short sleeve with piping L",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Arm_L",
+      "attachment": {
+        "parentId": "Arm_L",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "cloth"
+        }
+      },
+      "material": "cloth",
+      "materialLayers": [
+        "cloth"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Sleeve_L-detail",
+          "description": "short sleeve with piping L"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(223, 100, 46, 1)",
+        "secondaryAlbedo": "rgba(223, 100, 46, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Arm_R",
+      "name": "Arm_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "compact rounded fist aligned below wrist R",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Qipao",
+      "attachment": {
+        "parentId": "Qipao",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Arm_R-detail",
+          "description": "compact rounded fist aligned below wrist R"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Leg_R",
+      "name": "Leg_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "tapered lower leg R",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Figure",
+      "attachment": {
+        "parentId": "Figure",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Leg_R-detail",
+          "description": "tapered lower leg R"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Shoe_R",
+      "name": "Shoe_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "red vamp and cream sole R",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Knee_R",
+      "attachment": {
+        "parentId": "Knee_R",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "ivory"
+        }
+      },
+      "material": "ivory",
+      "materialLayers": [
+        "ivory"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Shoe_R-detail",
+          "description": "red vamp and cream sole R"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(248, 235, 218, 1)",
+        "secondaryAlbedo": "rgba(248, 235, 218, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Sleeve_R",
+      "name": "Sleeve_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "short sleeve with piping R",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Arm_R",
+      "attachment": {
+        "parentId": "Arm_R",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "cloth"
+        }
+      },
+      "material": "cloth",
+      "materialLayers": [
+        "cloth"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [
+        {
+          "id": "Sleeve_R-detail",
+          "description": "short sleeve with piping R"
+        }
+      ],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(223, 100, 46, 1)",
+        "secondaryAlbedo": "rgba(223, 100, 46, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Knee_L",
+      "name": "Knee_L",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Knee pivot, rigid sock and blended calf.",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Leg_L",
+      "attachment": {
+        "parentId": "Leg_L",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    },
+    {
+      "id": "Knee_R",
+      "name": "Knee_R",
+      "level": "meso",
+      "role": "module",
+      "importance": 1.0,
+      "confidence": 0.8,
+      "primitive": "sphere",
+      "topologyClass": "assembled-solid",
+      "topologyRationale": "Knee pivot, rigid sock and blended calf.",
+      "geometryDescriptor": {
+        "topologyIntent": "stylized character part",
+        "edgeTreatment": {
+          "type": "none",
+          "bevelRadius": 0.0,
+          "segments": 1
+        },
+        "deformationStack": [],
+        "uvStrategy": "generated procedural coordinates",
+        "normalStrategy": "smooth vertex normals"
+      },
+      "parent": "Leg_R",
+      "attachment": {
+        "parentId": "Leg_R",
+        "localStart": [
+          0,
+          0,
+          0
+        ],
+        "localEnd": [
+          0,
+          1,
+          0
+        ],
+        "contactType": "nested rigid group",
+        "overlap": 1,
+        "gapTolerance": 1
+      },
+      "dimensions": {
+        "width": 1.0,
+        "height": 1.0,
+        "depth": 1.0,
+        "units": "relative",
+        "confidence": 0.8
+      },
+      "transform": {
+        "position": [
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          0
+        ],
+        "scale": [
+          1,
+          1,
+          1
+        ]
+      },
+      "actionProfile": {
+        "animationRole": "root",
+        "pivot": {
+          "mode": "center",
+          "localPosition": [
+            0,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "confidence": 0.7
+        },
+        "transformChannels": {
+          "translate": true,
+          "rotate": true,
+          "scale": true,
+          "bend": false,
+          "twist": false,
+          "detach": false,
+          "visibility": true,
+          "materialState": false
+        },
+        "sockets": [],
+        "collider": {
+          "type": "box",
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "isTrigger": false,
+          "notes": "box proxy"
+        },
+        "constraints": [],
+        "destruction": {
+          "breakable": false,
+          "fractureGroup": "root",
+          "seamRefs": [],
+          "detachableFragments": [],
+          "breakImpulse": 0.0,
+          "debrisMaterial": "skin"
+        }
+      },
+      "material": "skin",
+      "materialLayers": [
+        "skin"
+      ],
+      "deformations": [],
+      "joints": [],
+      "seams": [],
+      "localFeatures": [],
+      "surfaceDetail": {
+        "macroRoughness": 0.0,
+        "microRoughness": 0.0,
+        "bumpAmplitude": 0.0,
+        "normalPattern": "",
+        "displacementPattern": "",
+        "occlusionPattern": "",
+        "edgeWearPattern": "",
+        "notes": ""
+      },
+      "evidenceRefs": [
+        "full-object"
+      ],
+      "details": [],
+      "fidelityTier": "blockout",
+      "colorMaterialRecipe": {
+        "dominantAlbedo": "rgba(255, 224, 197, 1)",
+        "secondaryAlbedo": "rgba(255, 224, 197, 1)",
+        "materialClass": "plastic",
+        "materialClassConfidence": 0.85
+      }
+    }
+  ],
+  "materials": [
+    {
+      "id": "skin",
+      "name": "skin",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#FFE0C5",
+      "color": "#FFE0C5",
+      "roughness": {
+        "base": 0.77,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "hair",
+      "name": "hair",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#553022",
+      "color": "#553022",
+      "roughness": {
+        "base": 0.52,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "lock",
+      "name": "lock",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#683B29",
+      "color": "#683B29",
+      "roughness": {
+        "base": 0.55,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "cloth",
+      "name": "cloth",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#DF642E",
+      "color": "#DF642E",
+      "roughness": {
+        "base": 0.7,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "trim",
+      "name": "trim",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#193E45",
+      "color": "#193E45",
+      "roughness": {
+        "base": 0.62,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "gold",
+      "name": "gold",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#E9B964",
+      "color": "#E9B964",
+      "roughness": {
+        "base": 0.34,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0.46,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "petal",
+      "name": "petal",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#FFDCB2",
+      "color": "#FFDCB2",
+      "roughness": {
+        "base": 0.56,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "rose",
+      "name": "rose",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#CB5257",
+      "color": "#CB5257",
+      "roughness": {
+        "base": 0.58,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "eye",
+      "name": "eye",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#4F2824",
+      "color": "#4F2824",
+      "roughness": {
+        "base": 0.48,
+        "variation": 0.05
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      },
+      "albedo": {
+        "dominant": "#4F2824",
+        "secondary": [
+          "#BA8050"
+        ]
+      },
+      "localOverrides": [
+        {
+          "id": "lower-eye",
+          "region": "lower half of oval",
+          "material": "amber"
+        }
+      ]
+    },
+    {
+      "id": "amber",
+      "name": "amber",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#BA8050",
+      "color": "#BA8050",
+      "roughness": {
+        "base": 0.53,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "blush",
+      "name": "blush",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#F4B6A4",
+      "color": "#F4B6A4",
+      "roughness": {
+        "base": 0.8,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "ivory",
+      "name": "ivory",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#F8EBDA",
+      "color": "#F8EBDA",
+      "roughness": {
+        "base": 0.7,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "celadon",
+      "name": "celadon",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#BBD3C7",
+      "color": "#BBD3C7",
+      "roughness": {
+        "base": 0.57,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    },
+    {
+      "id": "jade",
+      "name": "jade",
+      "type": "standard",
+      "shaderModel": "MeshStandardMaterial",
+      "baseColor": "#4D9F96",
+      "color": "#4D9F96",
+      "roughness": {
+        "base": 0.3,
+        "variation": 0
+      },
+      "metalness": {
+        "base": 0.06,
+        "variation": 0
+      },
+      "textureless": {
+        "declared": true,
+        "evidence": [
+          "Painted miniature with no resolved surface grain. Layer boundaries, piping and motifs are modeled in relief."
+        ]
+      }
+    }
+  ],
+  "repetitionSystems": [
+    {
+      "id": "blossom",
+      "name": "Five overlapping petals about a raised pollen bead",
+      "count": 5
+    }
+  ],
+  "buildPasses": [
+    {
+      "id": "blockout",
+      "goal": "Match head-unit proportions and pose silhouette.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Humanoid proportions and pose read correctly without materials."
+      ]
+    },
+    {
+      "id": "structural-pass",
+      "goal": "Editable hierarchy and attachment",
+      "acceptance": [
+        "Move each semantic group independently"
+      ],
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ]
+    },
+    {
+      "id": "proportion-lock",
+      "goal": "Lock head/torso/limb head-unit ratios and pose angles.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Head-unit ratios match anatomy; silhouette matches reference."
+      ]
+    },
+    {
+      "id": "feature-placement",
+      "goal": "Place facial features, hair, and any enabled accessories to landmarks.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Eyeline/nose/mouth on landmark lines; eyes read as recessed, not flat patches; enabled accessories placed as in reference."
+      ]
+    },
+    {
+      "id": "material-pass",
+      "goal": "Match skin/hair/cloth/metal color and roughness.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Skin, hair, shirt, pants, shoe, and any enabled accessory materials match reference palette."
+      ]
+    },
+    {
+      "id": "lighting-pass",
+      "goal": "Soft key from reference direction plus rim.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Readable under neutral light; reference-matched lighting added."
+      ]
+    },
+    {
+      "id": "interaction-pass",
+      "goal": "Rig-ready pivots and sockets.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Head/neck/shoulder/elbow/hip/knee pivots and sockets exposed."
+      ]
+    },
+    {
+      "id": "optimization-pass",
+      "goal": "Protect runtime performance.",
+      "componentRefs": [
+        "Root",
+        "Plinth",
+        "Figure",
+        "Head",
+        "Hair",
+        "Fringe",
+        "Bun_L",
+        "Bun_R",
+        "Hairpin",
+        "Face",
+        "Eye_L",
+        "Eye_R",
+        "Smile",
+        "Qipao",
+        "Collar",
+        "Placket",
+        "Fastenings",
+        "Embroidery",
+        "Arm_L",
+        "Leg_L",
+        "Shoe_L",
+        "Sleeve_L",
+        "Arm_R",
+        "Leg_R",
+        "Shoe_R",
+        "Sleeve_R"
+      ],
+      "acceptance": [
+        "Triangle/draw-call budget documented."
+      ]
+    }
+  ],
+  "visualEvidence": [],
+  "reviewHistory": [],
+  "lodPlan": [
+    {
+      "tier": "delivery",
+      "distance": 0,
+      "strategy": "one mesh resolution, multipart rigid GLB"
+    }
+  ],
+  "performanceBudget": {
+    "qualityPriority": "reference-fidelity",
+    "targetTriangles": 250000,
+    "maxDrawCalls": 160,
+    "textureSize": 2048,
+    "fpsTarget": 30,
+    "optimizationPolicy": "Reach accepted visual fidelity first, then optimize without removing reference-critical geometry or surface layers."
+  },
+  "lightingFromPhoto": [
+    "Large warm key, upper left/front, exposure 1",
+    "Broad cool fill from the right",
+    "Soft rear rim; contact shadow intended at soles"
+  ],
+  "proceduralStrategy": [
+    "Loft head and qipao from the section profiles.",
+    "Use a varying-angle scalp cap and swept tapering fringe.",
+    "Conform face paint and embroidery to the local cross-section.",
+    "Recenter named part pivots, export and read back using GLTFLoader."
+  ],
+  "animationAnchors": [],
+  "destructionAnchors": [],
+  "risks": [
+    "Original garment, hair and their occlusion edges differ from the requested design. Single-view mask overlap is diagnostic only."
+  ],
+  "localSpecSearch": {
+    "collection": "core_3d",
+    "query": "Xinghua chibi vinyl figurine stylized hair swept locks qipao piping embroidered blossom painted face",
+    "index": {
+      "status": "rebuilt",
+      "reason": "missing",
+      "fingerprint": "06f0b2ece2935e441653f5c3533f91b3a4d6163f2aec4267559d7d8419bdd040"
+    },
+    "matches": [
+      {
+        "record_id": "core.pbr-hand-painted-vs-pbr-texture",
+        "file_path": "docs/raw/img2threejs-skill-dataset.json",
+        "heading": null,
+        "key_path": "categories.material_pbr[12]",
+        "score": 2.632304791455,
+        "snippets": [
+          "Distinguishes textures with lighting baked directly into color (static, stylized) from textures that respond dynamically to scene lighting via separate PBR channels. Phân biệt kết cấu có ánh sáng được nướng trực tiếp vào màu (tĩnh, cách điệu) ..."
+        ],
+        "source_refs": [
+          {
+            "path": "docs/raw/img2threejs-skill-dataset.json",
+            "heading": null,
+            "key_path": "categories.material_pbr[12]"
+          }
+        ],
+        "evidence_refs": [
+          {
+            "kind": "source",
+            "ref": "docs/raw/img2threejs-skill-dataset.json",
+            "note": "img2threejs NotebookLM research distillation"
+          }
+        ]
+      }
+    ]
+  },
+  "pipelineRouting": {
+    "version": 1,
+    "track": "character-v1.5",
+    "source": "classification",
+    "status": "resolved",
+    "classification": {
+      "kind": "character",
+      "confidence": 1.0,
+      "evidenceRefs": [
+        "pipeline-routing:explicit:character-v1.5"
+      ],
+      "provider": "pipeline-routing-cli",
+      "version": "1"
+    },
+    "conflicts": []
+  },
+  "referenceMeasurements": {
+    "width": 750,
+    "height": 1000,
+    "chinY": 465,
+    "crownY": 51,
+    "soleY": 946,
+    "eyeCenters": [
+      [
+        309,
+        357
+      ],
+      [
+        448,
+        357
+      ]
+    ],
+    "materialSamples": {
+      "skin": {
+        "box": [
+          345,
+          360,
+          395,
+          393
+        ],
+        "mean": [
+          251,
+          231,
+          214
+        ]
+      },
+      "cloth": {
+        "box": [
+          360,
+          606,
+          405,
+          636
+        ],
+        "mean": [
+          252,
+          143,
+          92
+        ]
+      },
+      "trim": {
+        "box": [
+          291,
+          826,
+          346,
+          848
+        ],
+        "mean": [
+          74,
+          76,
+          84
+        ]
+      },
+      "mouth": {
+        "box": [
+          366,
+          434,
+          411,
+          449
+        ],
+        "mean": [
+          230,
+          147,
+          147
+        ]
+      },
+      "hair": {
+        "box": [
+          362,
+          159,
+          410,
+          180
+        ],
+        "mean": [
+          254,
+          193,
+          150
+        ]
+      },
+      "shoes": {
+        "box": [
+          317,
+          933,
+          347,
+          943
+        ],
+        "mean": [
+          237,
+          237,
+          238
+        ]
+      }
+    }
+  },
+  "profiles": {
+    "head": [
+      [
+        482,
+        18.0,
+        24.0,
+        0.0
+      ],
+      [
+        482.75,
+        25.642,
+        28.857,
+        0.0
+      ],
+      [
+        483.5,
+        33.712,
+        33.952,
+        0.0
+      ],
+      [
+        484.25,
+        40.925,
+        38.571,
+        0.0
+      ],
+      [
+        485,
+        46.0,
+        42.0,
+        0
+      ],
+      [
+        487.5,
+        56.881,
+        50.199,
+        0.0
+      ],
+      [
+        490.0,
+        65.926,
+        57.461,
+        0.0
+      ],
+      [
+        492.5,
+        73.508,
+        63.742,
+        0.0
+      ],
+      [
+        495,
+        80.0,
+        69.0,
+        0.0
+      ],
+      [
+        499.5,
+        90.224,
+        76.932,
+        -0.097
+      ],
+      [
+        504.0,
+        99.168,
+        83.8,
+        -0.343
+      ],
+      [
+        508.5,
+        107.028,
+        89.768,
+        -0.667
+      ],
+      [
+        513,
+        114.0,
+        95.0,
+        -1.0
+      ],
+      [
+        519.25,
+        122.749,
+        101.349,
+        -1.439
+      ],
+      [
+        525.5,
+        130.589,
+        106.85,
+        -1.9
+      ],
+      [
+        531.75,
+        137.385,
+        111.676,
+        -2.412
+      ],
+      [
+        538,
+        143.0,
+        116.0,
+        -3.0
+      ],
+      [
+        546.5,
+        149.135,
+        121.351,
+        -3.917
+      ],
+      [
+        555.0,
+        154.09,
+        126.151,
+        -4.914
+      ],
+      [
+        563.5,
+        157.999,
+        130.375,
+        -5.954
+      ],
+      [
+        572,
+        161.0,
+        134.0,
+        -7.0
+      ],
+      [
+        584.0,
+        163.943,
+        138.358,
+        -8.506
+      ],
+      [
+        596.0,
+        165.773,
+        142.104,
+        -10.051
+      ],
+      [
+        608.0,
+        166.966,
+        145.299,
+        -11.571
+      ],
+      [
+        620,
+        168.0,
+        148.0,
+        -13.0
+      ],
+      [
+        632.25,
+        168.952,
+        150.358,
+        -14.418
+      ],
+      [
+        644.5,
+        169.568,
+        152.263,
+        -15.808
+      ],
+      [
+        656.75,
+        169.901,
+        153.536,
+        -17.044
+      ],
+      [
+        669,
+        170.0,
+        154.0,
+        -18.0
+      ],
+      [
+        680.5,
+        169.758,
+        154.047,
+        -18.565
+      ],
+      [
+        692.0,
+        168.938,
+        153.875,
+        -18.863
+      ],
+      [
+        703.5,
+        167.398,
+        153.016,
+        -18.98
+      ],
+      [
+        715,
+        165.0,
+        151.0,
+        -19.0
+      ],
+      [
+        726.5,
+        161.821,
+        147.709,
+        -18.95
+      ],
+      [
+        738.0,
+        157.899,
+        143.39,
+        -18.784
+      ],
+      [
+        749.5,
+        153.027,
+        138.127,
+        -18.476
+      ],
+      [
+        761,
+        147.0,
+        132.0,
+        -18.0
+      ],
+      [
+        769.75,
+        141.336,
+        126.517,
+        -17.48
+      ],
+      [
+        778.5,
+        134.555,
+        120.099,
+        -16.794
+      ],
+      [
+        787.25,
+        126.747,
+        112.881,
+        -15.962
+      ],
+      [
+        796,
+        118.0,
+        105.0,
+        -15.0
+      ],
+      [
+        802.25,
+        110.908,
+        98.884,
+        -14.181
+      ],
+      [
+        808.5,
+        102.817,
+        92.106,
+        -13.211
+      ],
+      [
+        814.75,
+        93.818,
+        84.526,
+        -12.136
+      ],
+      [
+        821,
+        84.0,
+        76.0,
+        -11.0
+      ],
+      [
+        824.25,
+        78.288,
+        70.754,
+        -10.347
+      ],
+      [
+        827.5,
+        71.736,
+        64.548,
+        -9.607
+      ],
+      [
+        830.75,
+        64.317,
+        57.568,
+        -8.814
+      ],
+      [
+        834,
+        56.0,
+        50.0,
+        -8.0
+      ],
+      [
+        835.75,
+        51.084,
+        45.808,
+        -7.54
+      ],
+      [
+        837.5,
+        45.45,
+        41.188,
+        -7.044
+      ],
+      [
+        839.25,
+        38.591,
+        35.473,
+        -6.526
+      ],
+      [
+        841,
+        30.0,
+        28.0,
+        -6.0
+      ],
+      [
+        841.75,
+        24.508,
+        22.98,
+        -5.764
+      ],
+      [
+        842.5,
+        17.062,
+        16.038,
+        -5.513
+      ],
+      [
+        843.25,
+        8.836,
+        8.327,
+        -5.255
+      ],
+      [
+        844,
+        1,
+        1,
+        -5
+      ]
+    ],
+    "dress": [
+      [
+        169,
+        101,
+        55
+      ],
+      [
+        172,
+        104,
+        56
+      ],
+      [
+        188,
+        103,
+        56
+      ],
+      [
+        231,
+        94,
+        52
+      ],
+      [
+        280,
+        79,
+        48
+      ],
+      [
+        325,
+        70,
+        47
+      ],
+      [
+        356,
+        70,
+        49
+      ],
+      [
+        392,
+        76,
+        51
+      ],
+      [
+        426,
+        80,
+        48
+      ],
+      [
+        448,
+        75,
+        43
+      ],
+      [
+        462,
+        56,
+        36
+      ],
+      [
+        471,
+        35,
+        28
+      ]
+    ],
+    "base": [
+      [
+        -18,
+        153,
+        86
+      ],
+      [
+        -16,
+        164,
+        94
+      ],
+      [
+        -12,
+        170,
+        98
+      ],
+      [
+        -4,
+        170,
+        98
+      ],
+      [
+        -1,
+        166,
+        96
+      ],
+      [
+        0,
+        159,
+        91
+      ]
+    ]
+  },
+  "tier1Results": [
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.698,
+        "aspectRatioDelta": 0.04,
+        "scaleDelta": 0.0676,
+        "bilateralSymmetryError": 0.012,
+        "colorDelta": {
+          "checked": 26,
+          "maxDeltaE": 33.16,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 23.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.21
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 2.54
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.03
+            },
+            {
+              "componentId": null,
+              "deltaE": 2.54
+            },
+            {
+              "componentId": null,
+              "deltaE": 2.54
+            },
+            {
+              "componentId": null,
+              "deltaE": 30.09
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.49
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.49
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.61
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.21
+            },
+            {
+              "componentId": null,
+              "deltaE": 33.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 30.09
+            },
+            {
+              "componentId": null,
+              "deltaE": 30.09
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.22
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 13.68
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.21
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 13.68
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.21
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.698 is below threshold 0.85",
+        "blockout requires --map-stripped-render evidence"
+      ],
+      "maskWarnings": [],
+      "renderHash": "fef59039c2e2a4e3",
+      "passId": "blockout"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.7841,
+        "aspectRatioDelta": 0.0211,
+        "scaleDelta": 0.0399,
+        "bilateralSymmetryError": 0.0136,
+        "colorDelta": {
+          "checked": 26,
+          "maxDeltaE": 33.29,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 21.25
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.17
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.03
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.85
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.03
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.03
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.28
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.28
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.65
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.17
+            },
+            {
+              "componentId": null,
+              "deltaE": 33.29
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 4.79
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 14.85
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.17
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 14.85
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.17
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.784 is below threshold 0.85"
+      ],
+      "maskWarnings": [],
+      "renderHash": "c00184e8a4c5f994",
+      "passId": "blockout",
+      "mapStrippedRender": ".img2threejs\\stripped.png"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.772,
+        "aspectRatioDelta": 0.0211,
+        "scaleDelta": 0.0399,
+        "bilateralSymmetryError": 0.0134,
+        "colorDelta": {
+          "checked": 26,
+          "maxDeltaE": 33.23,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 24.66
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 2.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.97
+            },
+            {
+              "componentId": null,
+              "deltaE": 2.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 2.98
+            },
+            {
+              "componentId": null,
+              "deltaE": 29.73
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.65
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 33.23
+            },
+            {
+              "componentId": null,
+              "deltaE": 29.73
+            },
+            {
+              "componentId": null,
+              "deltaE": 29.73
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.54
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 13.97
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.18
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 5.81
+            },
+            {
+              "componentId": null,
+              "deltaE": 13.97
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.18
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.772 is below threshold 0.85"
+      ],
+      "maskWarnings": [],
+      "renderHash": "fe4fe57d953472eb",
+      "passId": "blockout",
+      "mapStrippedRender": ".img2threejs\\stripped.png"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.7747,
+        "aspectRatioDelta": 0.0211,
+        "scaleDelta": 0.0399,
+        "bilateralSymmetryError": 0.0135,
+        "colorDelta": {
+          "checked": 26,
+          "maxDeltaE": 33.37,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 21.08
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.08
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.71
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.08
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.08
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.39
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.39
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.67
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 33.37
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 4.96
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 15.02
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 15.02
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.775 is below threshold 0.85"
+      ],
+      "maskWarnings": [],
+      "renderHash": "c281fe5f15eac7aa",
+      "passId": "blockout",
+      "mapStrippedRender": ".img2threejs\\stripped.png"
+    },
+    {
+      "passed": false,
+      "checks": {
+        "silhouetteIoU": 0.7758,
+        "aspectRatioDelta": 0.0211,
+        "scaleDelta": 0.0399,
+        "bilateralSymmetryError": 0.0138,
+        "colorDelta": {
+          "checked": 26,
+          "maxDeltaE": 33.37,
+          "perComponent": [
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 21.15
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.07
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.71
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.07
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.07
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.39
+            },
+            {
+              "componentId": null,
+              "deltaE": 7.39
+            },
+            {
+              "componentId": null,
+              "deltaE": 27.67
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 33.37
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 28.89
+            },
+            {
+              "componentId": null,
+              "deltaE": 4.95
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 15.03
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 6.38
+            },
+            {
+              "componentId": null,
+              "deltaE": 15.03
+            },
+            {
+              "componentId": null,
+              "deltaE": 3.16
+            }
+          ],
+          "gated": false
+        }
+      },
+      "failures": [
+        "silhouette IoU 0.776 is below threshold 0.85"
+      ],
+      "maskWarnings": [],
+      "renderHash": "cf0afdaa70aaecec",
+      "passId": "blockout",
+      "mapStrippedRender": ".img2threejs\\stripped.png"
+    }
+  ],
+  "expressions": {
+    "default": "Smile",
+    "encoding": "exclusive visibility of sibling groups under Head",
+    "nodes": {"Smile": "Face", "Cry": "Face_Cry", "Angry": "Face_Angry"},
+    "parts": ["eyes", "brows", "mouth", "tears on Cry only"]
+  },
+  "bodyAnimations": {
+    "Idle": {
+      "seconds": 2.8,
+      "motion": "Breathing, head tilt, relaxed arm sway",
+      "loop": true
+    },
+    "Walk": {
+      "seconds": 1.08,
+      "motion": "In-place alternating two-link leg gait, level stance shoe, opposite arm swing",
+      "loop": true
+    },
+    "rootMotion": false,
+    "compatibleExpressions": [
+      "Cry",
+      "Angry"
+    ]
+  }
+}

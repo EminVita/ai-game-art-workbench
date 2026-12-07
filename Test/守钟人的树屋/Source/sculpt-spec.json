@@ -1,0 +1,18 @@
+{
+  "asset": "BellkeeperTreehouse",
+  "units": "metres",
+  "up": "+Y",
+  "front": "+Z",
+  "reference": ".img2threejs/reference.png",
+  "materialReference": ".img2threejs/concept.png",
+  "spec": "模型规格.md",
+  "generator": "Source/treehouse.mjs",
+  "factory": "createModel",
+  "output": "Models/BellkeeperTreehouse.glb",
+  "inferred": [
+    "closed rear gable",
+    "rear roots",
+    "rear deck framing"
+  ],
+  "validation": ".img2threejs/readback.json"
+}

@@ -1,0 +1,43 @@
+{
+  "sourceImage": "D:\\Works\\WorkBench\\Test\\杏花\\.img2threejs\\reference.png",
+  "overlayImage": "D:\\Works\\WorkBench\\Test\\杏花\\.img2threejs\\landmarks.png",
+  "overlayLegend": {
+    "C": "center symmetry axis",
+    "1..N": "head-unit horizontal ticks (blue, dashed)",
+    "H": "hairline guide (default fraction of the first head-unit band)",
+    "E": "eye line guide",
+    "N": "nose base guide",
+    "M": "mouth line guide",
+    "S": "shoulder line guide (default fraction, adjust to observed pose)",
+    "P": "hip line guide (default fraction, adjust to observed pose)",
+    "grayDashed": "rule-of-thirds compositional grid"
+  },
+  "anatomy": {
+    "applies": true,
+    "styleHeads": 2.16,
+    "proportions": {
+      "headUnit": 0.414,
+      "torso": 1.49,
+      "legs": 0.67,
+      "shoulderWidth": 0.43,
+      "hipWidth": 0.46
+    },
+    "pose": {
+      "type": "front-facing upright, arms 28 degrees from vertical",
+      "jointAngles": {
+        "shoulderAbduction": 28
+      }
+    },
+    "faceLandmarks": {
+      "eyeLine": 0.74,
+      "eyeSpacing": 0.32,
+      "noseBase": 0.85,
+      "mouthLine": 0.94,
+      "hairline": 0.45
+    },
+    "features": [],
+    "confidence": 0.88,
+    "note": "Only meaningful when objectClass.primaryDomain is character or hybrid. Set applies=true and fill from forge/stage1_intake/extract_landmarks.py. See grimoire/character/reconstruction.md and grimoire/character/likeness_maximization.md."
+  },
+  "authoringInstruction": "Open overlayImage and read the reference against its head-unit ticks, thirds grid, face-line guides, shoulder/hip lines, and center axis. Replace every null/placeholder value in anatomy with normalized coordinates or joint angles actually observed; the drawn guide lines are generic starting positions, not measurements."
+}

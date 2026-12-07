@@ -1,0 +1,14 @@
+﻿#project-files{height:100%;width:100%;min-height:0;display:flex;flex-direction:column;box-sizing:border-box;gap:5px;padding:7px 9px;font:12px/1.4 system-ui,"Microsoft YaHei",sans-serif;color:inherit}
+#project-files header{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+#project-files nav{flex:1;min-width:60px}
+#project-files button{font:inherit;color:inherit;background:transparent;border:1px solid transparent;border-radius:4px;cursor:pointer}
+#project-files button:hover,#project-files button:focus-visible{background:#778fa033;border-color:#829aab80}
+#project-files .file-grid{min-height:0;overflow:auto;display:flex;align-content:flex-start;align-items:flex-start;gap:4px;flex:1;flex-wrap:wrap;scrollbar-width:thin}
+#project-files .file-grid button{width:90px;padding:5px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#project-files .file-grid button::before{display:block;font-size:22px;line-height:26px;content:'▤';color:#a3aab3}
+#project-files [data-kind=folder]::before{content:'📁'!important}
+#project-files [data-kind=model]::before{content:'⬡'!important;color:#9abbd2!important}
+#project-files [draggable=true]{cursor:grab}
+#project-files small{opacity:.78}
+canvas.file-hover{outline:2px solid #89b3cc;outline-offset:-3px}
+#return-scene{position:fixed;bottom:16px;left:16px;z-index:10000}

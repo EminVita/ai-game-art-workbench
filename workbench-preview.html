@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>工作台 · 交互预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#141619;color:#e8eaf0;font:14px system-ui,"Microsoft YaHei",sans-serif}header,footer,.bar{display:flex;align-items:center;gap:10px;padding:12px 18px;background:#202227;border-bottom:1px solid #363942}header strong{margin-right:24px}button,input{font:inherit}button{color:inherit;background:#2b2e36;border:1px solid #3d414c;border-radius:7px;padding:8px 12px;cursor:pointer}button:hover{background:#3b414d}button:disabled{opacity:.45;cursor:default}.active,.primary{background:#b8f17e!important;color:#16240d;border-color:#b8f17e}.spacer{flex:1}main{display:grid;grid-template-columns:208px minmax(320px,1fr) 248px;min-height:620px;height:calc(100dvh - 110px)}aside{padding:16px;background:#1b1d22;overflow:auto}aside:first-child{border-right:1px solid #363942}aside:last-child{border-left:1px solid #363942}h2{font-size:14px;margin:0 0 14px}h3{font-size:13px;color:#aab2c1;margin-top:24px}.row{width:100%;text-align:left;margin-bottom:6px}.sub{padding-left:25px}.viewport{display:flex;flex-direction:column;min-width:0}.bar{padding:8px 12px}.surface{position:relative;flex:1;min-height:340px;background:radial-gradient(ellipse at center,#303741,#191d25)}canvas{display:block;width:100%;height:100%}.hint{position:absolute;bottom:12px;left:16px;color:#aab2c1;pointer-events:none}.field{display:grid;gap:8px;margin:15px 0;color:#aab2c1}input{width:100%;padding:8px;background:#252730;color:#eef;border:1px solid #454952;border-radius:5px}footer{color:#b9c4d3;font-size:13px}dialog{max-width:420px;background:#22262e;color:#eef;border:1px solid #555e6d;border-radius:12px;padding:22px}dialog::backdrop{background:#0009}dialog form{display:flex;justify-content:end;gap:8px}p{line-height:1.65}.scope{color:#b8f17e}
+.sidebar{padding:0;display:grid;grid-template-rows:minmax(0,3fr) minmax(0,2fr);overflow:hidden}.sidebar.model-only{grid-template-rows:minmax(0,1fr)}.side-panel{overflow:auto;min-height:0;padding:14px 12px}.side-panel h3{margin:0 0 12px}.asset-panel{border-top:1px solid #363942;background:#20242a}.empty{color:#aab2c1;margin:0}
+</style>
+<header><strong>游戏美术工作台</strong><button id="model">模型制作</button><button id="scene">场景搭建</button><span class="spacer"></span><button id="ai">AI 对话</button><button id="export">导出预览</button></header>
+<main><aside id="sidebar" class="sidebar"><section id="left" class="side-panel" aria-label="对象列表"></section><section id="assets" class="side-panel asset-panel" aria-label="资产库"></section></aside><section class="viewport"><div class="bar"><span id="viewTitle"></span><span class="spacer"></span><button id="undo">↶ 撤销</button><button id="action" class="primary"></button></div><div class="surface"><canvas id="view" aria-label="工作台绘制视口"></canvas><span class="hint">点击视口或左侧列表选择 · 拖动场景实例可摆放</span></div></section><aside id="right"></aside></main>
+<footer id="status" role="status">HTML 交互预览 · 编辑状态保留在本次会话</footer>
+<dialog id="dlg"><h2 id="dialogTitle"></h2><p id="dialogText"></p><form method="dialog"><button>关闭</button><button id="dialogConfirm" class="primary">确认</button></form></dialog>
+<script>
+const $=id=>document.getElementById(id);
+const canvas=$('view'),ctx=canvas.getContext('2d');
+let page='model',modelPart='shade',sceneId=null,scenePart=null,drag=null,frame=[];
+let data={parts:{base:{size:44,color:'#687989'},pole:{size:152,color:'#748b9a'},shade:{size:64,color:'#f2bf68'}},extras:[],asset:null,instances:[],next:1};
+const labels={base:'底座',pole:'灯杆',shade:'灯罩'};
+const history={model:[],scene:[]};
+const copy=x=>structuredClone(x);
+function note(v){$('status').textContent=v;}
+function snapshot(){return page==='model'?copy({parts:data.parts,extras:data.extras}):copy({instances:data.instances,next:data.next});}
+function remember(before=snapshot()){history[page].push(before);}
+function current(){return data.instances.find(x=>x.id===sceneId);}
+function label(k){return labels[k]||'立方体 '+k.slice(4);}
+function row(name,fn,active=false,sub=false,panel="left"){const b=document.createElement('button');b.className='row'+(active?' active':'')+(sub?' sub':'');b.textContent=name;b.onclick=fn;$(panel).append(b);}
+function heading(text,panel='left'){const h=document.createElement('h3');h.textContent=text;$(panel).append(h);}
+function choose(id,key){if(page==='model')modelPart=key;else{sceneId=id;scenePart=key;}render();}
+function render(){
+ const m=page==='model'; $('model').classList.toggle('active',m);$('scene').classList.toggle('active',!m);
+ $('viewTitle').textContent=m?'路灯 · 源资产':'街角 · 场景';
+ $('action').textContent=m?'发布到资产库':'放置路灯'; $('action').disabled=!m&&!data.asset;
+ $('undo').disabled=!history[page].length;$('left').replaceChildren();$('assets').replaceChildren();$('assets').hidden=m;$('sidebar').classList.toggle('model-only',m);
+ heading(m?'模型部件':'场景树');
+ if(m){
+  Object.keys(data.parts).forEach(k=>row(label(k),()=>choose(null,k),modelPart===k));
+  row('+ 添加立方体',()=>{remember();const k='part'+(data.extras.length+1);data.extras.push(k);data.parts[k]={size:38,color:'#82aebd'};choose(null,k);});
+ }else{
+  data.instances.forEach(o=>{row('路灯 '+o.id,()=>choose(o.id,null),sceneId===o.id&&!scenePart);if(sceneId===o.id)Object.keys(data.asset||{}).forEach(k=>row(label(k),()=>choose(o.id,k),scenePart===k,true));});
+  if(!data.instances.length)$('left').insertAdjacentHTML('beforeend','<p class="empty">场景还没有对象</p>');
+  heading('资产库','assets');
+  if(data.asset)row('＋ 放置路灯',place,false,false,'assets');
+  else $('assets').insertAdjacentHTML('beforeend','<p class="empty">在模型制作页发布资产后，可在这里添加。</p>');
+ }
+ const o=current(),k=m?modelPart:scenePart;
+ const item=m?data.parts[k]:o&&k?o.overrides[k]||data.asset?.[k]:null;
+ $('right').innerHTML='<h2>属性</h2><p class="scope">'+(m?'源资产':o?'当前实例':'场景')+'</p>';
+ if(item){
+  $('right').innerHTML+='<p>'+label(k)+'</p><label class="field">尺寸<input id="size" type="range" min="12" max="220" value="'+item.size+'"></label><label class="field">颜色<input id="color" type="color" value="'+item.color+'"></label>';
+  for(const key of ['size','color'])$(key).onchange=ev=>{remember();const target=m?data.parts[k]:(o.overrides[k] ||= copy(item));target[key]=key==='size'?Number(ev.target.value):ev.target.value;render();};
+ }else if(o){
+  $('right').innerHTML+='<p>路灯 '+o.id+'</p><label class="field">水平位置<input id="pos" type="range" min="10" max="90" value="'+Math.round(o.x*100)+'"></label><button id="source">打开源资产</button>';
+  $('pos').onchange=e=>{remember();o.x=Number(e.target.value)/100;render();};$('source').onclick=()=>switchTo('model');
+ }else $('right').innerHTML+='<p>选择场景里的路灯或部件。</p>';
+ paint();
+}
+function place(){
+ if(!data.asset){note('请先在模型制作页发布路灯');return;}
+ remember();const i=data.instances.length;const o={id:data.next++,x:0.26+(i%4)*0.16,y:0.67+(Math.floor(i/4)%2)*0.13,overrides:{}};
+ data.instances.push(o);choose(o.id,null);note('已放置路灯 '+o.id);
+}
+function switchTo(next){page=next;render();}
+$('model').onclick=()=>switchTo('model');$('scene').onclick=()=>switchTo('scene');
+$('action').onclick=()=>{if(page==='scene')return place();remember();data.asset=copy(data.parts);render();note('路灯已发布 · 切换到场景搭建可放置');};
+$('undo').onclick=()=>{const h=history[page].pop();if(!h)return;Object.assign(data,h);if(page==='model'&&!data.parts[modelPart])modelPart=null;if(page==='scene'&&!current()){sceneId=null;scenePart=null;}render();note('已撤销当前页面上一次修改');};
+function dialog(title,message,confirm){$('dialogTitle').textContent=title;$('dialogText').textContent=message;$('dialogConfirm').hidden=!confirm;$('dialogConfirm').onclick=()=>note('已完成导出流程预演');$('dlg').showModal();}
+$('export').onclick=()=>dialog(page==='model'?'导出模型':'导出场景',(page==='model'?'路灯.glb':'街角.glb')+' · 此处演示交互，正式客户端会打开 Windows 保存对话框。',true);
+$('ai').onclick=()=>dialog('AI 对话','此处预览对话入口。后续将显示当前模型或场景选区。',false);
+function paint(){
+ const w=canvas.clientWidth,h=canvas.clientHeight;if(!w||!h)return;
+ const ratio=devicePixelRatio||1;canvas.width=w*ratio;canvas.height=h*ratio;ctx.scale(ratio,ratio);
+ frame=[];const m=page==='model';
+ ctx.strokeStyle='#465262';ctx.lineWidth=1;
+ for(let i=-12;i<=12;i++){ctx.beginPath();ctx.moveTo(w/2+i*18,h*.35);ctx.lineTo(w/2+i*95,h);ctx.stroke();}
+ for(let i=0;i<10;i++){const y=h*.36+h*.64*(i/9)**1.8;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(w,y);ctx.stroke();}
+ const rect=(id,key,x,y,a,b,color,selected)=>{
+  ctx.fillStyle=color;ctx.fillRect(x,y,a,b);ctx.fillStyle='#ffffff20';ctx.fillRect(x,y,a*.29,b);
+  if(selected){ctx.strokeStyle='#c6ff85';ctx.lineWidth=2;ctx.strokeRect(x-2,y-2,a+4,b+4);}
+  frame.push({id,key,x,y,a,b});
+ };
+ const lamps=m?[{id:null,x:.5,y:.76,overrides:{}}]:[...data.instances].sort((a,b)=>a.y-b.y);
+ for(const o of lamps){
+  const p=m?data.parts:{...data.asset,...o.overrides};const x=o.x*w,y=o.y*h,f=m?1.25:.78;
+  const base=p.base.size*f,pole=p.pole.size*f,shade=p.shade.size*f;
+  const sel=k=>m?modelPart===k:sceneId===o.id&&(scenePart===k||!scenePart);
+  rect(o.id,'base',x-base/2,y-14*f,base,14*f,p.base.color,sel('base'));
+  rect(o.id,'pole',x-5*f,y-14*f-pole,10*f,pole,p.pole.color,sel('pole'));
+  rect(o.id,'shade',x-shade*.24,y-31*f-pole,shade,18*f,p.shade.color,sel('shade'));
+  Object.keys(p).filter(k=>k.startsWith('part')).forEach((k,i)=>{const a=p[k].size*f;rect(o.id,k,x+base/2+10+i*(a+5),y-a,a,a,p[k].color,sel(k));});
+ }
+}
+const hit=e=>[...frame].reverse().find(r=>e.offsetX>=r.x&&e.offsetX<=r.x+r.a&&e.offsetY>=r.y&&e.offsetY<=r.y+r.b);
+canvas.onpointerdown=e=>{const r=hit(e);choose(r?.id??null,r?.key??null);if(page==='scene'&&r){const o=current();drag={o,start:e.clientX,x:o.x,before:snapshot()};canvas.setPointerCapture(e.pointerId);}};
+canvas.onpointermove=e=>{if(drag){drag.o.x=Math.max(.08,Math.min(.91,drag.x+(e.clientX-drag.start)/canvas.clientWidth));paint();}};
+canvas.onpointerup=()=>{if(drag){if(drag.x!==drag.o.x)remember(drag.before);drag=null;render();}};
+canvas.onpointercancel=()=>{if(drag){drag.o.x=drag.x;drag=null;render();}};
+new ResizeObserver(paint).observe(canvas.parentElement);render();
+</script></html>

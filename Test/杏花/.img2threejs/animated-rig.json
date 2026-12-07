@@ -1,0 +1,6205 @@
+{
+  "schemaVersion": 1,
+  "kind": "rigging.glb-rig-v1",
+  "provenance": {
+    "provider": "character",
+    "version": "0.1.0"
+  },
+  "path": "D:\\Works\\WorkBench\\Test\\杏花\\Models\\Xinghua.glb",
+  "nodeCount": 173,
+  "skinCount": 2,
+  "clipCount": 4,
+  "primarySkinIndex": 0,
+  "skins": [
+    {
+      "skinIndex": 0,
+      "name": "skin-0",
+      "skeletonNodeIndex": 171,
+      "jointCount": 11,
+      "jointOrder": "skin.joints (§R0.3: the ordering is the skin's, never the traversal's)",
+      "joints": [
+        {
+          "skinJointIndex": 0,
+          "nodeIndex": 171,
+          "nodeName": "Figure",
+          "parentNodeIndex": 172
+        },
+        {
+          "skinJointIndex": 1,
+          "nodeIndex": 140,
+          "nodeName": "Qipao",
+          "parentNodeIndex": 171
+        },
+        {
+          "skinJointIndex": 2,
+          "nodeIndex": 57,
+          "nodeName": "Head",
+          "parentNodeIndex": 140
+        },
+        {
+          "skinJointIndex": 3,
+          "nodeIndex": 128,
+          "nodeName": "Arm_L",
+          "parentNodeIndex": 140
+        },
+        {
+          "skinJointIndex": 4,
+          "nodeIndex": 135,
+          "nodeName": "Arm_R",
+          "parentNodeIndex": 140
+        },
+        {
+          "skinJointIndex": 5,
+          "nodeIndex": 155,
+          "nodeName": "Leg_L",
+          "parentNodeIndex": 171
+        },
+        {
+          "skinJointIndex": 6,
+          "nodeIndex": 153,
+          "nodeName": "Knee_L",
+          "parentNodeIndex": 155
+        },
+        {
+          "skinJointIndex": 7,
+          "nodeIndex": 151,
+          "nodeName": "Shoe_L",
+          "parentNodeIndex": 153
+        },
+        {
+          "skinJointIndex": 8,
+          "nodeIndex": 170,
+          "nodeName": "Leg_R",
+          "parentNodeIndex": 171
+        },
+        {
+          "skinJointIndex": 9,
+          "nodeIndex": 168,
+          "nodeName": "Knee_R",
+          "parentNodeIndex": 170
+        },
+        {
+          "skinJointIndex": 10,
+          "nodeIndex": 166,
+          "nodeName": "Shoe_R",
+          "parentNodeIndex": 168
+        }
+      ],
+      "inverseBindSource": "accessor:593",
+      "inverseBindMatrices": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -210.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -218.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -483.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -60.0,
+          -440.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          60.0,
+          -440.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -46.0,
+          -210.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -46.0,
+          -120.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -46.0,
+          -30.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          46.0,
+          -210.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          46.0,
+          -120.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          46.0,
+          -30.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "skinIndex": 1,
+      "name": "skin-1",
+      "skeletonNodeIndex": 171,
+      "jointCount": 11,
+      "jointOrder": "skin.joints (§R0.3: the ordering is the skin's, never the traversal's)",
+      "joints": [
+        {
+          "skinJointIndex": 0,
+          "nodeIndex": 171,
+          "nodeName": "Figure",
+          "parentNodeIndex": 172
+        },
+        {
+          "skinJointIndex": 1,
+          "nodeIndex": 140,
+          "nodeName": "Qipao",
+          "parentNodeIndex": 171
+        },
+        {
+          "skinJointIndex": 2,
+          "nodeIndex": 57,
+          "nodeName": "Head",
+          "parentNodeIndex": 140
+        },
+        {
+          "skinJointIndex": 3,
+          "nodeIndex": 128,
+          "nodeName": "Arm_L",
+          "parentNodeIndex": 140
+        },
+        {
+          "skinJointIndex": 4,
+          "nodeIndex": 135,
+          "nodeName": "Arm_R",
+          "parentNodeIndex": 140
+        },
+        {
+          "skinJointIndex": 5,
+          "nodeIndex": 155,
+          "nodeName": "Leg_L",
+          "parentNodeIndex": 171
+        },
+        {
+          "skinJointIndex": 6,
+          "nodeIndex": 153,
+          "nodeName": "Knee_L",
+          "parentNodeIndex": 155
+        },
+        {
+          "skinJointIndex": 7,
+          "nodeIndex": 151,
+          "nodeName": "Shoe_L",
+          "parentNodeIndex": 153
+        },
+        {
+          "skinJointIndex": 8,
+          "nodeIndex": 170,
+          "nodeName": "Leg_R",
+          "parentNodeIndex": 171
+        },
+        {
+          "skinJointIndex": 9,
+          "nodeIndex": 168,
+          "nodeName": "Knee_R",
+          "parentNodeIndex": 170
+        },
+        {
+          "skinJointIndex": 10,
+          "nodeIndex": 166,
+          "nodeName": "Shoe_R",
+          "parentNodeIndex": 168
+        }
+      ],
+      "inverseBindSource": "accessor:594",
+      "inverseBindMatrices": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -210.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -218.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -483.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -60.0,
+          -440.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          60.0,
+          -440.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -46.0,
+          -210.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -46.0,
+          -120.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -46.0,
+          -30.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          46.0,
+          -210.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          46.0,
+          -120.0,
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          46.0,
+          -30.0,
+          0.0,
+          1.0
+        ]
+      ]
+    }
+  ],
+  "joints": [
+    {
+      "skinJointIndex": 0,
+      "nodeIndex": 171,
+      "nodeName": "Figure",
+      "parentNodeIndex": 172
+    },
+    {
+      "skinJointIndex": 1,
+      "nodeIndex": 140,
+      "nodeName": "Qipao",
+      "parentNodeIndex": 171
+    },
+    {
+      "skinJointIndex": 2,
+      "nodeIndex": 57,
+      "nodeName": "Head",
+      "parentNodeIndex": 140
+    },
+    {
+      "skinJointIndex": 3,
+      "nodeIndex": 128,
+      "nodeName": "Arm_L",
+      "parentNodeIndex": 140
+    },
+    {
+      "skinJointIndex": 4,
+      "nodeIndex": 135,
+      "nodeName": "Arm_R",
+      "parentNodeIndex": 140
+    },
+    {
+      "skinJointIndex": 5,
+      "nodeIndex": 155,
+      "nodeName": "Leg_L",
+      "parentNodeIndex": 171
+    },
+    {
+      "skinJointIndex": 6,
+      "nodeIndex": 153,
+      "nodeName": "Knee_L",
+      "parentNodeIndex": 155
+    },
+    {
+      "skinJointIndex": 7,
+      "nodeIndex": 151,
+      "nodeName": "Shoe_L",
+      "parentNodeIndex": 153
+    },
+    {
+      "skinJointIndex": 8,
+      "nodeIndex": 170,
+      "nodeName": "Leg_R",
+      "parentNodeIndex": 171
+    },
+    {
+      "skinJointIndex": 9,
+      "nodeIndex": 168,
+      "nodeName": "Knee_R",
+      "parentNodeIndex": 170
+    },
+    {
+      "skinJointIndex": 10,
+      "nodeIndex": 166,
+      "nodeName": "Shoe_R",
+      "parentNodeIndex": 168
+    }
+  ],
+  "inverseBindSource": "accessor:593",
+  "inverseBindMatrices": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -210.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -218.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      -483.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      -60.0,
+      -440.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      60.0,
+      -440.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      -46.0,
+      -210.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      -46.0,
+      -120.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      -46.0,
+      -30.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      46.0,
+      -210.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      46.0,
+      -120.0,
+      0.0,
+      1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      46.0,
+      -30.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "skinnedMeshNodes": [
+    {
+      "nodeIndex": 154,
+      "nodeName": "Calf_L",
+      "meshIndex": 123,
+      "skinIndex": 0
+    },
+    {
+      "nodeIndex": 169,
+      "nodeName": "Calf_R",
+      "meshIndex": 134,
+      "skinIndex": 1
+    }
+  ],
+  "clips": [
+    {
+      "animationIndex": 0,
+      "name": "Cry",
+      "duration": 1.600000023841858,
+      "channelCount": 11,
+      "interpolations": [
+        "LINEAR"
+      ],
+      "channels": [
+        {
+          "channelIndex": 0,
+          "samplerIndex": 0,
+          "targetNodeIndex": 37,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 1,
+          "samplerIndex": 1,
+          "targetNodeIndex": 38,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 2,
+          "samplerIndex": 2,
+          "targetNodeIndex": 39,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 3,
+          "samplerIndex": 3,
+          "targetNodeIndex": 41,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 4,
+          "samplerIndex": 4,
+          "targetNodeIndex": 42,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 5,
+          "samplerIndex": 5,
+          "targetNodeIndex": 43,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 6,
+          "samplerIndex": 6,
+          "targetNodeIndex": 45,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 7,
+          "samplerIndex": 7,
+          "targetNodeIndex": 48,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 8,
+          "samplerIndex": 8,
+          "targetNodeIndex": 50,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 9,
+          "samplerIndex": 9,
+          "targetNodeIndex": 51,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        },
+        {
+          "channelIndex": 10,
+          "samplerIndex": 10,
+          "targetNodeIndex": 52,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.600000023841858
+        }
+      ]
+    },
+    {
+      "animationIndex": 1,
+      "name": "Angry",
+      "duration": 1.2000000476837158,
+      "channelCount": 11,
+      "interpolations": [
+        "LINEAR"
+      ],
+      "channels": [
+        {
+          "channelIndex": 0,
+          "samplerIndex": 0,
+          "targetNodeIndex": 37,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 1,
+          "samplerIndex": 1,
+          "targetNodeIndex": 38,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 2,
+          "samplerIndex": 2,
+          "targetNodeIndex": 39,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 3,
+          "samplerIndex": 3,
+          "targetNodeIndex": 41,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 4,
+          "samplerIndex": 4,
+          "targetNodeIndex": 42,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 5,
+          "samplerIndex": 5,
+          "targetNodeIndex": 43,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 6,
+          "samplerIndex": 6,
+          "targetNodeIndex": 45,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 7,
+          "samplerIndex": 7,
+          "targetNodeIndex": 48,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 8,
+          "samplerIndex": 8,
+          "targetNodeIndex": 50,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 9,
+          "samplerIndex": 9,
+          "targetNodeIndex": 51,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        },
+        {
+          "channelIndex": 10,
+          "samplerIndex": 10,
+          "targetNodeIndex": 52,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 3,
+          "timeMin": 0.0,
+          "timeMax": 1.2000000476837158
+        }
+      ]
+    },
+    {
+      "animationIndex": 2,
+      "name": "Idle",
+      "duration": 2.799999952316284,
+      "channelCount": 5,
+      "interpolations": [
+        "LINEAR"
+      ],
+      "channels": [
+        {
+          "channelIndex": 0,
+          "samplerIndex": 0,
+          "targetNodeIndex": 140,
+          "path": "translation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 2.799999952316284
+        },
+        {
+          "channelIndex": 1,
+          "samplerIndex": 1,
+          "targetNodeIndex": 140,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 2.799999952316284
+        },
+        {
+          "channelIndex": 2,
+          "samplerIndex": 2,
+          "targetNodeIndex": 57,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 2.799999952316284
+        },
+        {
+          "channelIndex": 3,
+          "samplerIndex": 3,
+          "targetNodeIndex": 128,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 2.799999952316284
+        },
+        {
+          "channelIndex": 4,
+          "samplerIndex": 4,
+          "targetNodeIndex": 135,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 2.799999952316284
+        }
+      ]
+    },
+    {
+      "animationIndex": 3,
+      "name": "Walk",
+      "duration": 1.0800000429153442,
+      "channelCount": 41,
+      "interpolations": [
+        "LINEAR"
+      ],
+      "channels": [
+        {
+          "channelIndex": 0,
+          "samplerIndex": 0,
+          "targetNodeIndex": 171,
+          "path": "translation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 1,
+          "samplerIndex": 1,
+          "targetNodeIndex": 140,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 2,
+          "samplerIndex": 2,
+          "targetNodeIndex": 57,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 3,
+          "samplerIndex": 3,
+          "targetNodeIndex": 155,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 4,
+          "samplerIndex": 4,
+          "targetNodeIndex": 153,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 5,
+          "samplerIndex": 5,
+          "targetNodeIndex": 151,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 6,
+          "samplerIndex": 6,
+          "targetNodeIndex": 128,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 7,
+          "samplerIndex": 7,
+          "targetNodeIndex": 170,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 8,
+          "samplerIndex": 8,
+          "targetNodeIndex": 168,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 9,
+          "samplerIndex": 9,
+          "targetNodeIndex": 166,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 10,
+          "samplerIndex": 10,
+          "targetNodeIndex": 135,
+          "path": "rotation",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 11,
+          "samplerIndex": 11,
+          "targetNodeIndex": 71,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 12,
+          "samplerIndex": 12,
+          "targetNodeIndex": 72,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 13,
+          "samplerIndex": 13,
+          "targetNodeIndex": 73,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 14,
+          "samplerIndex": 14,
+          "targetNodeIndex": 75,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 15,
+          "samplerIndex": 15,
+          "targetNodeIndex": 76,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 16,
+          "samplerIndex": 16,
+          "targetNodeIndex": 77,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 17,
+          "samplerIndex": 17,
+          "targetNodeIndex": 78,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 18,
+          "samplerIndex": 18,
+          "targetNodeIndex": 79,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 19,
+          "samplerIndex": 19,
+          "targetNodeIndex": 80,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 20,
+          "samplerIndex": 20,
+          "targetNodeIndex": 89,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 21,
+          "samplerIndex": 21,
+          "targetNodeIndex": 90,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 22,
+          "samplerIndex": 22,
+          "targetNodeIndex": 91,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 23,
+          "samplerIndex": 23,
+          "targetNodeIndex": 92,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 24,
+          "samplerIndex": 24,
+          "targetNodeIndex": 93,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 25,
+          "samplerIndex": 25,
+          "targetNodeIndex": 94,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 26,
+          "samplerIndex": 26,
+          "targetNodeIndex": 98,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 27,
+          "samplerIndex": 27,
+          "targetNodeIndex": 99,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 28,
+          "samplerIndex": 28,
+          "targetNodeIndex": 110,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 29,
+          "samplerIndex": 29,
+          "targetNodeIndex": 111,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 30,
+          "samplerIndex": 30,
+          "targetNodeIndex": 112,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 31,
+          "samplerIndex": 31,
+          "targetNodeIndex": 113,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 32,
+          "samplerIndex": 32,
+          "targetNodeIndex": 114,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 33,
+          "samplerIndex": 33,
+          "targetNodeIndex": 115,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 34,
+          "samplerIndex": 34,
+          "targetNodeIndex": 117,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 35,
+          "samplerIndex": 35,
+          "targetNodeIndex": 118,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 36,
+          "samplerIndex": 36,
+          "targetNodeIndex": 119,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 37,
+          "samplerIndex": 37,
+          "targetNodeIndex": 120,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 38,
+          "samplerIndex": 38,
+          "targetNodeIndex": 137,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 39,
+          "samplerIndex": 39,
+          "targetNodeIndex": 138,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        },
+        {
+          "channelIndex": 40,
+          "samplerIndex": 40,
+          "targetNodeIndex": 139,
+          "path": "weights",
+          "interpolation": "LINEAR",
+          "keyCount": 65,
+          "timeMin": 0.0,
+          "timeMax": 1.0800000429153442
+        }
+      ]
+    }
+  ],
+  "deformVsTechnical": {
+    "status": "evaluated",
+    "reason": null,
+    "basis": "primarySkin:0",
+    "rule": "§R0.1: a node is a Bone IFF it appears in skin.joints; never inferred from names",
+    "targetedNodeCount": 52,
+    "channelsWithoutTargetNode": 0,
+    "deformNodes": [
+      {
+        "nodeIndex": 57,
+        "nodeName": "Head",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 128,
+        "nodeName": "Arm_L",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 135,
+        "nodeName": "Arm_R",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 140,
+        "nodeName": "Qipao",
+        "channelCount": 3
+      },
+      {
+        "nodeIndex": 151,
+        "nodeName": "Shoe_L",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 153,
+        "nodeName": "Knee_L",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 155,
+        "nodeName": "Leg_L",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 166,
+        "nodeName": "Shoe_R",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 168,
+        "nodeName": "Knee_R",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 170,
+        "nodeName": "Leg_R",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 171,
+        "nodeName": "Figure",
+        "channelCount": 1
+      }
+    ],
+    "technicalNodes": [
+      {
+        "nodeIndex": 37,
+        "nodeName": "UpperInk_L",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 38,
+        "nodeName": "LowerAmber_L",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 39,
+        "nodeName": "Catchlight_L",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 41,
+        "nodeName": "UpperInk_R",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 42,
+        "nodeName": "LowerAmber_R",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 43,
+        "nodeName": "Catchlight_R",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 45,
+        "nodeName": "MouthPaint",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 48,
+        "nodeName": "Brow_L",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 50,
+        "nodeName": "Brow_R",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 51,
+        "nodeName": "Tear_L",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 52,
+        "nodeName": "Tear_R",
+        "channelCount": 2
+      },
+      {
+        "nodeIndex": 71,
+        "nodeName": "Stem_0",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 72,
+        "nodeName": "Stem_1",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 73,
+        "nodeName": "Stem_2",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 75,
+        "nodeName": "Apricot_0_Petal0",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 76,
+        "nodeName": "Apricot_0_Petal1",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 77,
+        "nodeName": "Apricot_0_Petal2",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 78,
+        "nodeName": "Apricot_0_Petal3",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 79,
+        "nodeName": "Apricot_0_Petal4",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 80,
+        "nodeName": "Apricot_0_Pollen",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 89,
+        "nodeName": "Apricot_2_Petal0",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 90,
+        "nodeName": "Apricot_2_Petal1",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 91,
+        "nodeName": "Apricot_2_Petal2",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 92,
+        "nodeName": "Apricot_2_Petal3",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 93,
+        "nodeName": "Apricot_2_Petal4",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 94,
+        "nodeName": "Apricot_2_Pollen",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 98,
+        "nodeName": "Apricot_3_Petal2",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 99,
+        "nodeName": "Apricot_3_Petal3",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 110,
+        "nodeName": "Apricot_5_Petal0",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 111,
+        "nodeName": "Apricot_5_Petal1",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 112,
+        "nodeName": "Apricot_5_Petal2",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 113,
+        "nodeName": "Apricot_5_Petal3",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 114,
+        "nodeName": "Apricot_5_Petal4",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 115,
+        "nodeName": "Apricot_5_Pollen",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 117,
+        "nodeName": "Leaf_0",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 118,
+        "nodeName": "Leaf_1",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 119,
+        "nodeName": "Leaf_2",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 120,
+        "nodeName": "Leaf_3",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 137,
+        "nodeName": "TailoredDress",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 138,
+        "nodeName": "SkirtBinding",
+        "channelCount": 1
+      },
+      {
+        "nodeIndex": 139,
+        "nodeName": "SkirtGoldCord",
+        "channelCount": 1
+      }
+    ],
+    "channelsTargetingJoints": 16,
+    "channelsTargetingTechnicalNodes": 52
+  },
+  "unsupportedInterpolationClips": [],
+  "structuralFailure": null,
+  "warnings": [
+    "52 animation channels target nodes that are not in skin.joints; §R0.1 says building those as bones corrupts the skeleton's index space"
+  ],
+  "note": "Joint order is skin.joints order (§R0.3). Animation channels address GLB node indices and JOINTS_0 addresses this joint array; neither index space is valid against a procedurally authored skeleton without an explicit correspondence.",
+  "sampledClips": {
+    "figureHeight": 0.178,
+    "landmarks": [
+      "hip",
+      "head",
+      "hand.l",
+      "hand.r",
+      "foot.l",
+      "foot.r"
+    ],
+    "clips": [
+      {
+        "sourceName": "Cry",
+        "duration": 1.600000023841858,
+        "sampleTimes": [
+          0.0,
+          0.05000000074505806,
+          0.10000000149011612,
+          0.15000000223517418,
+          0.20000000298023224,
+          0.2500000037252903,
+          0.30000000447034836,
+          0.3500000052154064,
+          0.4000000059604645,
+          0.45000000670552254,
+          0.5000000074505806,
+          0.5500000081956387,
+          0.6000000089406967,
+          0.6500000096857548,
+          0.7000000104308128,
+          0.7500000111758709,
+          0.800000011920929,
+          0.850000012665987,
+          0.9000000134110451,
+          0.9500000141561031,
+          1.0000000149011612,
+          1.0500000156462193,
+          1.1000000163912773,
+          1.1500000171363354,
+          1.2000000178813934,
+          1.2500000186264515,
+          1.3000000193715096,
+          1.3500000201165676,
+          1.4000000208616257,
+          1.4500000216066837,
+          1.5000000223517418,
+          1.5500000230967999,
+          1.600000023841858
+        ],
+        "landmarkPositions": {
+          "hip": [
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ]
+          ],
+          "head": [
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ]
+          ],
+          "hand.l": [
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ]
+          ],
+          "hand.r": [
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ]
+          ],
+          "foot.l": [
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ]
+          ],
+          "foot.r": [
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ]
+          ]
+        },
+        "jointScaleDelta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "poseReturn": 0.0
+      },
+      {
+        "sourceName": "Angry",
+        "duration": 1.2000000476837158,
+        "sampleTimes": [
+          0.0,
+          0.03750000149011612,
+          0.07500000298023224,
+          0.11250000447034836,
+          0.15000000596046448,
+          0.1875000074505806,
+          0.22500000894069672,
+          0.26250001043081284,
+          0.30000001192092896,
+          0.3375000134110451,
+          0.3750000149011612,
+          0.4125000163912773,
+          0.45000001788139343,
+          0.48750001937150955,
+          0.5250000208616257,
+          0.5625000223517418,
+          0.6000000238418579,
+          0.637500025331974,
+          0.6750000268220901,
+          0.7125000283122063,
+          0.7500000298023224,
+          0.7875000312924385,
+          0.8250000327825546,
+          0.8625000342726707,
+          0.9000000357627869,
+          0.937500037252903,
+          0.9750000387430191,
+          1.0125000402331352,
+          1.0500000417232513,
+          1.0875000432133675,
+          1.1250000447034836,
+          1.1625000461935997,
+          1.2000000476837158
+        ],
+        "landmarkPositions": {
+          "hip": [
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ]
+          ],
+          "head": [
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ]
+          ],
+          "hand.l": [
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ]
+          ],
+          "hand.r": [
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ]
+          ],
+          "foot.l": [
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ]
+          ],
+          "foot.r": [
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ]
+          ]
+        },
+        "jointScaleDelta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "poseReturn": 0.0
+      },
+      {
+        "sourceName": "Idle",
+        "duration": 2.799999952316284,
+        "sampleTimes": [
+          0.0,
+          0.08749999850988388,
+          0.17499999701976776,
+          0.26249999552965164,
+          0.3499999940395355,
+          0.4374999925494194,
+          0.5249999910593033,
+          0.6124999895691872,
+          0.699999988079071,
+          0.7874999865889549,
+          0.8749999850988388,
+          0.9624999836087227,
+          1.0499999821186066,
+          1.1374999806284904,
+          1.2249999791383743,
+          1.3124999776482582,
+          1.399999976158142,
+          1.487499974668026,
+          1.5749999731779099,
+          1.6624999716877937,
+          1.7499999701976776,
+          1.8374999687075615,
+          1.9249999672174454,
+          2.0124999657273293,
+          2.099999964237213,
+          2.187499962747097,
+          2.274999961256981,
+          2.3624999597668648,
+          2.4499999582767487,
+          2.5374999567866325,
+          2.6249999552965164,
+          2.7124999538064003,
+          2.799999952316284
+        ],
+        "landmarkPositions": {
+          "hip": [
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ],
+            [
+              0.0,
+              0.0456,
+              0.0
+            ]
+          ],
+          "head": [
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ],
+            [
+              -9.305803493015056e-05,
+              0.10020675398887408,
+              9.305789148686388e-05
+            ],
+            [
+              -0.0001825396366226743,
+              0.10022677475720206,
+              0.00018253855396512596
+            ],
+            [
+              -0.00026500590117654746,
+              0.1002593457972327,
+              0.000265002588434435
+            ],
+            [
+              -0.0003372876605331123,
+              0.10030329500385893,
+              0.0003372808304807752
+            ],
+            [
+              -0.00039660731199097217,
+              0.1003570268180228,
+              0.0003965962073000772
+            ],
+            [
+              -0.00044068546615172335,
+              0.10041856975396339,
+              0.00044067023222108627
+            ],
+            [
+              -0.00046782852762178713,
+              0.10048563793795653,
+              0.0004678103018144276
+            ],
+            [
+              -0.0004769935701494981,
+              0.10055570715388351,
+              0.0004769742520401515
+            ],
+            [
+              -0.00046782853928082154,
+              0.10062610289895228,
+              0.00046781031347210145
+            ],
+            [
+              -0.00044068546615173056,
+              0.10069410188157293,
+              0.0004406702322210936
+            ],
+            [
+              -0.00039660731199097867,
+              0.10075703750884002,
+              0.0003965962073000837
+            ],
+            [
+              -0.00033728763690678477,
+              0.1008124119560512,
+              0.00033728080685583385
+            ],
+            [
+              -0.0002650059523998679,
+              0.10085800394111738,
+              0.0002650026396557436
+            ],
+            [
+              -0.0001825396798608527,
+              0.10089196791773951,
+              0.0001825385972024756
+            ],
+            [
+              -9.305805812874942e-05,
+              0.10091291929812768,
+              9.305791468533802e-05
+            ],
+            [
+              -5.84156502650524e-20,
+              0.10092000007629395,
+              5.84156502650524e-20
+            ],
+            [
+              9.305805812874942e-05,
+              0.10091291929812768,
+              -9.305791468533802e-05
+            ],
+            [
+              0.00018253956156528435,
+              0.10089196795425731,
+              -0.00018253847890896405
+            ],
+            [
+              0.0002650058469108485,
+              0.10085800399607961,
+              -0.00026500253417069175
+            ],
+            [
+              0.0003372876369067848,
+              0.1008124119560512,
+              -0.0003372808068558339
+            ],
+            [
+              0.0003966073119909657,
+              0.10075703750884002,
+              -0.00039659620730007075
+            ],
+            [
+              0.00044068546615172335,
+              0.10069410188157295,
+              -0.00044067023222108627
+            ],
+            [
+              0.0004678285121264436,
+              0.1006261029933859,
+              -0.0004678102863208804
+            ],
+            [
+              0.00047699356702036636,
+              0.10055570710586632,
+              -0.00047697424891139954
+            ],
+            [
+              0.00046782853928082154,
+              0.10048563798501578,
+              -0.00046781031347210145
+            ],
+            [
+              0.0004406855091199683,
+              0.10041856984388482,
+              -0.0004406702751848219
+            ],
+            [
+              0.00039660731199097867,
+              0.1003570268180228,
+              -0.0003965962073000837
+            ],
+            [
+              0.0003372877247740539,
+              0.10030329505653628,
+              -0.0003372808947176929
+            ],
+            [
+              0.0002650058469108485,
+              0.10025934577253998,
+              -0.00026500253417069175
+            ],
+            [
+              0.0001825396798608527,
+              0.10022677477233827,
+              -0.0001825385972024756
+            ],
+            [
+              9.305818185460995e-05,
+              0.10020675401613327,
+              -9.305803841053333e-05
+            ],
+            [
+              0.0,
+              0.10020000000000001,
+              0.0
+            ]
+          ],
+          "hand.l": [
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              0.02958833344532642,
+              0.05826047495923729,
+              0.0016271107581051448
+            ],
+            [
+              0.0295923799100651,
+              0.05834127422955521,
+              0.0016687813830549938
+            ],
+            [
+              0.029611944022767078,
+              0.05843936223797495,
+              0.0017233877875176885
+            ],
+            [
+              0.029646245701140727,
+              0.05855107454032829,
+              0.0017887658445931238
+            ],
+            [
+              0.02969395448272529,
+              0.05867224191540974,
+              0.0018623041954665479
+            ],
+            [
+              0.02975324271549692,
+              0.05879833200687398,
+              0.0019410590516910945
+            ],
+            [
+              0.029821855205196188,
+              0.05892460443017756,
+              0.0020218846818388135
+            ],
+            [
+              0.029897192900188833,
+              0.05904627702165591,
+              0.002101572271133206
+            ],
+            [
+              0.029976406879113262,
+              0.05915869777114327,
+              0.0021769885396464295
+            ],
+            [
+              0.030056501292868167,
+              0.05925752149678979,
+              0.0022452075935683914
+            ],
+            [
+              0.03013444069808229,
+              0.059338878833643374,
+              0.0023036279671282195
+            ],
+            [
+              0.030207259987594787,
+              0.05939953730005948,
+              0.002350070027675936
+            ],
+            [
+              0.03027217321620228,
+              0.0594370417003256,
+              0.0023828501568112486
+            ],
+            [
+              0.03032667917014984,
+              0.05944982728925494,
+              0.0024008306560493273
+            ],
+            [
+              0.030368657408396407,
+              0.05943729864278943,
+              0.0024034439629046288
+            ],
+            [
+              0.03039645450286386,
+              0.05939986892049074,
+              0.00239069580013317
+            ],
+            [
+              0.030408953579915143,
+              0.05933895348372252,
+              0.0023631478535000223
+            ],
+            [
+              0.03040562527341265,
+              0.05925691988795697,
+              0.0023218850987652673
+            ],
+            [
+              0.030386555555888966,
+              0.0591569912183591,
+              0.002268469364511906
+            ],
+            [
+              0.030352449314073243,
+              0.05904311262367056,
+              0.002204883641271143
+            ],
+            [
+              0.030304607119291522,
+              0.05891978303447264,
+              0.0021334663104441453
+            ],
+            [
+              0.030244877028955904,
+              0.05879186369123049,
+              0.002056838369387971
+            ],
+            [
+              0.03017558157485763,
+              0.0586643735071932,
+              0.0019778218099782354
+            ],
+            [
+              0.03009942351554806,
+              0.05854228020588911,
+              0.001899349740051972
+            ],
+            [
+              0.030019376989403896,
+              0.058430299617804576,
+              0.001824370697197195
+            ],
+            [
+              0.02993856449511106,
+              0.05833271049241356,
+              0.0017557438791596194
+            ],
+            [
+              0.02986013062322019,
+              0.05825319348681643,
+              0.0016961327077720972
+            ],
+            [
+              0.029787116124972216,
+              0.05819470132010533,
+              0.0016478983923630627
+            ],
+            [
+              0.02972233610077092,
+              0.05815935930473574,
+              0.0016129970332490824
+            ],
+            [
+              0.02966827210586793,
+              0.05814840331840057,
+              0.0015928896718018534
+            ],
+            [
+              0.029626976922638895,
+              0.058162149614678395,
+              0.0015884674023621756
+            ],
+            [
+              0.0296,
+              0.0582,
+              0.0016
+            ]
+          ],
+          "hand.r": [
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ],
+            [
+              -0.02962697686132765,
+              0.05815650400801246,
+              0.0016269282043830293
+            ],
+            [
+              -0.029668272079754563,
+              0.05813717200539968,
+              0.0016680784214089517
+            ],
+            [
+              -0.029722336140069656,
+              0.058142684230706884,
+              0.0017219043458802498
+            ],
+            [
+              -0.02978711605212106,
+              0.05817284549234024,
+              0.0017863587771292668
+            ],
+            [
+              -0.029860130623215336,
+              0.0582265893566931,
+              0.0018589692141822954
+            ],
+            [
+              -0.02993856438527817,
+              0.05830200536842862,
+              0.0019369320422173491
+            ],
+            [
+              -0.030019376934356922,
+              0.05839638866559166,
+              0.002017221964555044
+            ],
+            [
+              -0.030099423569654532,
+              0.05850631475209215,
+              0.0020967124794727815
+            ],
+            [
+              -0.03017558147612752,
+              0.05862773896270552,
+              0.0021723016085841386
+            ],
+            [
+              -0.030244877028962433,
+              0.05875612638329342,
+              0.0022410384391785103
+            ],
+            [
+              -0.03030460711928547,
+              0.0588866039601684,
+              0.002300243428637696
+            ],
+            [
+              -0.03035244931407603,
+              0.05901414029549136,
+              0.0023476173431620007
+            ],
+            [
+              -0.030386555518864267,
+              0.059133741244103165,
+              0.0023813336014632588
+            ],
+            [
+              -0.03040562525942288,
+              0.05924065643250436,
+              0.0024001102370081314
+            ],
+            [
+              -0.030408953579915955,
+              0.05933058455870876,
+              0.0024032565926914782
+            ],
+            [
+              -0.03039645450286386,
+              0.05939986892049073,
+              0.00239069580013317
+            ],
+            [
+              -0.03036865740839722,
+              0.05944566756780319,
+              0.002362960483286872
+            ],
+            [
+              -0.030326679235136687,
+              0.0594660906094255,
+              0.0023211646806408984
+            ],
+            [
+              -0.030272173298394017,
+              0.059460291554444995,
+              0.0022669528103709635
+            ],
+            [
+              -0.030207259987597573,
+              0.05942850962823868,
+              0.0022024309567572078
+            ],
+            [
+              -0.030134440698076262,
+              0.059372057907947584,
+              0.002130081771953622
+            ],
+            [
+              -0.030056501292874724,
+              0.059293258804726856,
+              0.00205266921499809
+            ],
+            [
+              -0.029976406988251166,
+              0.059195332286647105,
+              0.001973134879441695
+            ],
+            [
+              -0.0298971928479753,
+              0.059082242470953776,
+              0.0018944899484638468
+            ],
+            [
+              -0.029821855254732597,
+              0.05895851539647759,
+              0.0018197079796731389
+            ],
+            [
+              -0.029753242806282647,
+              0.05882903718092039,
+              0.0017516168688599821
+            ],
+            [
+              -0.029693954482720452,
+              0.05869884604553306,
+              0.0016927977264878445
+            ],
+            [
+              -0.029646245746724604,
+              0.05857293044088573,
+              0.0016454913239561098
+            ],
+            [
+              -0.029611944006239874,
+              0.05845603725097333,
+              0.001611513592202827
+            ],
+            [
+              -0.029592379918135597,
+              0.05835250559101947,
+              0.0015921867098030826
+            ],
+            [
+              -0.02958833344556684,
+              0.05826612073016547,
+              0.0015882848479931006
+            ],
+            [
+              -0.0296,
+              0.0582,
+              0.0016
+            ]
+          ],
+          "foot.l": [
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              0.0092,
+              0.009599999999999997,
+              0.0
+            ]
+          ],
+          "foot.r": [
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ],
+            [
+              -0.0092,
+              0.009599999999999997,
+              0.0
+            ]
+          ]
+        },
+        "jointScaleDelta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "poseReturn": 0.0
+      },
+      {
+        "sourceName": "Walk",
+        "duration": 1.0800000429153442,
+        "sampleTimes": [
+          0.0,
+          0.03375000134110451,
+          0.06750000268220901,
+          0.10125000402331352,
+          0.13500000536441803,
+          0.16875000670552254,
+          0.20250000804662704,
+          0.23625000938773155,
+          0.27000001072883606,
+          0.30375001206994057,
+          0.3375000134110451,
+          0.3712500147521496,
+          0.4050000160932541,
+          0.4387500174343586,
+          0.4725000187754631,
+          0.5062500201165676,
+          0.5400000214576721,
+          0.5737500227987766,
+          0.6075000241398811,
+          0.6412500254809856,
+          0.6750000268220901,
+          0.7087500281631947,
+          0.7425000295042992,
+          0.7762500308454037,
+          0.8100000321865082,
+          0.8437500335276127,
+          0.8775000348687172,
+          0.9112500362098217,
+          0.9450000375509262,
+          0.9787500388920307,
+          1.0125000402331352,
+          1.0462500415742397,
+          1.0800000429153442
+        ],
+        "landmarkPositions": {
+          "hip": [
+            [
+              0.0,
+              0.0438,
+              0.0
+            ],
+            [
+              0.0,
+              0.04384567260742188,
+              0.0
+            ],
+            [
+              0.0,
+              0.043975735473632815,
+              0.0
+            ],
+            [
+              0.0,
+              0.044170388818793385,
+              0.0
+            ],
+            [
+              0.0,
+              0.0444,
+              0.0
+            ],
+            [
+              0.0,
+              0.04462961122895442,
+              0.0
+            ],
+            [
+              0.0,
+              0.04482426455931246,
+              0.0
+            ],
+            [
+              0.0,
+              0.04495432741519016,
+              0.0
+            ],
+            [
+              0.0,
+              0.045,
+              0.0
+            ],
+            [
+              0.0,
+              0.044954327380338346,
+              0.0
+            ],
+            [
+              0.0,
+              0.04482426448622411,
+              0.0
+            ],
+            [
+              0.0,
+              0.044629611131510476,
+              0.0
+            ],
+            [
+              0.0,
+              0.04439999989663828,
+              0.0
+            ],
+            [
+              0.0,
+              0.044170388679446664,
+              0.0
+            ],
+            [
+              0.0,
+              0.04397573537479701,
+              0.0
+            ],
+            [
+              0.0,
+              0.04384567261966164,
+              0.0
+            ],
+            [
+              0.0,
+              0.0438,
+              0.0
+            ],
+            [
+              0.0,
+              0.04384567261966167,
+              0.0
+            ],
+            [
+              0.0,
+              0.04397573551377596,
+              0.0
+            ],
+            [
+              0.0,
+              0.04417038886848966,
+              0.0
+            ],
+            [
+              0.0,
+              0.04440000010336191,
+              0.0
+            ],
+            [
+              0.0,
+              0.04462961132055355,
+              0.0
+            ],
+            [
+              0.0,
+              0.04482426462520317,
+              0.0
+            ],
+            [
+              0.0,
+              0.04495432744533969,
+              0.0
+            ],
+            [
+              0.0,
+              0.044999999979638064,
+              0.0
+            ],
+            [
+              0.0,
+              0.04495432728242032,
+              0.0
+            ],
+            [
+              0.0,
+              0.044824264325652154,
+              0.0
+            ],
+            [
+              0.0,
+              0.044629610932726396,
+              0.0
+            ],
+            [
+              0.0,
+              0.044399999689915384,
+              0.0
+            ],
+            [
+              0.0,
+              0.04417038849624934,
+              0.0
+            ],
+            [
+              0.0,
+              0.043975735513775815,
+              0.0
+            ],
+            [
+              0.0,
+              0.04384567249436177,
+              0.0
+            ],
+            [
+              0.0,
+              0.0438,
+              0.0
+            ]
+          ],
+          "head": [
+            [
+              9.562206284489777e-13,
+              0.0983914142311889,
+              0.0009539485198641673
+            ],
+            [
+              -0.00022717884606340908,
+              0.0984363900353668,
+              0.0009655341752599188
+            ],
+            [
+              -0.00044568879929137437,
+              0.09856488601109367,
+              0.0009753393319749242
+            ],
+            [
+              -0.0006471734113031931,
+              0.09875734093622195,
+              0.0009818716214634756
+            ],
+            [
+              -0.0008238959704378905,
+              0.09898445688670693,
+              0.000984136093531956
+            ],
+            [
+              -0.000969034965840553,
+              0.09921165597184742,
+              0.0009817871954055021
+            ],
+            [
+              -0.0010769561176349682,
+              0.09940434747952354,
+              0.0009751816693553306
+            ],
+            [
+              -0.0011434480915093086,
+              0.09953319748875142,
+              0.0009653249145954884
+            ],
+            [
+              -0.0011659059601008706,
+              0.09957859082748367,
+              0.0009537175820250252
+            ],
+            [
+              -0.0011434480043638335,
+              0.09953361504601546,
+              0.0009421279630436091
+            ],
+            [
+              -0.0010769561133546807,
+              0.09940511897885068,
+              0.0009323211683964376
+            ],
+            [
+              -0.0009690349105926376,
+              0.09921266392450842,
+              0.000925790514341454
+            ],
+            [
+              -0.0008238959046303233,
+              0.09898554781176874,
+              0.0009235300058727742
+            ],
+            [
+              -0.0006471732583579309,
+              0.09875834870520822,
+              0.0009258828662213252
+            ],
+            [
+              -0.0004456886471791372,
+              0.09856565728428465,
+              0.0009324900300678508
+            ],
+            [
+              -0.00022717886275001374,
+              0.09843680749340207,
+              0.0009423452431937216
+            ],
+            [
+              -9.562206284489777e-13,
+              0.0983914142311889,
+              0.0009539485198641673
+            ],
+            [
+              0.0002271788705386959,
+              0.09843639004748035,
+              0.0009655341764296094
+            ],
+            [
+              0.0004456888449304327,
+              0.09856488605082153,
+              0.0009753393336817993
+            ],
+            [
+              0.0006471734518812624,
+              0.09875734098540752,
+              0.0009818716222779662
+            ],
+            [
+              0.0008238960383451741,
+              0.09898445698902039,
+              0.0009841360931281144
+            ],
+            [
+              0.0009690350178675866,
+              0.09921165606253901,
+              0.000981787193030048
+            ],
+            [
+              0.0010769561517536995,
+              0.09940434754479406,
+              0.0009751816653698247
+            ],
+            [
+              0.0011434481063830816,
+              0.09953319751867083,
+              0.000965324909606658
+            ],
+            [
+              0.0011659059501875645,
+              0.09957859080752829,
+              0.0009537175715611289
+            ],
+            [
+              0.0011434479551756642,
+              0.09953361494932544,
+              0.0009421279536874779
+            ],
+            [
+              0.001076956026817569,
+              0.09940511882015785,
+              0.0009323211615733124
+            ],
+            [
+              0.0009690347900871119,
+              0.09921266372798514,
+              0.0009257905110903523
+            ],
+            [
+              0.0008238957548423922,
+              0.09898554760736075,
+              0.0009235300066882987
+            ],
+            [
+              0.000647173085080949,
+              0.0987583485240441,
+              0.0009258828709787292
+            ],
+            [
+              0.0004456888353939483,
+              0.09856565742181596,
+              0.0009324900223661358
+            ],
+            [
+              0.0002271784639396379,
+              0.09843680736945837,
+              0.000942345263076819
+            ],
+            [
+              9.562206284489777e-13,
+              0.0983914142311889,
+              0.0009539485198641673
+            ]
+          ],
+          "hand.l": [
+            [
+              0.029059452278967574,
+              0.05797719848126281,
+              -0.010930943843517567
+            ],
+            [
+              0.02902819470159307,
+              0.05808322479430548,
+              -0.010688940685352137
+            ],
+            [
+              0.02904019560983683,
+              0.05814610222568014,
+              -0.009979920597975072
+            ],
+            [
+              0.029088778077828472,
+              0.058171584579728076,
+              -0.00882438993840769
+            ],
+            [
+              0.029161177847974312,
+              0.05817130438388241,
+              -0.007257949711071905
+            ],
+            [
+              0.02924044453346325,
+              0.05816073363122958,
+              -0.005333122273004422
+            ],
+            [
+              0.029308328207733946,
+              0.05815635378217642,
+              -0.003120207911663446
+            ],
+            [
+              0.029348708280343423,
+              0.058172401482838636,
+              -0.0007061151874336132
+            ],
+            [
+              0.02935085660644075,
+              0.05821780014029235,
+              0.0018094022129909071
+            ],
+            [
+              0.029311741188784744,
+              0.05829401155533699,
+              0.0043198708906674824
+            ],
+            [
+              0.029236755516109717,
+              0.05839438608728761,
+              0.006719564098461104
+            ],
+            [
+              0.029138668475994334,
+              0.058505183505949035,
+              0.008910850806302753
+            ],
+            [
+              0.029035080560239086,
+              0.0586080205294885,
+              0.010809957650722091
+            ],
+            [
+              0.028945054973482723,
+              0.05868311569343041,
+              0.012350223381356452
+            ],
+            [
+              0.02888572613691644,
+              0.05871258649815951,
+              0.013482702973297995
+            ],
+            [
+              0.028869559531703202,
+              0.05868321650359762,
+              0.014174793286400303
+            ],
+            [
+              0.02890264858431206,
+              0.05858837976398457,
+              0.014407999625986621
+            ],
+            [
+              0.02898412291389891,
+              0.058429067534512616,
+              0.01417606700544552
+            ],
+            [
+              0.029106529908768726,
+              0.058214075109025376,
+              0.013484345665487616
+            ],
+            [
+              0.029256970745522567,
+              0.05795943325234896,
+              0.012350691186897338
+            ],
+            [
+              0.029418785809791556,
+              0.057687016775662694,
+              0.010807493672174798
+            ],
+            [
+              0.029573620385050164,
+              0.05742228690639302,
+              0.00890392587315327
+            ],
+            [
+              0.029703703970944777,
+              0.05719123569084335,
+              0.006707197740396869
+            ],
+            [
+              0.02979412531710127,
+              0.057016854635192356,
+              0.004301771992437955
+            ],
+            [
+              0.029834817581403942,
+              0.05691571607844982,
+              0.0017859599354022693
+            ],
+            [
+              0.02982194029053562,
+              0.05689541919544188,
+              -0.000733908374146365
+            ],
+            [
+              0.029758403361161333,
+              0.056953532135632846,
+              -0.0031508230169070865
+            ],
+            [
+              0.02965342386490795,
+              0.057078278416698595,
+              -0.00536454734160482
+            ],
+            [
+              0.029521193752967866,
+              0.05725079345331769,
+              -0.007287768569071098
+            ],
+            [
+              0.029378893849185062,
+              0.05744837133012093,
+              -0.008849964650813292
+            ],
+            [
+              0.02924437039141435,
+              0.05764795859636856,
+              -0.00999870600694885
+            ],
+            [
+              0.029133778612578095,
+              0.05782927837266319,
+              -0.010698903151773138
+            ],
+            [
+              0.029059452278967574,
+              0.05797719848126281,
+              -0.010930943843517567
+            ]
+          ],
+          "hand.r": [
+            [
+              -0.02890264858431206,
+              0.05858837976398457,
+              0.014407999625986621
+            ],
+            [
+              -0.028984122901235025,
+              0.05842906755711109,
+              0.01417606706918861
+            ],
+            [
+              -0.029106529876082924,
+              0.058214075165001516,
+              0.013484345891540498
+            ],
+            [
+              -0.029256970708916592,
+              0.05795943331494841,
+              0.01235069150518742
+            ],
+            [
+              -0.029418785736713495,
+              0.057687016903542505,
+              0.010807494473669374
+            ],
+            [
+              -0.029573620320194276,
+              0.057422287025301784,
+              0.008903926812326093
+            ],
+            [
+              -0.029703703921494882,
+              0.057191235789566724,
+              0.006707198782276822
+            ],
+            [
+              -0.029794125288395232,
+              0.05701685470457381,
+              0.004301773095357956
+            ],
+            [
+              -0.029834817571008847,
+              0.056915716147146814,
+              0.0017859621709644378
+            ],
+            [
+              -0.02982194032676882,
+              0.05689541919136834,
+              -0.0007339062041105768
+            ],
+            [
+              -0.029758403437786338,
+              0.056953532065010554,
+              -0.0031508210037740603
+            ],
+            [
+              -0.029653423970747904,
+              0.05707827829335779,
+              -0.005364545566827906
+            ],
+            [
+              -0.029521193873488838,
+              0.057250793296197165,
+              -0.007287767099868184
+            ],
+            [
+              -0.02937889396848797,
+              0.05744837116024536,
+              -0.008849963538159368
+            ],
+            [
+              -0.029244370284847852,
+              0.05764795876328056,
+              -0.009998706777078559
+            ],
+            [
+              -0.02913377876307189,
+              0.05782927809327223,
+              -0.010698902506607887
+            ],
+            [
+              -0.029059452278967574,
+              0.05797719848126281,
+              -0.010930943843517567
+            ],
+            [
+              -0.029028194701834785,
+              0.058083224802162575,
+              -0.010688940619841117
+            ],
+            [
+              -0.029040195619227382,
+              0.058146102231657955,
+              -0.009979920367140531
+            ],
+            [
+              -0.029088778093775393,
+              0.05817158457785866,
+              -0.008824389614765006
+            ],
+            [
+              -0.02916117788604211,
+              0.05817130437058435,
+              -0.007257948899205745
+            ],
+            [
+              -0.02924044456964781,
+              0.05816073361578801,
+              -0.005333121325215689
+            ],
+            [
+              -0.029308328234313244,
+              0.05815635377186878,
+              -0.003120206864122723
+            ],
+            [
+              -0.029348708291449373,
+              0.058172401483321604,
+              -0.0007061140826238974
+            ],
+            [
+              -0.02935085659214616,
+              0.058217800168432816,
+              0.0018094044442095404
+            ],
+            [
+              -0.02931174113985636,
+              0.058294011609143784,
+              0.004319873048887966
+            ],
+            [
+              -0.029236755441541563,
+              0.05839438615823118,
+              0.006719566094187612
+            ],
+            [
+              -0.029138668390101742,
+              0.05850518358001961,
+              0.008910852560947135
+            ],
+            [
+              -0.029035080479850414,
+              0.05860802058975827,
+              0.010809959100442454
+            ],
+            [
+              -0.028945054914826455,
+              0.05868311572295785,
+              0.012350224478457
+            ],
+            [
+              -0.028885726166270463,
+              0.05871258650473877,
+              0.01348270221319707
+            ],
+            [
+              -0.028869559565402846,
+              0.05868321636814223,
+              0.01417479392894554
+            ],
+            [
+              -0.02890264858431206,
+              0.05858837976398457,
+              0.014407999625986621
+            ]
+          ],
+          "foot.l": [
+            [
+              0.0092,
+              0.009599999997612511,
+              0.007000000512543715
+            ],
+            [
+              0.0092,
+              0.009600000408196759,
+              0.006125000478465655
+            ],
+            [
+              0.0092,
+              0.009599999532761576,
+              0.0052500000053406146
+            ],
+            [
+              0.0092,
+              0.009599998905728734,
+              0.004374999738849408
+            ],
+            [
+              0.0092,
+              0.00960000000865326,
+              0.0035000000866751793
+            ],
+            [
+              0.0092,
+              0.009600001087495234,
+              0.002624999412167299
+            ],
+            [
+              0.0092,
+              0.00960000040275389,
+              0.0017500003565672135
+            ],
+            [
+              0.0092,
+              0.00959999972039752,
+              0.0008749997232647515
+            ],
+            [
+              0.0092,
+              0.009599999984735891,
+              -1.4651695438502865e-10
+            ],
+            [
+              0.0092,
+              0.009599999723931385,
+              -0.0008750002027317037
+            ],
+            [
+              0.0092,
+              0.0096000003435643,
+              -0.0017499995546962203
+            ],
+            [
+              0.0092,
+              0.009600001115361738,
+              -0.002625000196534293
+            ],
+            [
+              0.0092,
+              0.009599999992187695,
+              -0.003500000344545218
+            ],
+            [
+              0.0092,
+              0.009599998980525395,
+              -0.00437500093193254
+            ],
+            [
+              0.0092,
+              0.009599999512009797,
+              -0.00525000047384566
+            ],
+            [
+              0.0092,
+              0.009600000316364952,
+              -0.00612499987203783
+            ],
+            [
+              0.0092,
+              0.009599999808662902,
+              -0.006999999589389931
+            ],
+            [
+              0.0092,
+              0.009729405230995601,
+              -0.007830367108890372
+            ],
+            [
+              0.0092,
+              0.010097918039956622,
+              -0.008401107000749837
+            ],
+            [
+              0.0092,
+              0.01064943728402121,
+              -0.008492119821984665
+            ],
+            [
+              0.0092,
+              0.01130000052261801,
+              -0.00795633839796728
+            ],
+            [
+              0.0092,
+              0.0119505628753157,
+              -0.006742118355340122
+            ],
+            [
+              0.0092,
+              0.01250208233800344,
+              -0.00490110611604695
+            ],
+            [
+              0.0092,
+              0.012870595064409863,
+              -0.002580365446225542
+            ],
+            [
+              0.0092,
+              0.012999999876817266,
+              2.6121623458025267e-09
+            ],
+            [
+              0.0092,
+              0.012870594554213792,
+              0.002580369329991978
+            ],
+            [
+              0.0092,
+              0.012502081254478402,
+              0.0049011083458970215
+            ],
+            [
+              0.0092,
+              0.011950562200496288,
+              0.006742123131683148
+            ],
+            [
+              0.0092,
+              0.011299999045612606,
+              0.007956338606685535
+            ],
+            [
+              0.0092,
+              0.010649436027686386,
+              0.008492119273922792
+            ],
+            [
+              0.0092,
+              0.010097918245372615,
+              0.008401107829099861
+            ],
+            [
+              0.0092,
+              0.009729404757688319,
+              0.00783036523535685
+            ],
+            [
+              0.0092,
+              0.009599999997612511,
+              0.007000000512543715
+            ]
+          ],
+          "foot.r": [
+            [
+              -0.0092,
+              0.009599999808662902,
+              -0.006999999589389931
+            ],
+            [
+              -0.0092,
+              0.009729405196702436,
+              -0.007830367035249204
+            ],
+            [
+              -0.0092,
+              0.010097917927913466,
+              -0.008401106948534728
+            ],
+            [
+              -0.0092,
+              0.010649437147499415,
+              -0.00849211990251314
+            ],
+            [
+              -0.0092,
+              0.011300000243934492,
+              -0.007956338860560418
+            ],
+            [
+              -0.0092,
+              0.01195056263452749,
+              -0.006742119109058165
+            ],
+            [
+              -0.0092,
+              0.012502082173158787,
+              -0.004901107104007022
+            ],
+            [
+              -0.0092,
+              0.01287059500240159,
+              -0.002580366574037437
+            ],
+            [
+              -0.0092,
+              0.012999999981825848,
+              3.0691225082202234e-10
+            ],
+            [
+              -0.0092,
+              0.012870594877070127,
+              0.002580367206963947
+            ],
+            [
+              -0.0092,
+              0.012502081750231476,
+              0.004901106604984927
+            ],
+            [
+              -0.0092,
+              0.011950562796885899,
+              0.006742121916080013
+            ],
+            [
+              -0.0092,
+              0.01129999965419708,
+              0.00795633798426468
+            ],
+            [
+              -0.0092,
+              0.01064943655823421,
+              0.008492119225425457
+            ],
+            [
+              -0.0092,
+              0.010097917850448907,
+              0.008401107463400583
+            ],
+            [
+              -0.0092,
+              0.009729405120542507,
+              0.007830366627655528
+            ],
+            [
+              -0.0092,
+              0.009599999997612511,
+              0.007000000512543715
+            ],
+            [
+              -0.0092,
+              0.00960000040756313,
+              0.006125000381938462
+            ],
+            [
+              -0.0092,
+              0.009599999531471573,
+              0.005249999812521385
+            ],
+            [
+              -0.0092,
+              0.009599998904170383,
+              0.004374999546218422
+            ],
+            [
+              -0.0092,
+              0.009600000004979355,
+              0.003499999701561261
+            ],
+            [
+              -0.0092,
+              0.009600001083680865,
+              0.0026249990269368367
+            ],
+            [
+              -0.0092,
+              0.009600000399403414,
+              0.0017499999710087573
+            ],
+            [
+              -0.0092,
+              0.00959999971777074,
+              0.000874999337276723
+            ],
+            [
+              -0.0092,
+              0.009599999979902376,
+              -9.19383417053582e-10
+            ],
+            [
+              -0.0092,
+              0.00959999971797654,
+              -0.0008750009764690331
+            ],
+            [
+              -0.0092,
+              0.009600000336247357,
+              -0.0017500003292040857
+            ],
+            [
+              -0.0092,
+              0.009600001107707673,
+              -0.0026250009715035353
+            ],
+            [
+              -0.0092,
+              0.009599999985326658,
+              -0.003500001119494207
+            ],
+            [
+              -0.0092,
+              0.009599998974879401,
+              -0.0043750017063507365
+            ],
+            [
+              -0.0092,
+              0.009599999514420046,
+              -0.005249999700872724
+            ],
+            [
+              -0.0092,
+              0.009600000306311036,
+              -0.006125001417291099
+            ],
+            [
+              -0.0092,
+              0.009599999808662902,
+              -0.006999999589389931
+            ]
+          ]
+        },
+        "jointScaleDelta": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "poseReturn": 0.0
+      }
+    ],
+    "provenance": {
+      "source": "D:\\Works\\WorkBench\\Test\\杏花\\Models\\Xinghua.glb",
+      "sampledFrom": "the GLB's own animation channels, evaluated by glb_rig_reference",
+      "figureHeightSource": "caller",
+      "sampleCount": 33,
+      "landmarkNodeIndices": {
+        "hip": 171,
+        "head": 57,
+        "hand.l": 127,
+        "hand.r": 134,
+        "foot.l": 151,
+        "foot.r": 166
+      },
+      "jointCount": 11,
+      "morphWeightChannelsIgnored": 52,
+      "skippedClips": [],
+      "stance": "omitted: this host cannot measure foot contact (CONTRACT_1.5.2 §stance)"
+    }
+  },
+  "ok": true,
+  "errors": []
+}

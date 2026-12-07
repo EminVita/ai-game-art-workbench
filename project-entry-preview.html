@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>项目入口 · 交互预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#191c22;color:#e3e7e9;font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif}header{padding:13px 5vw;border-bottom:1px solid #393e48;font-weight:650}main{max-width:680px;margin:7vh auto;padding:24px}h1{font-size:30px;margin:0}p{color:#aeb7c3}section,dialog{padding:22px;background:#232831;border:1px solid #404754;border-radius:8px;color:inherit}section{margin:16px 0}button,input,select{font:inherit;border:1px solid #555e6d;background:#313742;color:inherit;border-radius:5px;padding:7px 12px}button{cursor:pointer}button:disabled{opacity:.45;cursor:default}label{display:block;margin-bottom:8px}input{width:100%;margin-bottom:12px}.primary{background:#c2e89d;color:#20281b}.path{display:block;overflow-wrap:anywhere;margin-bottom:12px}dialog{width:min(420px,92vw)}dialog::backdrop{background:#08090ac9}select{width:100%;margin-bottom:18px}#feedback{color:#cbe5ad;min-height:24px}
+</style>
+<header>游戏美术工作台</header><main><h1>项目</h1><p>交互预览使用模拟目录，刷新后恢复样例。</p>
+<section><label>工作目录</label><strong class="path" id="workspace">尚未选择</strong><button id="choose">选择工作目录</button></section>
+<section><form id="createForm"><label for="name">新项目名称</label><input id="name" placeholder="例如：街角" autocomplete="off"><button id="create" class="primary" disabled>创建项目</button> <button type="button" id="open">打开已有项目</button></form></section>
+<section><label>当前项目</label><strong id="current" class="path">尚未打开</strong></section><div id="feedback" role="status"></div></main>
+<dialog id="picker"><form method="dialog"><label for="paths" id="prompt"></label><select id="paths" size="5"></select><button value="cancel">取消</button> <button value="confirm" class="primary">选择</button></form></dialog>
+<script>
+const get=id=>document.getElementById(id);
+const roots=['D:/游戏项目','E:/美术资源'],entries=new Map([['D:/游戏项目/街角样例',true],['E:/美术资源/迁移后的项目',true],['D:/游戏项目/普通文件夹',false]]);
+let workspace='',mode='';
+function message(text){get('feedback').textContent=text}
+function activate(path){get('current').textContent=path}
+function pick(kind){
+ mode=kind;const dirs=kind==='workspace'?roots:[...entries.keys()];
+ get('prompt').textContent=kind==='workspace'?'选择工作目录（模拟）':'选择项目根目录（模拟）';
+ get('paths').replaceChildren(...dirs.map(path=>new Option(path,path)));
+ get('paths').value=dirs.includes(workspace)?workspace:dirs[0];
+ get('picker').returnValue='cancel';get('picker').showModal();
+}
+get('choose').onclick=()=>pick('workspace');get('open').onclick=()=>pick('project');
+get('picker').onclose=()=>{
+ if(get('picker').returnValue!=='confirm')return;
+ const path=get('paths').value;
+ if(mode==='workspace'){workspace=path;get('workspace').textContent=path;get('create').disabled=false;message('已选择工作目录');get('name').focus()}
+ else if(entries.get(path)){activate(path);message('已打开项目')}
+ else message('该目录没有项目元数据，请重新选择项目根目录。');
+};
+get('createForm').onsubmit=event=>{
+ event.preventDefault();const name=get('name').value;
+ if(!workspace)return message('请先选择工作目录。');
+ if(!name.trim()||/[<>:"/\\|?*\x00-\x1f]|[. ]$/.test(name)||/^(con|prn|aux|nul|com[1-9]|lpt[1-9])(\.|$)/i.test(name))return message('请输入有效的 Windows 文件夹名称。');
+ const path=workspace+'/'+name;
+ if([...entries.keys()].some(key=>key.toLowerCase()===path.toLowerCase()))return message('该目录已有同名项目或文件夹，请更换名称。');
+ entries.set(path,true);activate(path);get('name').value='';message('项目已创建并打开');
+};
+</script></html>

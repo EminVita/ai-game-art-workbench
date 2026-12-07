@@ -1,0 +1,473 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>客户端 MCP 开关 · 交互预览</title>
+  <style>
+    * { box-sizing: border-box; }
+    :root {
+      --bar-h: 38px;
+      --bg-viewport: #171a20;
+      --bg-bar: #27292c;
+      --bg-panel: #292c31;
+      --bg-btn: #30343b;
+      --border: #51545b;
+      --border-strong: #656b75;
+      --text: #e8edf3;
+      --muted: #9aa3b0;
+      --blue-bg: #345571;
+      --blue-border: #8ab8db;
+      --green: #5ac47a;
+      --gray: #7f8794;
+      --red: #e06c75;
+    }
+    html, body {
+      margin: 0;
+      height: 100%;
+      background: var(--bg-viewport);
+      color: var(--text);
+      font: 12px/1.45 system-ui, "Microsoft YaHei", sans-serif;
+      overflow: hidden;
+    }
+
+    /* 模拟顶部模式栏（与正式版 src/mode-settings.css 保持一致） */
+    .topbar {
+      position: fixed;
+      inset: 0 0 auto 0;
+      height: var(--bar-h);
+      display: flex;
+      align-items: center;
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      z-index: 1500;
+    }
+    .modes {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      gap: 3px;
+      padding: 0 8px;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: none;
+    }
+    .mode-btn {
+      height: 28px;
+      padding: 0 9px;
+      border: 1px solid transparent;
+      border-radius: 4px;
+      background: transparent;
+      color: var(--text);
+      font: inherit;
+      cursor: pointer;
+    }
+    .mode-btn:hover { background: #ffffff12; }
+    .mode-btn[aria-expanded="true"] {
+      background: var(--blue-bg);
+      border-color: var(--blue-border);
+    }
+
+    /* 右侧 MCP 开关入口 + 资产库入口 */
+    .right-actions {
+      display: flex;
+      align-items: stretch;
+      height: 100%;
+      flex: none;
+    }
+    .mcp-entry {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0 11px;
+      border: 0;
+      border-left: 1px solid #646872;
+      background: var(--bg-btn);
+      color: #e6e8ec;
+      font: 600 12px/1 system-ui, "Microsoft YaHei", sans-serif;
+      cursor: pointer;
+    }
+    .mcp-entry:hover,
+    .mcp-entry:focus-visible { background: #424d59; outline: none; }
+    .mcp-entry[aria-expanded="true"] {
+      background: var(--blue-bg);
+      box-shadow: inset 0 -2px 0 var(--blue-border);
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gray);
+      flex: none;
+    }
+    .status-dot.on {
+      background: var(--green);
+      box-shadow: 0 0 6px #5ac47a88;
+    }
+    .status-dot.error {
+      background: var(--red);
+      box-shadow: 0 0 6px #e06c7588;
+    }
+    .library-btn {
+      width: 74px;
+      border: 0;
+      border-left: 1px solid #646872;
+      background: var(--bg-btn);
+      color: #e6e8ec;
+      font: 600 13px system-ui, "Microsoft YaHei", sans-serif;
+      cursor: pointer;
+    }
+    .library-btn:hover { background: #424d59; }
+
+    /* 主视口占位 */
+    .viewport {
+      position: fixed;
+      inset: var(--bar-h) 0 0 0;
+      display: grid;
+      place-items: center;
+      background: radial-gradient(circle at 50% 45%, #232833 0%, #171a20 75%);
+    }
+    .sim-card {
+      width: min(460px, calc(100vw - 32px));
+      padding: 16px;
+      border: 1px solid #3c424d;
+      border-radius: 8px;
+      background: #20242c;
+      box-shadow: 0 12px 32px #0006;
+    }
+    .sim-card h2 { margin: 0 0 8px; font-size: 13px; color: var(--text); }
+    .sim-card p { margin: 0 0 12px; color: var(--muted); }
+    .sim-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+    .btn {
+      padding: 5px 10px;
+      border: 1px solid #646a73;
+      border-radius: 4px;
+      background: #363b42;
+      color: var(--text);
+      font: inherit;
+      cursor: pointer;
+    }
+    .btn:hover { background: #434a53; }
+    .btn.primary {
+      background: var(--blue-bg);
+      border-color: var(--blue-border);
+    }
+    .log-box {
+      height: 120px;
+      overflow: auto;
+      padding: 8px;
+      border: 1px solid #3a404a;
+      border-radius: 4px;
+      background: #16191f;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 11px;
+      line-height: 1.5;
+      color: #c7d0dc;
+      white-space: pre-wrap;
+    }
+
+    /* MCP 非模态设置浮层（复用 #wb-mode-settings 视觉风格） */
+    #wb-mcp-popover {
+      position: fixed;
+      top: 48px;
+      right: 12px;
+      width: min(340px, calc(100vw - 24px));
+      border: 1px solid var(--border-strong);
+      border-radius: 7px;
+      background: var(--bg-panel);
+      color: var(--text);
+      box-shadow: 0 7px 30px #0006;
+      z-index: 1600;
+      overflow: hidden;
+    }
+    #wb-mcp-popover[hidden] { display: none; }
+    #wb-mcp-popover header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 8px 6px 12px;
+      border-bottom: 1px solid #7775;
+      font: 500 13px/1.4 system-ui, "Microsoft YaHei", sans-serif;
+    }
+    #wb-mcp-popover header button {
+      background: transparent;
+      color: inherit;
+      width: 26px;
+      height: 24px;
+      font: 18px/1 system-ui;
+      border: 0;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    #wb-mcp-popover header button:hover { background: #78839140; }
+    .popover-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .switch-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 8px 10px;
+      border: 1px solid #454b55;
+      border-radius: 5px;
+      background: #23262b;
+    }
+    .switch-meta strong { display: block; font-size: 12px; }
+    .switch-meta span { color: var(--muted); font-size: 11px; }
+
+    /* 开关控件 */
+    .toggle {
+      position: relative;
+      width: 40px;
+      height: 22px;
+      border: 1px solid #646a73;
+      border-radius: 999px;
+      background: #3a3f47;
+      cursor: pointer;
+      transition: background .15s, border-color .15s;
+      flex: none;
+    }
+    .toggle::after {
+      content: "";
+      position: absolute;
+      top: 2px;
+      left: 2px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #e8edf3;
+      transition: transform .15s;
+    }
+    .toggle[aria-checked="true"] {
+      background: var(--blue-bg);
+      border-color: var(--blue-border);
+    }
+    .toggle[aria-checked="true"]::after {
+      transform: translateX(18px);
+    }
+
+    .info-block {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .info-label { color: var(--muted); font-size: 11px; }
+    .code-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .code-box {
+      flex: 1;
+      min-width: 0;
+      padding: 5px 8px;
+      border: 1px solid #454b55;
+      border-radius: 4px;
+      background: #1d2025;
+      font-family: ui-monospace, Consolas, monospace;
+      font-size: 11px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .error-banner {
+      padding: 6px 8px;
+      border: 1px solid #9e474e;
+      border-radius: 4px;
+      background: #482428;
+      color: #f4c2c7;
+      font-size: 11px;
+    }
+    .error-banner[hidden] { display: none; }
+    .popover-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 4px;
+      border-top: 1px solid #3c4149;
+      color: var(--muted);
+      font-size: 11px;
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="modes" aria-label="编辑器模式">
+      <button class="mode-btn" type="button" aria-expanded="false">查看器</button>
+      <button class="mode-btn" type="button" aria-expanded="false">交互</button>
+      <button class="mode-btn" type="button" aria-expanded="false">缓冲区</button>
+      <button class="mode-btn" type="button" aria-expanded="false">后处理</button>
+      <button class="mode-btn" type="button" aria-expanded="false">导出</button>
+      <button class="mode-btn" type="button" aria-expanded="false">配置器</button>
+      <button class="mode-btn" type="button" aria-expanded="false">动画</button>
+      <button class="mode-btn" type="button" aria-expanded="false">扩展工具</button>
+      <button class="mode-btn" type="button" aria-expanded="false">调试</button>
+    </nav>
+    <div class="right-actions">
+      <button id="mcp-entry-btn" class="mcp-entry" type="button" aria-expanded="true" aria-controls="wb-mcp-popover">
+        <span id="mcp-dot" class="status-dot"></span>
+        <span id="mcp-entry-label">MCP 已关</span>
+      </button>
+      <button class="library-btn" type="button">资产库</button>
+    </div>
+  </header>
+
+  <main class="viewport">
+    <section class="sim-card">
+      <h2>外部 Harness + Skill 调用模拟区（预览验收用）</h2>
+      <p>切换右上角「MCP」开关后，可测试外部 Agent 通过 <code>workbench-mcp</code> Skill 访问本地 MCP 端点的连通性与错误态。</p>
+      <div class="sim-actions">
+        <button id="sim-call-btn" class="btn primary" type="button">模拟调用 get_scene_info</button>
+        <button id="sim-port-err-btn" class="btn" type="button">模拟端口占用异常</button>
+        <button id="sim-clear-btn" class="btn" type="button">清空日志</button>
+      </div>
+      <div id="sim-log" class="log-box" role="log" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <section id="wb-mcp-popover" role="dialog" aria-label="MCP 服务设置">
+    <header>
+      <span>MCP 服务</span>
+      <button id="mcp-close-btn" type="button" aria-label="关闭">×</button>
+    </header>
+    <div class="popover-body">
+      <div class="switch-row">
+        <div class="switch-meta">
+          <strong id="mcp-state-title">本地 MCP 服务已关闭</strong>
+          <span id="mcp-state-desc">开启后允许本机外部 Agent / Skill 访问工作台</span>
+        </div>
+        <button id="mcp-toggle-btn" class="toggle" type="button" role="switch" aria-checked="false" aria-label="开启或关闭 MCP 服务"></button>
+      </div>
+
+      <div id="mcp-error-box" class="error-banner" hidden></div>
+
+      <div class="info-block">
+        <span class="info-label">本地 HTTP 端点（仅监听 127.0.0.1）</span>
+        <div class="code-row">
+          <code id="mcp-endpoint" class="code-box">http://127.0.0.1:4190/mcp</code>
+          <button id="copy-endpoint-btn" class="btn" type="button">复制</button>
+        </div>
+      </div>
+
+      <div class="info-block">
+        <span class="info-label">外部 Harness Skill 目录</span>
+        <div class="code-row">
+          <code class="code-box">.agents/skills/workbench-mcp/SKILL.md</code>
+          <button id="copy-skill-btn" class="btn" type="button">复制</button>
+        </div>
+      </div>
+
+      <div class="popover-footer">
+        <span id="mcp-last-call">最近调用：暂无</span>
+        <span>工具数：6</span>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const entryBtn = document.getElementById('mcp-entry-btn');
+    const dot = document.getElementById('mcp-dot');
+    const entryLabel = document.getElementById('mcp-entry-label');
+    const popover = document.getElementById('wb-mcp-popover');
+    const closeBtn = document.getElementById('mcp-close-btn');
+    const toggleBtn = document.getElementById('mcp-toggle-btn');
+    const stateTitle = document.getElementById('mcp-state-title');
+    const stateDesc = document.getElementById('mcp-state-desc');
+    const errorBox = document.getElementById('mcp-error-box');
+    const lastCallEl = document.getElementById('mcp-last-call');
+    const logBox = document.getElementById('sim-log');
+
+    let mcpEnabled = false;
+    let simulatedError = '';
+
+    function appendLog(line) {
+      const time = new Date().toLocaleTimeString('zh-CN', { hour12: false });
+      logBox.textContent += `[${time}] ${line}\n`;
+      logBox.scrollTop = logBox.scrollHeight;
+    }
+
+    function render() {
+      toggleBtn.setAttribute('aria-checked', String(mcpEnabled));
+      dot.className = 'status-dot' + (simulatedError ? ' error' : mcpEnabled ? ' on' : '');
+      if (simulatedError) {
+        entryLabel.textContent = 'MCP 异常';
+        stateTitle.textContent = 'MCP 启动失败';
+        stateDesc.textContent = '请处理端口冲突后重试';
+        errorBox.hidden = false;
+        errorBox.textContent = simulatedError;
+      } else if (mcpEnabled) {
+        entryLabel.textContent = 'MCP 已开';
+        stateTitle.textContent = '本地 MCP 服务运行中';
+        stateDesc.textContent = '外部 Harness 可通过 Skill 访问工作台';
+        errorBox.hidden = true;
+      } else {
+        entryLabel.textContent = 'MCP 已关';
+        stateTitle.textContent = '本地 MCP 服务已关闭';
+        stateDesc.textContent = '开启后允许本机外部 Agent / Skill 访问工作台';
+        errorBox.hidden = true;
+      }
+    }
+
+    function setPopoverOpen(open) {
+      popover.hidden = !open;
+      entryBtn.setAttribute('aria-expanded', String(open));
+    }
+
+    entryBtn.addEventListener('click', () => setPopoverOpen(popover.hidden));
+    closeBtn.addEventListener('click', () => setPopoverOpen(false));
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !popover.hidden) setPopoverOpen(false);
+    });
+
+    toggleBtn.addEventListener('click', () => {
+      simulatedError = '';
+      mcpEnabled = !mcpEnabled;
+      appendLog(mcpEnabled ? 'MCP 服务已启动：http://127.0.0.1:4190/mcp' : 'MCP 服务已停止，拒绝外部连接');
+      render();
+    });
+
+    document.getElementById('sim-call-btn').addEventListener('click', () => {
+      if (!mcpEnabled || simulatedError) {
+        appendLog('Skill 请求失败：ECONNREFUSED 127.0.0.1:4190（请先在客户端开启 MCP）');
+        lastCallEl.textContent = '最近调用：连接被拒绝';
+        return;
+      }
+      appendLog('Skill -> POST /mcp tools/call get_scene_info => 200 OK (hasScene: true)');
+      lastCallEl.textContent = '最近调用：get_scene_info (成功)';
+    });
+
+    document.getElementById('sim-port-err-btn').addEventListener('click', () => {
+      mcpEnabled = false;
+      simulatedError = '端口 127.0.0.1:4190 已被占用（EADDRINUSE），无法启动 MCP 服务。';
+      appendLog('启动失败：' + simulatedError);
+      setPopoverOpen(true);
+      render();
+    });
+
+    document.getElementById('sim-clear-btn').addEventListener('click', () => {
+      logBox.textContent = '';
+    });
+
+    async function copyWithFeedback(btn, text) {
+      try { await navigator.clipboard.writeText(text); } catch {}
+      const prev = btn.textContent;
+      btn.textContent = '已复制';
+      setTimeout(() => { btn.textContent = prev; }, 1200);
+    }
+
+    document.getElementById('copy-endpoint-btn').addEventListener('click', (e) => {
+      copyWithFeedback(e.currentTarget, 'http://127.0.0.1:4190/mcp');
+    });
+    document.getElementById('copy-skill-btn').addEventListener('click', (e) => {
+      copyWithFeedback(e.currentTarget, '.agents/skills/workbench-mcp/SKILL.md');
+    });
+
+    render();
+    appendLog('预览就绪：当前 MCP 默认关闭，可点击右上角开关测试。');
+  </script>
+</body>
+</html>

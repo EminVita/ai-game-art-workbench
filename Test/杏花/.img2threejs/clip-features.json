@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "kind": "rigging.clip-features-v1",
+  "provenance": {
+    "provider": "character",
+    "version": "0.1.0"
+  },
+  "figureHeight": 0.178,
+  "clipCount": 4,
+  "scaleTripwire": {
+    "limit": 0.0,
+    "tripped": false,
+    "clips": [],
+    "note": "A non-zero scaleDelta means the source rig scales joints, which changes what Stage R2 may legally do to skin weights. Surface it before anything else proceeds."
+  },
+  "clips": [
+    {
+      "sourceName": "Cry",
+      "features": {
+        "sourceName": "Cry",
+        "figureHeight": 0.178,
+        "sampleCount": 33,
+        "duration": 1.600000023841858,
+        "travel": 0.0,
+        "rise": 0.0,
+        "speed": 0.0,
+        "handRange": 0.3325842696629214,
+        "footRange": 0.10337078651685394,
+        "headRise": 0.0,
+        "scaleDelta": 0.0,
+        "scalesJoints": false,
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "landmarkRanges": {
+          "hip": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hand.l": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hand.r": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot.l": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot.r": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "classification": {
+        "labels": [
+          "idle",
+          "in-place"
+        ],
+        "primary": "idle",
+        "reasons": {
+          "idle": "travel 0.0000 < 0.02 and rise 0.0000 < 0.02",
+          "in-place": "travel 0.0000 < 0.3"
+        },
+        "thresholds": {
+          "idleTravel": 0.02,
+          "idleRise": 0.02,
+          "inPlaceTravel": 0.3,
+          "walkSpeed": 0.3,
+          "runSpeed": 0.6,
+          "dashSpeed": 1.5,
+          "jumpRise": 0.15,
+          "leapTravel": 0.5,
+          "plantedFootRange": 0.1,
+          "gestureHandRange": 0.4,
+          "provenance": "single-subject (11 clips, one rig, H = 1.0)"
+        }
+      },
+      "loop": {
+        "loop": true,
+        "reason": "poseReturn 0.000 deg <= 0.5 and ||hip(T) - hip(0)|| 0.0000H <= 0.01H",
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "poseReturnLimit": 0.5,
+        "hipTolerance": 0.01
+      },
+      "name": {
+        "sourceName": "Cry",
+        "id": "idle",
+        "label": "idle",
+        "measured": "travel 0.000H, rise 0.000H",
+        "inferred": false,
+        "loop": true
+      }
+    },
+    {
+      "sourceName": "Angry",
+      "features": {
+        "sourceName": "Angry",
+        "figureHeight": 0.178,
+        "sampleCount": 33,
+        "duration": 1.2000000476837158,
+        "travel": 0.0,
+        "rise": 0.0,
+        "speed": 0.0,
+        "handRange": 0.3325842696629214,
+        "footRange": 0.10337078651685394,
+        "headRise": 0.0,
+        "scaleDelta": 0.0,
+        "scalesJoints": false,
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "landmarkRanges": {
+          "hip": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hand.l": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "hand.r": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot.l": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot.r": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "classification": {
+        "labels": [
+          "idle",
+          "in-place"
+        ],
+        "primary": "idle",
+        "reasons": {
+          "idle": "travel 0.0000 < 0.02 and rise 0.0000 < 0.02",
+          "in-place": "travel 0.0000 < 0.3"
+        },
+        "thresholds": {
+          "idleTravel": 0.02,
+          "idleRise": 0.02,
+          "inPlaceTravel": 0.3,
+          "walkSpeed": 0.3,
+          "runSpeed": 0.6,
+          "dashSpeed": 1.5,
+          "jumpRise": 0.15,
+          "leapTravel": 0.5,
+          "plantedFootRange": 0.1,
+          "gestureHandRange": 0.4,
+          "provenance": "single-subject (11 clips, one rig, H = 1.0)"
+        }
+      },
+      "loop": {
+        "loop": true,
+        "reason": "poseReturn 0.000 deg <= 0.5 and ||hip(T) - hip(0)|| 0.0000H <= 0.01H",
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "poseReturnLimit": 0.5,
+        "hipTolerance": 0.01
+      },
+      "name": {
+        "sourceName": "Angry",
+        "id": "idle",
+        "label": "idle",
+        "measured": "travel 0.000H, rise 0.000H",
+        "inferred": false,
+        "loop": true
+      }
+    },
+    {
+      "sourceName": "Idle",
+      "features": {
+        "sourceName": "Idle",
+        "figureHeight": 0.178,
+        "sampleCount": 33,
+        "duration": 2.799999952316284,
+        "travel": 0.0,
+        "rise": 0.0,
+        "speed": 0.0,
+        "handRange": 0.3416736357293882,
+        "footRange": 0.10337078651685394,
+        "headRise": 0.00404494424884237,
+        "scaleDelta": 0.0,
+        "scalesJoints": false,
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "landmarkRanges": {
+          "hip": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "head": [
+            0.005359478298707104,
+            0.00404494424884237,
+            0.005359261241300849
+          ],
+          "hand.l": [
+            0.004610225475217546,
+            0.0073113706227773715,
+            0.00457852000304749
+          ],
+          "hand.r": [
+            0.004610225473871439,
+            0.007465834854077646,
+            0.004578492947743695
+          ],
+          "foot.l": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "foot.r": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "classification": {
+        "labels": [
+          "idle",
+          "in-place"
+        ],
+        "primary": "idle",
+        "reasons": {
+          "idle": "travel 0.0000 < 0.02 and rise 0.0000 < 0.02",
+          "in-place": "travel 0.0000 < 0.3"
+        },
+        "thresholds": {
+          "idleTravel": 0.02,
+          "idleRise": 0.02,
+          "inPlaceTravel": 0.3,
+          "walkSpeed": 0.3,
+          "runSpeed": 0.6,
+          "dashSpeed": 1.5,
+          "jumpRise": 0.15,
+          "leapTravel": 0.5,
+          "plantedFootRange": 0.1,
+          "gestureHandRange": 0.4,
+          "provenance": "single-subject (11 clips, one rig, H = 1.0)"
+        }
+      },
+      "loop": {
+        "loop": true,
+        "reason": "poseReturn 0.000 deg <= 0.5 and ||hip(T) - hip(0)|| 0.0000H <= 0.01H",
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "poseReturnLimit": 0.5,
+        "hipTolerance": 0.01
+      },
+      "name": {
+        "sourceName": "Idle",
+        "id": "idle",
+        "label": "idle",
+        "measured": "travel 0.000H, rise 0.000H",
+        "inferred": false,
+        "loop": true
+      }
+    },
+    {
+      "sourceName": "Walk",
+      "features": {
+        "sourceName": "Walk",
+        "figureHeight": 0.178,
+        "sampleCount": 33,
+        "duration": 1.0800000429153442,
+        "travel": 0.0,
+        "rise": 0.006741573033707864,
+        "speed": 0.0,
+        "handRange": 0.3352226693955775,
+        "footRange": 0.10337078651685394,
+        "headRise": 0.00666953143985829,
+        "scaleDelta": 0.0,
+        "scalesJoints": false,
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "landmarkRanges": {
+          "hip": [
+            0.0,
+            0.006741573033707864,
+            0.0
+          ],
+          "head": [
+            0.013100066911732784,
+            0.00666953143985829,
+            0.00034048363853473
+          ],
+          "hand.l": [
+            0.00542279803202663,
+            0.010208805071447362,
+            0.14235361499721455
+          ],
+          "hand.r": [
+            0.005422797784303382,
+            0.01020880513129454,
+            0.14235361499721455
+          ],
+          "foot.l": [
+            0.0,
+            0.019101129051059172,
+            0.0954170735725138
+          ],
+          "foot.r": [
+            0.0,
+            0.019101129649749804,
+            0.09541707375246403
+          ]
+        }
+      },
+      "classification": {
+        "labels": [
+          "idle",
+          "in-place"
+        ],
+        "primary": "idle",
+        "reasons": {
+          "idle": "travel 0.0000 < 0.02 and rise 0.0067 < 0.02",
+          "in-place": "travel 0.0000 < 0.3"
+        },
+        "thresholds": {
+          "idleTravel": 0.02,
+          "idleRise": 0.02,
+          "inPlaceTravel": 0.3,
+          "walkSpeed": 0.3,
+          "runSpeed": 0.6,
+          "dashSpeed": 1.5,
+          "jumpRise": 0.15,
+          "leapTravel": 0.5,
+          "plantedFootRange": 0.1,
+          "gestureHandRange": 0.4,
+          "provenance": "single-subject (11 clips, one rig, H = 1.0)"
+        }
+      },
+      "loop": {
+        "loop": true,
+        "reason": "poseReturn 0.000 deg <= 0.5 and ||hip(T) - hip(0)|| 0.0000H <= 0.01H",
+        "poseReturn": 0.0,
+        "hipReturn": 0.0,
+        "poseReturnLimit": 0.5,
+        "hipTolerance": 0.01
+      },
+      "name": {
+        "sourceName": "Walk",
+        "id": "idle",
+        "label": "idle",
+        "measured": "travel 0.000H, rise 0.007H",
+        "inferred": false,
+        "loop": true
+      }
+    }
+  ]
+}

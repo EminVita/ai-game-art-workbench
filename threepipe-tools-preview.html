@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><title>Threepipe · 模型预览工具</title>
+<style>
+*{box-sizing:border-box}body{margin:0;height:100vh;color:#e4e9ef;background:#191d24;font:15px system-ui;display:grid;grid-template:52px minmax(0,1fr) / minmax(0,1fr) 255px}header{grid-column:span 2;display:flex;align-items:center;gap:22px;padding:0 20px;border-bottom:1px solid #383e48}main{min-height:0;position:relative}canvas{width:100%;height:100%;display:block}aside{background:#212630;padding:18px;overflow:auto}h2{font-size:16px;margin:0 0 20px}label{display:grid;gap:6px;margin:16px 0}button,select,input{font:inherit;accent-color:#b4df96}button,select{border:1px solid #4b5461;color:inherit;background:#303642;border-radius:5px;padding:6px}button{cursor:pointer}button:disabled{opacity:.45}small{color:#b5c2d1}input[type=color]{width:100%;height:32px}p{overflow-wrap:anywhere}
+</style>
+<header><strong>模型预览</strong><small id="asset">材质样例</small></header><main><canvas></canvas></main><aside>
+<h2>Threepipe 预览工具</h2><label>打开本地 GLB<input type="file" accept=".glb" id="file"></label>
+<label>背景颜色<input type="color" id="background" value="#28303d"></label>
+<label>主光强度<input type="range" id="light" min="0" max="7" value="3" step=".1"></label>
+<label>动画剪辑<select id="clips" disabled><option>当前模型无动画</option></select></label>
+<button id="play" disabled>播放</button> <button id="pause" disabled>暂停</button><p id="status" role="status"></p></aside>
+<script src="./node_modules/threepipe/dist/index.js"></script><script>
+const $=id=>document.getElementById(id);
+async function start(){
+ const T=window.threepipe;
+ const viewer=new T.ThreeViewer({canvas:document.querySelector('canvas'),backgroundColor:$('background').value,rgbm:false,tonemap:false});
+ const anim=viewer.addPluginSync(T.GLTFAnimationPlugin);
+ anim.autoplayOnLoad=false;
+ const key=new T.DirectionalLight(0xfff1d9,3);key.position.set(3,4,5);
+ viewer.scene.add(key,new T.HemisphereLight(0xeef5ff,0x5a6173,1.2));
+ const model=new T.Mesh(new T.SphereGeometry(1,64,32),new T.MeshStandardMaterial({color:0xc19065,roughness:.34,metalness:.3}));
+ await viewer.addSceneObject(model,{autoCenter:true,autoScale:true});
+ $('background').oninput=()=>{viewer.scene.setBackgroundColor($('background').value);viewer.setDirty()};
+ $('light').oninput=()=>{key.intensity=Number($('light').value);viewer.setDirty()};
+ $('file').onchange=async()=>{
+   const file=$('file').files[0];if(!file)return;
+   $('file').disabled=true;
+   try{
+     const loaded=await viewer.load(file,{autoCenter:true,autoScale:true,clearSceneObjects:true});
+     if(!loaded)throw Error('文件中没有可显示的模型');
+     const names=new Set();viewer.scene.modelRoot.traverse(o=>o.animations?.forEach(c=>names.add(c.name)));
+     $('clips').replaceChildren(...(names.size?[...names]:['当前模型无动画']).map(n=>new Option(n,n)));
+     $('asset').textContent=file.name;$('clips').disabled=$('play').disabled=!names.size;$('pause').disabled=true;$('status').textContent='';
+   }catch(e){$('status').textContent='打开失败 · '+e.message}finally{$('file').disabled=false}
+ };
+ $('play').onclick=()=>{anim.stopAnimation(true);anim.playClip($('clips').value);$('pause').disabled=false;$('status').textContent='正在播放 '+$('clips').value};
+ $('pause').onclick=()=>{anim.pauseAnimation();$('pause').disabled=true;$('status').textContent='已暂停'};
+ $('clips').onchange=()=>{anim.stopAnimation(true);$('pause').disabled=true;$('status').textContent=''};
+}
+start().catch(e=>{$('status').textContent='预览初始化失败 · '+e.message});
+</script></html>

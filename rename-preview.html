@@ -1,0 +1,19 @@
+﻿<!doctype html><html lang="zh-CN"><meta charset="utf-8"><title>对象重命名 · 交互预览</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#191d25;color:#e4e8ef;font:15px system-ui}header,main,footer{padding:16px 24px}header{background:#242a34;display:flex;align-items:center;gap:12px}strong{margin-right:auto}main{display:grid;grid-template-columns:minmax(220px,380px) minmax(230px,420px);gap:20px}section{background:#212630;padding:20px;border:1px solid #38414d;border-radius:9px}h2{font-size:16px;margin:0 0 18px}button,input{background:#303846;color:inherit;border:1px solid #475265;border-radius:6px;padding:8px 12px;font:inherit}button{cursor:pointer}.on{background:#bce591;color:#182416}.node{display:flex;gap:5px;margin:4px 0}.node button:first-child{flex:1;text-align:left}.child{margin-left:24px}input{width:100%;margin:8px 0 12px}footer,small{color:#adbaca}</style>
+<header><strong>对象重命名</strong><button id="model">模型制作</button><button id="scene">场景搭建</button></header><main><section><h2 id="treeTitle"></h2><div id="tree"></div></section><section><h2>属性</h2><label>名称<input id="name" autocomplete="off"></label><small>Enter 确认 · Esc 取消</small><p><button id="undo">撤销改名</button></p></section></main><footer role="status" id="status"></footer>
+<script>
+const el=id=>document.getElementById(id), field=el('name');
+const source=['路灯','底座','灯杆','灯罩'], overrides=new Map(),closed=new Set(),history=[[],[]],selected=[[0,0],[1,0]];
+let page=0;
+function key(i,p){return i+'/'+p}
+function display(i,p){return !page?source[p]:overrides.get(key(i,p))??(p?source[p]:source[0]+' '+i)}
+function write(i,p,value){if(!page)source[p]=value;else if(value===undefined)overrides.delete(key(i,p));else overrides.set(key(i,p),value)}
+function commit(){const [i,p]=selected[page],old=display(i,p),value=field.value.trim();if(!value||value===old){field.value=old;return}
+history[page].push([i,p,page?overrides.get(key(i,p)):source[p]]);write(i,p,value);render();el('status').textContent='已改名为「'+value+'」'}
+function row(i,p){const line=document.createElement('div');line.className='node'+(p?' child':'');const b=document.createElement('button');b.textContent=display(i,p);b.classList.toggle('on',key(i,p)===key(...selected[page]));b.onclick=()=>{selected[page]=[i,p];render()};line.append(b);if(!p){const a=document.createElement('button');a.textContent=closed.has(i)?'▸':'▾';a.setAttribute('aria-expanded',String(!closed.has(i)));a.onclick=()=>{closed.has(i)?closed.delete(i):closed.add(i);render()};line.append(a)}el('tree').append(line)}
+function render(){el('model').classList.toggle('on',!page);el('scene').classList.toggle('on',!!page);el('treeTitle').textContent=page?'场景树':'模型部件';el('tree').replaceChildren();for(const i of page?[1,2]:[0]){row(i,0);if(!closed.has(i))for(let p=1;p<4;p++)row(i,p)}field.value=display(...selected[page]);el('undo').disabled=!history[page].length}
+field.onblur=commit;field.onkeydown=e=>{if(e.isComposing)return;if(e.key==='Escape')field.value=display(...selected[page]);if(['Escape','Enter'].includes(e.key))field.blur()};
+el('undo').onclick=()=>{const args=history[page].pop();if(args){write(...args);render();el('status').textContent='已撤销改名'}};
+for(const [i,id] of ['model','scene'].entries())el(id).onclick=()=>{page=i;render();el('status').textContent=''};
+render();
+</script></html>

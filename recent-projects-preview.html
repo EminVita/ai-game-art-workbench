@@ -1,0 +1,51 @@
+﻿<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>最近项目 · 交互预览</title>
+<style>
+:root{color-scheme:dark;font:13px/1.5 "Segoe UI","Microsoft YaHei UI",sans-serif;color:#eee;background:#2b2b2b}
+*{box-sizing:border-box}body{margin:0}footer{padding:7px 14px;background:#272727;border-bottom:1px solid #404040}
+main{padding:14px 16px 0}section{display:flex;align-items:center;justify-content:space-between;padding-bottom:12px;border-bottom:1px solid #434343}
+h2{font-size:13px;margin:0;font-weight:600}form h2{margin:11px 0 8px}.row{display:flex;align-items:center;gap:7px;margin:6px 0}
+label{width:70px;flex:none;color:#bababa}input,output{flex:1;min-width:0;background:#383838;border:1px solid transparent;border-radius:3px;padding:4px 7px;color:inherit;font:inherit}
+output{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}button{font:inherit;color:#eee;background:#353535;border:1px solid #505050;border-radius:4px;padding:3px 12px;cursor:pointer}
+button:hover{background:#424242}button:focus-visible,input:focus-visible{outline:2px solid #499acc;outline-offset:1px}
+.primary{background:#245573;border-color:#386c89}.primary:hover{background:#316886}button:disabled{opacity:.44;cursor:default}
+.actions{display:flex;justify-content:flex-end;margin-top:8px}#feedback{min-height:20px;color:#f1b18c;margin:3px 0;overflow-wrap:anywhere}
+footer{border-top:1px solid #404040;border-bottom:0;color:#aaa;overflow-wrap:anywhere}footer[hidden]{display:none}
+#recent{display:grid;gap:3px;margin:7px 0 10px;max-height:172px;overflow:auto}#recent button{display:flex;align-items:baseline;gap:12px;text-align:left;padding:5px 8px}#recent small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#b0b0b0}main{max-width:610px;margin:auto}dialog{min-width:300px;background:#303030;color:inherit;border:1px solid #555}dialog select{width:100%;margin:10px 0}aside{max-width:610px;margin:12px auto;padding:12px 16px}
+</style>
+<main><section><h2>最近项目</h2><button id="open" class="primary">打开已有项目…</button></section>
+<div id="recent"></div><form id="createForm"><h2>新建项目</h2>
+<div class="row"><label for="workspace">工作目录</label><output id="workspace">尚未选择</output><button id="choose" type="button">选择目录…</button></div>
+<div class="row"><label for="name">项目名称</label><input id="name" autocomplete="off" placeholder="例如：街角"></div>
+<div class="actions"><button id="create" disabled>创建项目</button></div></form><p id="feedback" role="status"></p></main>
+<footer hidden>当前项目　<span id="current"></span></footer>
+<dialog id="picker"><form method="dialog"><label id="caption" for="paths"></label><select id="paths" size="4"></select><div class="actions"><button value="cancel">取消</button><button value="ok" class="primary">选择</button></div></form></dialog>
+<aside hidden id="entered"><h2 id="projectTitle"></h2><p id="projectPath"></p><button id="back">返回项目选择</button></aside>
+<script>
+const el=id=>document.getElementById(id),main=document.querySelector('main');
+const seed=['D:/Works/WorkBench/Test/111','D:/游戏项目/街角'],missing='E:/旧位置/道具';
+const key='workbench.recent.demo.v1';
+let state=JSON.parse(localStorage.getItem(key)||'null')||{available:seed,recent:[...seed,missing]},workspace='',mode='';
+function feedback(m){el('feedback').textContent=m}
+function draw(){
+ const rows=state.recent.map(path=>{const b=document.createElement('button'),n=document.createElement('strong'),p=document.createElement('small');n.textContent=path.split('/').pop();p.textContent=path;b.append(n,p);b.title=path;b.onclick=()=>enter(path);return b});
+ el('recent').replaceChildren(...rows);el('create').disabled=!workspace||!el('name').value.trim();
+}
+function enter(path){
+ if(!state.available.includes(path)){feedback('此位置无法打开，请用「打开已有项目」重新选择目录。');return}
+ state.recent=[path,...state.recent.filter(p=>p!==path)].slice(0,10);
+ localStorage.setItem(key,JSON.stringify(state));feedback('');draw();
+ el('projectTitle').textContent=path.split('/').pop()+' · 已打开';el('projectPath').textContent=path;main.hidden=true;el('entered').hidden=false;
+}
+function pick(kind){
+ mode=kind;const options=mode==='workspace'?['D:/游戏项目','D:/Works/WorkBench/Test']:state.available;
+ el('caption').textContent=mode==='workspace'?'选择工作目录（模拟）':'打开项目目录（模拟）';
+ el('paths').replaceChildren(...options.map(p=>new Option(p,p)));el('paths').value=mode==='workspace'?(workspace||options[0]):(state.recent.find(p=>options.includes(p))||options[0]);
+ el('picker').returnValue='cancel';el('picker').showModal();
+}
+el('picker').onclose=()=>{if(el('picker').returnValue!=='ok')return;const p=el('paths').value;if(mode==='open')enter(p);else{workspace=p;el('workspace').textContent=p;draw()}};
+el('choose').onclick=()=>pick('workspace');el('open').onclick=()=>pick('open');
+el('back').onclick=()=>{main.hidden=false;el('entered').hidden=true};
+el('name').oninput=draw;el('createForm').onsubmit=e=>{e.preventDefault();const name=el('name').value.trim();if(!workspace||!name)return;const path=workspace+'/'+name;if(/[<>:"/\\|?*]/.test(name)||state.available.includes(path)){feedback('请换一个有效且未使用的名称。');return}state.available.push(path);enter(path)};
+draw();
+</script></html>

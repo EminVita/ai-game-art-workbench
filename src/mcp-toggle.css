@@ -1,0 +1,73 @@
+body.wb-has-mcp { --wb-mcp-width:96px; }
+#wb-mcp-button {
+  position:fixed; top:5px; right:8px; height:28px; min-width:80px; z-index:1510;
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; padding:0 9px;
+  border:1px solid transparent; border-radius:5px; background:transparent;
+  color:var(--tp-container-foreground-color,#e6e8ec);
+  font:500 12px/1 system-ui,"Microsoft YaHei",sans-serif; cursor:pointer;
+}
+#wb-mcp-button:hover,
+#wb-mcp-button:focus-visible { background:#ffffff14; border-color:#ffffff24; outline:none; }
+#wb-mcp-button[data-state=on] { background:#ffffff12; border-color:#5ac47a55; }
+#wb-mcp-button[data-state=error] { background:#e06c751f; border-color:#e06c7566; }
+#wb-mcp-button[aria-expanded=true] { background:#34557166; border-color:#8ab8db88; }
+#wb-mcp-button .wb-mcp-dot { width:7px; height:7px; border-radius:50%; background:#7f8794; flex:none; }
+#wb-mcp-button[data-state=on] .wb-mcp-dot { background:#5ac47a; box-shadow:0 0 6px #5ac47a88; }
+#wb-mcp-button[data-state=error] .wb-mcp-dot { background:#e06c75; box-shadow:0 0 6px #e06c7588; }
+
+#wb-mcp-popover {
+  position:fixed; top:48px; right:12px; width:min(340px,calc(100vw - 24px)); z-index:1520;
+  border:1px solid #656b75; border-radius:7px; background:var(--tp-base-background-color,#292c31);
+  color:var(--tp-container-foreground-color,#e8edf3); box-shadow:0 7px 30px #0006;
+  font:12px/1.45 system-ui,"Microsoft YaHei",sans-serif; overflow:hidden;
+}
+#wb-mcp-popover[hidden] { display:none; }
+#wb-mcp-popover > header {
+  display:flex; align-items:center; justify-content:space-between; padding:6px 8px 6px 12px;
+  border-bottom:1px solid #7775; font:500 13px/1.4 system-ui,"Microsoft YaHei",sans-serif;
+}
+#wb-mcp-popover > header button {
+  background:transparent; color:inherit; width:26px; height:24px; font:18px/1 system-ui;
+  border:0; border-radius:4px; cursor:pointer;
+}
+#wb-mcp-popover > header button:hover { background:#78839140; }
+#wb-mcp-popover .wb-mcp-body { padding:12px; display:flex; flex-direction:column; gap:10px; }
+#wb-mcp-popover .wb-mcp-switch-row {
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  padding:8px 10px; border:1px solid #454b55; border-radius:5px; background:#23262b;
+}
+#wb-mcp-popover .wb-mcp-switch-row strong { display:block; font-size:12px; }
+#wb-mcp-popover .wb-mcp-switch-row span { color:#9aa3b0; font-size:11px; }
+#wb-mcp-popover .wb-mcp-toggle {
+  position:relative; width:40px; height:22px; border:1px solid #646a73; border-radius:999px;
+  background:#3a3f47; cursor:pointer; flex:none; transition:background .15s,border-color .15s;
+}
+#wb-mcp-popover .wb-mcp-toggle::after {
+  content:""; position:absolute; top:2px; left:2px; width:16px; height:16px; border-radius:50%;
+  background:#e8edf3; transition:transform .15s;
+}
+#wb-mcp-popover .wb-mcp-toggle[aria-checked=true] { background:#345571; border-color:#8ab8db; }
+#wb-mcp-popover .wb-mcp-toggle[aria-checked=true]::after { transform:translateX(18px); }
+#wb-mcp-popover .wb-mcp-toggle:disabled { opacity:.5; cursor:default; }
+#wb-mcp-popover .wb-mcp-info { display:flex; flex-direction:column; gap:4px; }
+#wb-mcp-popover .wb-mcp-label { color:#9aa3b0; font-size:11px; }
+#wb-mcp-popover .wb-mcp-row { display:flex; align-items:center; gap:6px; }
+#wb-mcp-popover code {
+  flex:1; min-width:0; padding:5px 8px; border:1px solid #454b55; border-radius:4px;
+  background:#1d2025; font:11px/1.4 ui-monospace,Consolas,monospace;
+  overflow:hidden; text-overflow:ellipsis; white-space:nowrap;
+}
+#wb-mcp-popover .wb-mcp-copy {
+  padding:4px 9px; border:1px solid #646a73; border-radius:4px; background:#363b42;
+  color:inherit; font:inherit; cursor:pointer; flex:none;
+}
+#wb-mcp-popover .wb-mcp-copy:hover { background:#434a53; }
+#wb-mcp-popover .wb-mcp-error {
+  padding:6px 8px; border:1px solid #9e474e; border-radius:4px;
+  background:#482428; color:#f4c2c7; font-size:11px;
+}
+#wb-mcp-popover .wb-mcp-error[hidden] { display:none; }
+#wb-mcp-popover .wb-mcp-footer {
+  display:flex; align-items:center; justify-content:space-between; padding-top:4px;
+  border-top:1px solid #3c4149; color:#9aa3b0; font-size:11px;
+}

@@ -1,0 +1,41 @@
+{
+  "clips": [
+    "Idle",
+    "Walk"
+  ],
+  "bytes": 4835176,
+  "groups": 28,
+  "meshes": 157,
+  "triangles": 186448,
+  "materials": [
+    "celadon",
+    "gold",
+    "lock",
+    "hair",
+    "petal",
+    "rose",
+    "jade",
+    "eye",
+    "amber",
+    "ivory",
+    "blush",
+    "skin",
+    "TearBlue",
+    "trim",
+    "cloth"
+  ],
+  "boundsMeters": [
+    [
+      -0.04269910278320313,
+      -4.336808689942018e-19,
+      -0.035816021728515626
+    ],
+    [
+      0.04269910278320313,
+      0.18165498046875,
+      0.030281665039062503
+    ]
+  ],
+  "loader": "Three.js GLTFLoader",
+  "partTransformsVerified": true
+}
